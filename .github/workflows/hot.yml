@@ -1,0 +1,42 @@
+name: refresh-hot
+
+on:
+  schedule:
+    # 每小时的第 23 分钟刷新一次（UTC）
+    - cron: "23 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-hot
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch hot data
+        run: python scripts/fetch_hot.py
+
+      - name: Commit hot.json
+        run: |
+          if [ -z "$(git status --porcelain hot.json)" ]; then
+            echo "hot.json 没有变化，跳过提交"
+            exit 0
+          fi
+          git config user.name "workbench-bot"
+          git config user.email "workbench-bot@users.noreply.github.com"
+          git add hot.json
+          git commit -m "chore: 更新热搜数据"
+          git push
