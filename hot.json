@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T00:32:56Z",
+ "updatedAt": "2026-11-30T10:02:02Z",
  "sources": {
   "baidu": "ok",
   "bbc": "ok"
@@ -7,76 +7,88 @@
  "baidu": [
   {
    "rank": 1,
-   "word": "乡村振兴“好样子”",
-   "url": "https://m.baidu.com/s?word=%E4%B9%A1%E6%9D%91%E6%8C%AF%E5%85%B4%E2%80%9C%E5%A5%BD%E6%A0%B7%E5%AD%90%E2%80%9D&sa=fyb_news",
-   "hot": 7809507,
+   "word": "把法律交给人民 让法治深入人心",
+   "url": "https://m.baidu.com/s?word=%E6%8A%8A%E6%B3%95%E5%BE%8B%E4%BA%A4%E7%BB%99%E4%BA%BA%E6%B0%91+%E8%AE%A9%E6%B3%95%E6%B2%BB%E6%B7%B1%E5%85%A5%E4%BA%BA%E5%BF%83&sa=fyb_news",
+   "hot": 7808312,
    "isTop": true
   },
   {
    "rank": 2,
-   "word": "神23返回舱着陆 五星红旗迎风飘扬",
-   "url": "https://m.baidu.com/s?word=%E7%A5%9E23%E8%BF%94%E5%9B%9E%E8%88%B1%E7%9D%80%E9%99%86+%E4%BA%94%E6%98%9F%E7%BA%A2%E6%97%97%E8%BF%8E%E9%A3%8E%E9%A3%98%E6%89%AC&sa=fyb_news",
-   "hot": 7714086,
+   "word": "A股大涨连续反弹的原因找到了",
+   "url": "https://m.baidu.com/s?word=A%E8%82%A1%E5%A4%A7%E6%B6%A8%E8%BF%9E%E7%BB%AD%E5%8F%8D%E5%BC%B9%E7%9A%84%E5%8E%9F%E5%9B%A0%E6%89%BE%E5%88%B0%E4%BA%86&sa=fyb_news",
+   "hot": 7713228,
    "isTop": false
   },
   {
    "rank": 3,
-   "word": "巴航天员出舱 自己拉上拉链保暖",
-   "url": "https://m.baidu.com/s?word=%E5%B7%B4%E8%88%AA%E5%A4%A9%E5%91%98%E5%87%BA%E8%88%B1+%E8%87%AA%E5%B7%B1%E6%8B%89%E4%B8%8A%E6%8B%89%E9%93%BE%E4%BF%9D%E6%9A%96&sa=fyb_news",
-   "hot": 7615757,
+   "word": "网红梭哈哥被刑拘 曾售68万元课程",
+   "url": "https://m.baidu.com/s?word=%E7%BD%91%E7%BA%A2%E6%A2%AD%E5%93%88%E5%93%A5%E8%A2%AB%E5%88%91%E6%8B%98+%E6%9B%BE%E5%94%AE68%E4%B8%87%E5%85%83%E8%AF%BE%E7%A8%8B&sa=fyb_news",
+   "hot": 7615741,
    "isTop": false
   },
   {
    "rank": 4,
-   "word": "民生服务守护“一老一小”",
-   "url": "https://m.baidu.com/s?word=%E6%B0%91%E7%94%9F%E6%9C%8D%E5%8A%A1%E5%AE%88%E6%8A%A4%E2%80%9C%E4%B8%80%E8%80%81%E4%B8%80%E5%B0%8F%E2%80%9D&sa=fyb_news",
-   "hot": 7521269,
+   "word": "“想要一个深圳”为啥在海外火了",
+   "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%83%B3%E8%A6%81%E4%B8%80%E4%B8%AA%E6%B7%B1%E5%9C%B3%E2%80%9D%E4%B8%BA%E5%95%A5%E5%9C%A8%E6%B5%B7%E5%A4%96%E7%81%AB%E4%BA%86&sa=fyb_news",
+   "hot": 7521042,
    "isTop": false
   },
   {
    "rank": 5,
-   "word": "“此处应该有掌声”",
-   "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%AD%A4%E5%A4%84%E5%BA%94%E8%AF%A5%E6%9C%89%E6%8E%8C%E5%A3%B0%E2%80%9D&sa=fyb_news",
-   "hot": 7427832,
+   "word": "暖到离谱 12月全国多地首次热上30℃",
+   "url": "https://m.baidu.com/s?word=%E6%9A%96%E5%88%B0%E7%A6%BB%E8%B0%B1+12%E6%9C%88%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E9%A6%96%E6%AC%A1%E7%83%AD%E4%B8%8A30%E2%84%83&sa=fyb_news",
+   "hot": 7425948,
    "isTop": false
   },
   {
    "rank": 6,
-   "word": "巴基斯坦出兵了",
-   "url": "https://m.baidu.com/s?word=%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E5%87%BA%E5%85%B5%E4%BA%86&sa=fyb_news",
-   "hot": 7328262,
+   "word": "张雪：今年挣钱了 给员工每人发瓶茅台",
+   "url": "https://m.baidu.com/s?word=%E5%BC%A0%E9%9B%AA%EF%BC%9A%E4%BB%8A%E5%B9%B4%E6%8C%A3%E9%92%B1%E4%BA%86+%E7%BB%99%E5%91%98%E5%B7%A5%E6%AF%8F%E4%BA%BA%E5%8F%91%E7%93%B6%E8%8C%85%E5%8F%B0&sa=fyb_news",
+   "hot": 7334201,
    "isTop": false
   },
   {
    "rank": 7,
-   "word": "中国男篮道歉",
-   "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%E9%81%93%E6%AD%89&sa=fyb_news",
-   "hot": 7233405,
+   "word": "有人因8年前和物业矛盾被取消offer",
+   "url": "https://m.baidu.com/s?word=%E6%9C%89%E4%BA%BA%E5%9B%A08%E5%B9%B4%E5%89%8D%E5%92%8C%E7%89%A9%E4%B8%9A%E7%9F%9B%E7%9B%BE%E8%A2%AB%E5%8F%96%E6%B6%88offer&sa=fyb_news",
+   "hot": 7238560,
    "isTop": false
   },
   {
    "rank": 8,
-   "word": "郭士强：我负全部责任",
-   "url": "https://m.baidu.com/s?word=%E9%83%AD%E5%A3%AB%E5%BC%BA%EF%BC%9A%E6%88%91%E8%B4%9F%E5%85%A8%E9%83%A8%E8%B4%A3%E4%BB%BB&sa=fyb_news",
-   "hot": 7136606,
+   "word": "歼-10CE战斗机降落太丝滑",
+   "url": "https://m.baidu.com/s?word=%E6%AD%BC-10CE%E6%88%98%E6%96%97%E6%9C%BA%E9%99%8D%E8%90%BD%E5%A4%AA%E4%B8%9D%E6%BB%91&sa=fyb_news",
+   "hot": 7137187,
    "isTop": false
   },
   {
    "rank": 9,
-   "word": "被画进老版人民币的侗族女子亮相",
-   "url": "https://m.baidu.com/s?word=%E8%A2%AB%E7%94%BB%E8%BF%9B%E8%80%81%E7%89%88%E4%BA%BA%E6%B0%91%E5%B8%81%E7%9A%84%E4%BE%97%E6%97%8F%E5%A5%B3%E5%AD%90%E4%BA%AE%E7%9B%B8&sa=fyb_news",
-   "hot": 7040426,
+   "word": "美国家长骑中国产三蹦子接孩子放学",
+   "url": "https://m.baidu.com/s?word=%E7%BE%8E%E5%9B%BD%E5%AE%B6%E9%95%BF%E9%AA%91%E4%B8%AD%E5%9B%BD%E4%BA%A7%E4%B8%89%E8%B9%A6%E5%AD%90%E6%8E%A5%E5%AD%A9%E5%AD%90%E6%94%BE%E5%AD%A6&sa=fyb_news",
+   "hot": 7047513,
    "isTop": false
   },
   {
    "rank": 10,
-   "word": "身份证号后四位比你想的重要得多",
-   "url": "https://m.baidu.com/s?word=%E8%BA%AB%E4%BB%BD%E8%AF%81%E5%8F%B7%E5%90%8E%E5%9B%9B%E4%BD%8D%E6%AF%94%E4%BD%A0%E6%83%B3%E7%9A%84%E9%87%8D%E8%A6%81%E5%BE%97%E5%A4%9A&sa=fyb_news",
-   "hot": 6945501,
+   "word": "混团世界杯国乒vs中国香港",
+   "url": "https://m.baidu.com/s?word=%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E5%9B%BD%E4%B9%92vs%E4%B8%AD%E5%9B%BD%E9%A6%99%E6%B8%AF&sa=fyb_news",
+   "hot": 6952714,
    "isTop": false
   }
  ],
  "intl": [
+  {
+   "title": "金正恩將訪華，中方首次定性為「國事訪問」",
+   "url": "https://www.bbc.com/zhongwen/articles/cmly741wqgnlo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-11-30T08:20:13Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "西班牙大選變天：右翼聯盟國會過半 終結桑切斯八年執政",
+   "url": "https://www.bbc.com/zhongwen/articles/cmze76l62ewpo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-11-30T09:29:55Z",
+   "source": "BBC 中文"
+  },
   {
    "title": "台灣「九合一」選舉結果分析：蔣萬安連任、綠營翻轉六縣市、各黨備戰2028",
    "url": "https://www.bbc.com/zhongwen/articles/cqr7g0k8ek4no/trad?at_medium=RSS&at_campaign=rss",
@@ -84,27 +96,21 @@
    "source": "BBC 中文"
   },
   {
+   "title": "被美防長赫格塞斯稱為導師的牧師，主張廢除女性投票權",
+   "url": "https://www.bbc.com/zhongwen/articles/c6m2lvyxgvkeo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-11-30T06:02:39Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "獨自上高級餐廳，為何成為「照顧自己」的新潮流？",
+   "url": "https://www.bbc.com/zhongwen/articles/c539g7vwwv2do/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-11-30T04:57:26Z",
+   "source": "BBC 中文"
+  },
+  {
    "title": "台灣地方選舉：16字全名「王妃」如何高票當選桃園市議員？",
    "url": "https://www.bbc.com/zhongwen/articles/cmwy4lkq7jq7o/trad?at_medium=RSS&at_campaign=rss",
    "pubDate": "2026-11-29T10:46:38Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "英阿福克蘭群島爭議再起 阿根廷叫停石油鑽探遭駁回",
-   "url": "https://www.bbc.com/zhongwen/articles/c933grlrzr26o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-11-29T04:35:13Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "鞋盒內「一文不值」的中國老銀元 以2.8萬英鎊拍賣成交",
-   "url": "https://www.bbc.com/zhongwen/articles/cqd017e13kp4o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-11-29T03:22:09Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "中國崛起的背後：異議人士稱他們的聲音正被淹沒",
-   "url": "https://www.bbc.com/zhongwen/articles/cqrmgenjvkgxo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-11-28T06:39:08Z",
    "source": "BBC 中文"
   },
   {
@@ -126,15 +132,9 @@
    "source": "BBC 中文"
   },
   {
-   "title": "九合一選前反轉：沈伯洋破天荒取消台北「選前之夜」，如何影響選情？",
-   "url": "https://www.bbc.com/zhongwen/articles/cwz0kymdzdd8o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-11-26T13:41:15Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "台中市選戰：江啟臣對決何欣純，盧秀燕問鼎總統前哨戰",
-   "url": "https://www.bbc.com/zhongwen/articles/cx053e8yr348o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-11-27T05:47:37Z",
+   "title": "「他們只是不停地殺戮」：菲前總統杜特爾特庭審重揭其暴力禁毒戰爭記憶",
+   "url": "https://www.bbc.com/zhongwen/articles/c9gkln651zlzo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-11-30T00:42:50Z",
    "source": "BBC 中文"
   }
  ]
