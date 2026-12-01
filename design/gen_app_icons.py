@@ -1,4 +1,4 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 """生成「肥鱼工作台」App 图标：青绿底 + 圆滚滚的大肥鱼。"""
 from PIL import Image, ImageDraw, ImageFont
 

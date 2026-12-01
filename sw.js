@@ -1,4 +1,4 @@
-﻿/* 工作台 Service Worker：外壳与词库离线缓存，热搜网络优先 */
+/* 工作台 Service Worker：外壳与词库离线缓存，热搜网络优先 */
 const CACHE = 'workbench-v3';
 const SHELL = [
   './',

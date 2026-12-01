@@ -1,4 +1,4 @@
-﻿param(
+param(
   [string]$Sdk = $env:ANDROID_HOME,
   [string]$Jdk = $env:JAVA_HOME
 )
