@@ -1,4 +1,4 @@
-param(
+﻿param(
   [string]$Sdk = $env:ANDROID_HOME,
   [string]$Jdk = $env:JAVA_HOME
 )
@@ -33,7 +33,7 @@ Write-Host '== link resources'
   -I $androidJar --manifest (Join-Path $android 'AndroidManifest.xml') `
   -R (Join-Path $build 'res.zip') --java (Join-Path $build 'gen') `
   -A (Join-Path $android 'assets') --auto-add-overlay `
-  --min-sdk-version 24 --target-sdk-version 34 --version-code 3 --version-name '1.1.0'
+  --min-sdk-version 24 --target-sdk-version 34 --version-code 4 --version-name '1.2.0'
 if ($LASTEXITCODE -ne 0) { throw 'aapt2 link failed' }
 
 Write-Host '== compile java'
@@ -73,6 +73,7 @@ Write-Host '== verify'
 & (Join-Path $bt 'aapt2.exe') dump badging $apk | Select-Object -First 8
 if (Test-Path (Join-Path $srcAndroid 'debug.keystore')) { Copy-Item (Join-Path $srcAndroid 'debug.keystore') (Join-Path $android 'debug.keystore') -Force }
 Write-Host "APK: $apk"
+
 
 
 
