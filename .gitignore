@@ -2,3 +2,6 @@
 Thumbs.db
 desktop.ini
 _live/
+android/build/
+android/debug.keystore
+dist/*.idsig

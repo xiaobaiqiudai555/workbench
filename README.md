@@ -74,16 +74,33 @@ python -m http.server 8766
 2. 分支 `main`、目录 `/ (root)` → Save；
 3. 约一分钟后就绪。
 
+## 安装 App
+
+两种方式：
+
+1. **PWA（推荐，支持离线）**：手机浏览器打开线上地址 → 菜单 →「安装应用」或「添加到主屏幕」。安装后全屏运行，界面和数据与浏览器共用。
+2. **安卓 APK**：设置页「安装 App」里点「下载安卓 APK」，或直接下载 <https://xiaobaiqiudai555.github.io/workbench/dist/workbench.apk>。安装时需要在系统里允许「未知来源」。
+   - APK 是 WebView 壳，需要联网加载线上页面；
+   - 数据存在 App 自己的 WebView 里，与浏览器/PWA 的数据相互独立，切换前先导出备份。
+
+APK 为 debug 签名，仅用于个人安装；构建脚本在 `scripts/build_apk.ps1`，需要 JDK 17 和 Android SDK 34（build-tools 34.0.0）。
+
 ## 目录
 
 ```text
 index.html                 应用页面（界面 + 逻辑 + 样式）
-data/                      词库（banks.json + 四套词库）
+manifest.webmanifest       PWA 安装清单
+sw.js                      PWA 离线缓存
+icons/                     App 图标
+android/                   安卓 APK 源码（WebView 壳）
+dist/workbench.apk         可安装的安卓包
+data/                      词库（banks.json + 四套词库 + 六十四卦）
 hot.json                   热搜数据（Actions 自动更新）
 scripts/fetch_hot.py       百度热搜 + BBC 抓取脚本（仅标准库）
 scripts/build_vocab.py     四级/六级/雅思词库清洗脚本
 scripts/build_industrial.py 工业词条合并脚本
 scripts/build_zhouyi.py     六十四卦数据精简脚本
+scripts/build_apk.ps1      安卓 APK 构建脚本
 .github/workflows/hot.yml  每小时刷新热搜
 design/                    界面效果图与生成脚本
 ```

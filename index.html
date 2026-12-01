@@ -9,6 +9,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="default" />
 <meta name="apple-mobile-web-app-title" content="工作台" />
+<link rel="manifest" href="./manifest.webmanifest" />
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
 <title>工作台 · 我的个人空间</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230EA5A4'/%3E%3Ccircle cx='32' cy='32' r='11' fill='none' stroke='%23fff' stroke-width='5'/%3E%3Cg stroke='%23fff' stroke-width='4' stroke-linecap='round'%3E%3Cpath d='M32 9v6M32 49v6M9 32h6M49 32h6M16 16l4 4M44 44l4 4M48 16l-4 4M20 44l-4 4'/%3E%3C/g%3E%3C/svg%3E" />
 <style>
@@ -634,6 +636,7 @@
   var fitnessPart = '胸';
   var fitnessAnalyzing = false;
   var fitnessError = '';
+  var deferredPrompt = null;
   var zhouyiData = null;
   var zhouyiPromise = null;
   var zhouyiError = '';
@@ -2643,6 +2646,39 @@
     head.append(left);
     root.append(head);
 
+    var installCard = el('section', 'card');
+    installCard.append(el('h2', null, '安装 App'));
+    var standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || !!navigator.standalone;
+    if (standalone) {
+      installCard.append(el('p', 'muted-p', '已作为独立 App 运行。'));
+    } else if (deferredPrompt) {
+      installCard.append(el('p', 'muted-p', '安装到主屏幕后可以像 App 一样全屏打开，并支持离线使用。'));
+      var instBtn = el('button', 'btn primary', '安装到主屏幕');
+      instBtn.type = 'button';
+      instBtn.onclick = function () {
+        if (!deferredPrompt) return;
+        deferredPrompt.prompt();
+        deferredPrompt.userChoice.then(function () {
+          deferredPrompt = null;
+          renderSettings();
+        }).catch(function () {
+          deferredPrompt = null;
+          renderSettings();
+        });
+      };
+      installCard.append(instBtn);
+    } else {
+      installCard.append(el('p', 'muted-p', '安卓 Chrome：浏览器菜单 →「安装应用」或「添加到主屏幕」。iPhone Safari：分享 →「添加到主屏幕」。安装后可全屏使用，并支持离线。'));
+    }
+    var apk = el('a', 'link-btn', '下载安卓 APK');
+    apk.href = './dist/workbench.apk';
+    apk.setAttribute('download', 'workbench.apk');
+    apk.style.display = 'inline-block';
+    apk.style.marginTop = '10px';
+    installCard.append(apk);
+    installCard.append(el('p', 'ai-note', 'APK 是联网版，数据存本机；PWA 安装版支持离线。'));
+    root.append(installCard);
+
     var privacy = el('section', 'card');
     privacy.append(el('h2', null, '数据与备份'));
     privacy.append(el('p', 'muted-p', '所有数据（待办、灵感、读书笔记、自定义统计）只保存在当前浏览器的 localStorage 里，不会上传到任何服务器。换设备或清理浏览器数据前，记得先导出备份。'));
@@ -2729,11 +2765,20 @@
   }
   function exportJSON() {
     var payload = { app: '个人工作台', version: 1, exportedAt: nowISO(), data: state };
-    var blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json;charset=utf-8' });
+    var content = JSON.stringify(payload, null, 2);
+    var filename = '工作台备份-' + ymd(new Date()) + '.json';
+    if (window.AndroidApp && typeof window.AndroidApp.saveJson === 'function') {
+      try {
+        window.AndroidApp.saveJson(filename, content);
+        toast('已导出到下载目录');
+        return;
+      } catch (e) { /* fall through */ }
+    }
+    var blob = new Blob([content], { type: 'application/json;charset=utf-8' });
     var url = URL.createObjectURL(blob);
     var a = document.createElement('a');
     a.href = url;
-    a.download = '工作台备份-' + ymd(new Date()) + '.json';
+    a.download = filename;
     document.body.append(a);
     a.click();
     a.remove();
@@ -2809,6 +2854,22 @@
     }
     var se = $('#sideExport');
     if (se) se.onclick = exportJSON;
+
+    window.addEventListener('beforeinstallprompt', function (e) {
+      e.preventDefault();
+      deferredPrompt = e;
+      if (view === 'settings') renderSettings();
+    });
+    window.addEventListener('appinstalled', function () {
+      deferredPrompt = null;
+      toast('已安装到主屏幕');
+      if (view === 'settings') renderSettings();
+    });
+    if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('./sw.js').catch(function () { /* ignore */ });
+      });
+    }
 
     var h = location.hash.replace(/^#\/?/, '');
     view = ['today', 'vocab', 'fitness', 'zhouyi', 'week', 'stats', 'settings'].indexOf(h) >= 0 ? h : 'today';
