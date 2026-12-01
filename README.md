@@ -1,6 +1,6 @@
-# 个人工作台（workbench）
+# 肥鱼工作台（workbench）
 
-一个装在浏览器里的轻量个人工作台：**打开即用、数据只在本机**。手机和电脑都能用，词库按需加载。
+肥鱼工作台是一个装在浏览器里的轻量个人工作台：**打开即用、数据只在本机**。手机和电脑都能用，词库按需加载。
 
 线上地址：<https://xiaobaiqiudai555.github.io/workbench/>
 
@@ -79,7 +79,7 @@ python -m http.server 8766
 两种方式：
 
 1. **PWA（推荐，支持离线）**：手机浏览器打开线上地址 → 菜单 →「安装应用」或「添加到主屏幕」。安装后全屏运行，界面和数据与浏览器共用。
-2. **安卓 APK**：设置页「安装 App」里点「下载安卓 APK」，或直接下载 <https://xiaobaiqiudai555.github.io/workbench/dist/workbench-1.0.1.apk>。安装时需要在系统里允许「未知来源」。
+2. **安卓 APK**：设置页「安装 App」里点「下载安卓 APK 1.1.0」，或直接下载 <https://xiaobaiqiudai555.github.io/workbench/dist/workbench-1.1.0.apk>。安装时需要在系统里允许「未知来源」。
    - APK 是 WebView 壳，需要联网加载线上页面；
    - 数据存在 App 自己的 WebView 里，与浏览器/PWA 的数据相互独立，切换前先导出备份。
 
@@ -100,7 +100,7 @@ manifest.webmanifest       PWA 安装清单
 sw.js                      PWA 离线缓存
 icons/                     App 图标
 android/                   安卓 APK 源码（WebView 壳）
-dist/workbench-1.0.1.apk 可安装的安卓包（1.0.1）
+dist/workbench-1.1.0.apk 可安装的安卓包（1.1.0）
 data/                      词库（banks.json + 四套词库 + 六十四卦）
 hot.json                   热搜数据（Actions 自动更新）
 scripts/fetch_hot.py       百度热搜 + BBC 抓取脚本（仅标准库）
