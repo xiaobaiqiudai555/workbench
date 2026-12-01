@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "banks": [
+  {
+   "id": "cet4",
+   "name": "CET-4 四级",
+   "count": 4544,
+   "file": "cet4.json"
+  },
+  {
+   "id": "cet6",
+   "name": "CET-6 六级",
+   "count": 6662,
+   "file": "cet6.json"
+  },
+  {
+   "id": "ielts",
+   "name": "IELTS 雅思",
+   "count": 5274,
+   "file": "ielts.json"
+  },
+  {
+   "id": "industrial",
+   "name": "工业场景",
+   "count": 1018,
+   "file": "industrial.json"
+  }
+ ]
+}

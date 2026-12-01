@@ -165,6 +165,89 @@
   .export-card .ec-sub{font-size:12px;color:var(--muted);margin-top:3px}
   .link-btn{color:var(--teal-deep);font-weight:700;font-size:13px;white-space:nowrap}
   .link-btn:hover{text-decoration:underline}
+  /* 单词模块 */
+  #view-vocab{max-width:820px}
+  .vocab-grid{display:flex;flex-direction:column;gap:12px}
+  .vocab-plan-card .vrow{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+  .vocab-plan-card .vrow:last-child{margin-bottom:0}
+  .vrow .vl{font-size:13px;color:var(--sub)}
+  .vrow .vv{font-size:13px;font-weight:700;font-variant-numeric:tabular-nums}
+  .vrow .vv.green{color:var(--green)}
+  .vocab-bank-row{display:grid;grid-template-columns:64px minmax(0,1fr) 64px;gap:10px;align-items:center;padding:7px 0}
+  .vocab-bank-row .bn{font-size:13px;font-weight:600;white-space:nowrap}
+  .vocab-bank-row .bc{font-size:11px;color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}
+  .vocab-bank-row .bar{height:6px}
+  .vocab-actions{display:flex;flex-direction:column;gap:10px;margin-top:12px}
+  .btn-main{width:100%;padding:14px;border-radius:14px;font-weight:800;font-size:15px;background:var(--teal);color:#fff;transition:background .15s}
+  .btn-main:hover{background:#0c9897}
+  .btn-main:disabled{background:#d9e2e9;color:#fff;cursor:not-allowed}
+  .btn-soft{width:100%;padding:14px;border-radius:14px;font-weight:800;font-size:15px;background:var(--mint);color:var(--teal-deep)}
+  .vocab-settings-row{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fff;border-radius:14px;padding:12px 14px;border:1px solid rgba(15,23,42,.03);box-shadow:var(--shadow)}
+  .vocab-settings-row .vs-main{font-size:13px;color:var(--sub)}
+  .vocab-settings-row .vs-main b{display:block;font-size:13px;color:var(--ink);margin-top:2px}
+  .vocab-settings-row .link-btn{flex:none}
+  .vocab-note{font-size:11px;color:var(--muted);line-height:1.6;margin-top:8px}
+  /* 学习计划 */
+  .plan-card .plan-line{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+  .plan-card .plan-line .k{font-size:14px;font-weight:700}
+  .plan-card .plan-line .v{font-size:28px;font-weight:800;color:var(--teal-deep);font-variant-numeric:tabular-nums}
+  .plan-card .plan-sub{font-size:11px;color:var(--muted);margin-bottom:10px}
+  .plan-card input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:8px;border-radius:99px;background:#e9eef3;outline:none;margin:6px 0}
+  .plan-card input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:22px;height:22px;border-radius:50%;background:var(--teal);border:3px solid #fff;box-shadow:0 1px 3px rgba(2,6,23,.25);cursor:pointer}
+  .plan-card input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--teal);border:3px solid #fff;box-shadow:0 1px 3px rgba(2,6,23,.25);cursor:pointer}
+  .plan-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+  .plan-row:last-child{border-bottom:0}
+  .plan-row .pr-l{flex:1;min-width:0}
+  .plan-row .pr-l b{display:block;font-size:14px}
+  .plan-row .pr-l span{font-size:11px;color:var(--muted)}
+  .toggle{width:44px;height:26px;border-radius:99px;background:#e2e8f0;position:relative;flex:none;transition:background .15s}
+  .toggle.on{background:var(--teal)}
+  .toggle i{position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:left .15s;box-shadow:0 1px 2px rgba(2,6,23,.2)}
+  .toggle.on i{left:21px}
+  .rate-note{font-size:11px;color:var(--muted)}
+  /* 学习 / 复习会话 */
+  .session-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+  .session-top .st-back{font-size:13px;font-weight:700;color:var(--teal-deep)}
+  .session-top .st-count{font-size:12px;color:var(--sub);font-weight:700}
+  .session-progress{height:5px;background:#edf1f5;border-radius:99px;overflow:hidden;margin-bottom:14px}
+  .session-progress i{display:block;height:100%;background:var(--teal);border-radius:99px;transition:width .25s}
+  .session-card{background:#fff;border-radius:18px;padding:20px;border:1px solid rgba(15,23,42,.03);box-shadow:var(--shadow)}
+  .session-tag{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .session-tag .badge{font-size:10px}
+  .session-word{font-size:38px;font-weight:800;letter-spacing:-.5px;line-height:1.2;margin:14px 0 4px;word-break:break-word}
+  .session-phon{font-size:14px;color:var(--muted);min-height:20px}
+  .session-divider{height:1px;background:var(--line);margin:16px 0}
+  .session-zh{font-size:16px;line-height:1.7}
+  .session-ex{margin-top:14px;font-size:13px;line-height:1.6;color:var(--sub)}
+  .session-ex .cn{color:var(--muted);font-size:12px;margin-top:2px}
+  .session-cols{margin-top:14px;display:flex;flex-direction:column;gap:6px}
+  .session-cols .col-line{display:flex;justify-content:space-between;gap:10px;font-size:13px}
+  .session-cols .col-line b{color:var(--teal-deep);font-weight:600}
+  .session-cols .col-line span{color:var(--sub);text-align:right}
+  .session-reveal{margin-top:18px;padding:26px 16px;border-radius:14px;background:#f4f6f9;text-align:center;color:var(--muted);font-size:14px;font-weight:600;cursor:pointer}
+  .session-reveal:active{background:#eef3f8}
+  .rate-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:16px}
+  .rate-btn{padding:12px 0;border-radius:14px;font-weight:700;font-size:15px;border:1.5px solid;transition:.12s}
+  .rate-btn.bad{color:#dc2626;border-color:#fecaca;background:#fff}
+  .rate-btn.mid{color:#b45309;border-color:#fde68a;background:#fff}
+  .rate-btn.good{color:#fff;background:var(--green);border-color:var(--green)}
+  .session-hint{font-size:11px;color:var(--muted);text-align:center;margin-top:10px}
+  body.in-session .tabbar{display:none}
+  @media (max-width:900px){body.in-session .main{padding-bottom:24px}}
+  .session-done{text-align:center;padding:26px 16px}
+  .session-done .done-title{font-size:20px;font-weight:800}
+  .session-done .done-sub{font-size:12px;color:var(--muted);margin-top:4px}
+  .session-done .done-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+  .session-done .done-grid .dg{background:#f4f6f9;border-radius:12px;padding:10px 6px}
+  .session-done .done-grid b{display:block;font-size:20px;font-weight:800}
+  .session-done .done-grid span{font-size:11px;color:var(--muted)}
+  .vocab-skeleton{height:120px;border-radius:16px;background:linear-gradient(90deg,#eef2f6 25%,#f7f9fb 50%,#eef2f6 75%);background-size:200% 100%;animation:shimmer 1.2s infinite}
+  /* 统计页背单词卡 */
+  .vocab-stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:4px}
+  .vocab-stat-grid .vs{background:#f4f6f9;border-radius:12px;padding:10px 6px;text-align:center}
+  .vocab-stat-grid .vs b{display:block;font-size:18px;font-weight:800;font-variant-numeric:tabular-nums}
+  .vocab-stat-grid .vs span{font-size:10px;color:var(--muted)}
+  @media (max-width:380px){.vocab-stat-grid{grid-template-columns:repeat(2,1fr)}.session-word{font-size:32px}}
   /* 设置 */
   .muted-p{font-size:13px;color:var(--sub);line-height:1.75;margin-top:8px}
   .btn-row{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
@@ -213,6 +296,10 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.2M12 19.8V22M2 12h2.2M19.8 12H22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M19.1 4.9l-1.6 1.6M6.5 17.5l-1.6 1.6"/></svg>
         今日
       </button>
+      <button type="button" data-view="vocab">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        单词
+      </button>
       <button type="button" data-view="week">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="3"/><path d="M3.5 10h17M10 10v9.5"/></svg>
         周矩阵
@@ -232,6 +319,7 @@
 
   <main class="main">
     <section class="view" id="view-today" aria-label="今日"></section>
+    <section class="view" id="view-vocab" aria-label="单词" hidden></section>
     <section class="view" id="view-week" aria-label="周矩阵" hidden></section>
     <section class="view" id="view-stats" aria-label="统计" hidden></section>
     <section class="view" id="view-settings" aria-label="设置" hidden></section>
@@ -242,6 +330,10 @@
   <button type="button" data-view="today">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.2M12 19.8V22M2 12h2.2M19.8 12H22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M19.1 4.9l-1.6 1.6M6.5 17.5l-1.6 1.6"/></svg>
     <span>今日</span>
+  </button>
+  <button type="button" data-view="vocab">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+    <span>单词</span>
   </button>
   <button type="button" data-view="week">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="3"/><path d="M3.5 10h17M10 10v9.5"/></svg>
@@ -358,8 +450,25 @@
   }
 
   /* ---------------- 状态 ---------------- */
+  function defaultVocabState() {
+    return {
+      settings: {
+        dailyNew: 20,
+        reviewCount: 20,
+        banks: { cet4: true, cet6: true, ielts: true, industrial: true }
+      },
+      progress: {},
+      newQueue: { date: '', ids: [] },
+      sessions: {}
+    };
+  }
+  function clampInt(value, min, max, fallback) {
+    var n = Math.round(Number(value));
+    if (!isFinite(n)) return fallback;
+    return Math.max(min, Math.min(max, n));
+  }
   function defaultState() {
-    return { version: 1, todos: {}, inspiration: {}, reading: {}, custom: [], createdAt: nowISO() };
+    return { version: 1, todos: {}, inspiration: {}, reading: {}, custom: [], vocab: defaultVocabState(), createdAt: nowISO() };
   }
   function loadState() {
     try {
@@ -367,12 +476,32 @@
       if (!raw) return defaultState();
       var s = JSON.parse(raw);
       if (!s || typeof s !== 'object') return defaultState();
+      var v = (s.vocab && typeof s.vocab === 'object') ? s.vocab : {};
+      var vs = (v.settings && typeof v.settings === 'object') ? v.settings : {};
+      var vb = (vs.banks && typeof vs.banks === 'object') ? vs.banks : {};
       return {
         version: 1,
         todos: (s.todos && typeof s.todos === 'object') ? s.todos : {},
         inspiration: (s.inspiration && typeof s.inspiration === 'object') ? s.inspiration : {},
         reading: (s.reading && typeof s.reading === 'object') ? s.reading : {},
         custom: Array.isArray(s.custom) ? s.custom : [],
+        vocab: {
+          settings: {
+            dailyNew: clampInt(vs.dailyNew, 5, 100, 20),
+            reviewCount: clampInt(vs.reviewCount, 5, 100, 20),
+            banks: {
+              cet4: vb.cet4 !== false,
+              cet6: vb.cet6 !== false,
+              ielts: vb.ielts !== false,
+              industrial: vb.industrial !== false
+            }
+          },
+          progress: (v.progress && typeof v.progress === 'object') ? v.progress : {},
+          newQueue: (v.newQueue && typeof v.newQueue === 'object' && Array.isArray(v.newQueue.ids))
+            ? { date: String(v.newQueue.date || ''), ids: v.newQueue.ids.filter(function (w) { return typeof w === 'string'; }) }
+            : { date: '', ids: [] },
+          sessions: (v.sessions && typeof v.sessions === 'object') ? v.sessions : {}
+        },
         createdAt: s.createdAt || nowISO()
       };
     } catch (e) {
@@ -389,6 +518,12 @@
   var saveTimer = null;
   var toastTimer = null;
   var lastToday = ymd(new Date());
+
+  var VOCAB_IDS = ['cet4', 'cet6', 'ielts', 'industrial'];
+  var vocab = { meta: null, banks: {}, lookup: {}, loading: false, error: null, loaded: false };
+  var vocabScreen = 'main';
+  var vocabSession = null;
+  var vocabLoadPromise = null;
 
   function save() {
     clearTimeout(saveTimer);
@@ -850,6 +985,8 @@
     rc.append(rl, donut);
     root.append(rc);
 
+    root.append(vocabStatsCard());
+
     var cc = el('section', 'card custom-card');
     var ch = el('div', 'card-head');
     ch.append(el('h2', null, '自定义数据'));
@@ -943,6 +1080,605 @@
     root.append(ec);
   }
 
+  /* ---------------- 单词模块 ---------------- */
+  function selectedBankIds() {
+    var out = [];
+    for (var i = 0; i < VOCAB_IDS.length; i++) {
+      var id = VOCAB_IDS[i];
+      if (state.vocab.settings.banks[id] && vocab.banks[id]) out.push(id);
+    }
+    return out;
+  }
+  function bankName(id) {
+    return vocab.banks[id] ? vocab.banks[id].name : id;
+  }
+  function selectedUniqueCount() {
+    if (!vocab.loaded) return 0;
+    var seen = {}, n = 0;
+    selectedBankIds().forEach(function (id) {
+      vocab.banks[id].words.forEach(function (it) {
+        if (!seen[it.w]) { seen[it.w] = 1; n++; }
+      });
+    });
+    return n;
+  }
+  function bankLearnedCount(id) {
+    var b = vocab.banks[id];
+    if (!b) return 0;
+    var n = 0;
+    for (var w in state.vocab.progress) {
+      if (Object.prototype.hasOwnProperty.call(state.vocab.progress, w) && b.map[w]) n++;
+    }
+    return n;
+  }
+  function vocabToday() {
+    var d = ymd(new Date());
+    if (!state.vocab.sessions[d] || typeof state.vocab.sessions[d] !== 'object') {
+      state.vocab.sessions[d] = { new: 0, reviews: 0, sessions: 0 };
+    }
+    var s = state.vocab.sessions[d];
+    if (typeof s.new !== 'number') s.new = 0;
+    if (typeof s.reviews !== 'number') s.reviews = 0;
+    if (typeof s.sessions !== 'number') s.sessions = 0;
+    return s;
+  }
+  function vocabStreak() {
+    var days = [];
+    for (var d in state.vocab.sessions) {
+      if (!Object.prototype.hasOwnProperty.call(state.vocab.sessions, d)) continue;
+      var s = state.vocab.sessions[d];
+      if (s && (s.new > 0 || s.reviews > 0)) days.push(d);
+    }
+    days.sort();
+    var best = 0, cur = 0, prev = null;
+    for (var i = 0; i < days.length; i++) {
+      if (prev !== null && dayDiff(prev, days[i]) === 1) cur++;
+      else cur = 1;
+      if (cur > best) best = cur;
+      prev = days[i];
+    }
+    function active(ds) {
+      var x = state.vocab.sessions[ds];
+      return !!(x && (x.new > 0 || x.reviews > 0));
+    }
+    var t = parseYmd(ymd(new Date()));
+    if (!active(ymd(t))) t = addDays(t, -1);
+    var n = 0;
+    while (active(ymd(t))) { n++; t = addDays(t, -1); }
+    return { current: n, longest: best };
+  }
+  function shuffleArr(a) {
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+  function ensureNewQueue() {
+    if (!vocab.loaded) return [];
+    var today = ymd(new Date());
+    var vq = state.vocab.newQueue;
+    if (!vq || vq.date !== today) {
+      vq = { date: today, ids: [] };
+      state.vocab.newQueue = vq;
+    }
+    var target = Math.max(0, state.vocab.settings.dailyNew - vocabToday().new);
+    var ids = [];
+    for (var i = 0; i < vq.ids.length; i++) {
+      var w = vq.ids[i];
+      if (!state.vocab.progress[w] && vocab.lookup[w] && ids.indexOf(w) < 0) ids.push(w);
+    }
+    if (ids.length < target) {
+      var have = {};
+      ids.forEach(function (x) { have[x] = 1; });
+      var pool = [];
+      selectedBankIds().forEach(function (id) {
+        vocab.banks[id].words.forEach(function (it) {
+          if (!state.vocab.progress[it.w] && !have[it.w]) pool.push(it.w);
+        });
+      });
+      pool = shuffleArr(pool);
+      var need = Math.min(target - ids.length, pool.length);
+      for (var j = 0; j < need; j++) ids.push(pool[j]);
+    }
+    if (ids.length > target) ids = ids.slice(0, target);
+    vq.ids = ids;
+    save();
+    return ids;
+  }
+  function loadVocabData() {
+    if (vocab.loaded) return Promise.resolve();
+    if (vocabLoadPromise) return vocabLoadPromise;
+    vocab.loading = true;
+    vocab.error = null;
+    vocabLoadPromise = (async function () {
+      try {
+        var metaRes = await fetch('./data/banks.json', { cache: 'default' });
+        if (!metaRes.ok) throw new Error('词库索引 HTTP ' + metaRes.status);
+        var meta = await metaRes.json();
+        var ids = meta.banks.map(function (b) { return b.id; });
+        var lists = await Promise.all(ids.map(function (id) {
+          return fetch('./data/' + id + '.json', { cache: 'default' })
+            .then(function (r) {
+              if (!r.ok) throw new Error(id + ' HTTP ' + r.status);
+              return r.json();
+            })
+            .catch(function () { return null; });
+        }));
+        var banks = {}, lookup = {};
+        lists.forEach(function (b) {
+          if (!b || !Array.isArray(b.words)) return;
+          var map = {};
+          b.words.forEach(function (it) {
+            map[it.w] = it;
+            if (!lookup[it.w]) lookup[it.w] = { bank: b.id, item: it };
+          });
+          banks[b.id] = { id: b.id, name: b.name, count: b.count, words: b.words, map: map };
+        });
+        if (!Object.keys(banks).length) throw new Error('没有任何词库加载成功');
+        vocab.meta = meta;
+        vocab.banks = banks;
+        vocab.lookup = lookup;
+        vocab.loaded = true;
+      } catch (e) {
+        vocab.error = (e && e.message) ? e.message : String(e);
+      } finally {
+        vocab.loading = false;
+        vocabLoadPromise = null;
+        if (view === 'vocab') renderVocab();
+      }
+    })();
+    return vocabLoadPromise;
+  }
+  function startNewSession() {
+    if (!vocab.loaded) {
+      loadVocabData().then(function () { if (vocab.loaded) startNewSession(); });
+      return;
+    }
+    var s = vocabToday();
+    var remaining = Math.max(0, state.vocab.settings.dailyNew - s.new);
+    if (remaining <= 0) { toast('今日新词已完成，去随机复习吧'); return; }
+    var q = ensureNewQueue().slice(0, remaining);
+    if (!q.length) { toast('可学的词已经学完了'); return; }
+    vocabSession = { mode: 'new', queue: q, idx: 0, revealed: true, ratings: {}, done: false };
+    vocabScreen = 'session';
+    renderVocab();
+    window.scrollTo(0, 0);
+  }
+  function startReviewSession() {
+    if (!vocab.loaded) {
+      loadVocabData().then(function () { if (vocab.loaded) startReviewSession(); });
+      return;
+    }
+    var learned = [];
+    for (var w in state.vocab.progress) {
+      if (Object.prototype.hasOwnProperty.call(state.vocab.progress, w) && vocab.lookup[w]) learned.push(w);
+    }
+    if (!learned.length) { toast('还没有背过的词，先学几个新词吧'); return; }
+    var n = Math.min(state.vocab.settings.reviewCount, learned.length);
+    var q = shuffleArr(learned.slice()).slice(0, n);
+    vocabSession = { mode: 'review', queue: q, idx: 0, revealed: false, ratings: {}, done: false };
+    vocabScreen = 'session';
+    renderVocab();
+    window.scrollTo(0, 0);
+  }
+  function rateVocab(q) {
+    if (!vocabSession || vocabSession.done) return;
+    var w = vocabSession.queue[vocabSession.idx];
+    var rec = vocab.lookup[w];
+    var today = ymd(new Date());
+    var p = state.vocab.progress[w];
+    if (!p) {
+      p = { ease: 2.5, interval: 0, reps: 0, lapses: 0, learnedAt: today, b: rec ? rec.bank : 'cet4' };
+      state.vocab.progress[w] = p;
+    }
+    if (q < 3) {
+      p.reps = 0;
+      p.interval = 1;
+      p.lapses = (p.lapses || 0) + 1;
+      p.ease = Math.max(1.3, (p.ease || 2.5) - 0.2);
+    } else {
+      p.reps = (p.reps || 0) + 1;
+      p.interval = p.reps === 1 ? 1 : p.reps === 2 ? 6 : Math.round((p.interval || 1) * (p.ease || 2.5));
+      p.ease = Math.min(2.8, (p.ease || 2.5) + 0.1);
+    }
+    p.due = ymd(addDays(new Date(), p.interval));
+    p.last = today;
+    var s = vocabToday();
+    if (vocabSession.mode === 'new') {
+      s.new++;
+      state.vocab.newQueue.ids = state.vocab.newQueue.ids.filter(function (x) { return x !== w; });
+    } else {
+      s.reviews++;
+    }
+    vocabSession.ratings[w] = q;
+    save();
+    vocabSession.idx++;
+    if (vocabSession.idx >= vocabSession.queue.length) {
+      if (vocabSession.mode === 'review') { s.sessions++; save(); }
+      vocabSession.done = true;
+    } else {
+      vocabSession.revealed = vocabSession.mode === 'new';
+    }
+    renderVocab();
+  }
+  function vocabStatsCard() {
+    var s = vocabToday();
+    var st = vocabStreak();
+    var learned = Object.keys(state.vocab.progress).length;
+    var c = el('section', 'card vocab-stat-card');
+    var head = el('div', 'card-head');
+    head.append(el('h2', null, '背单词'));
+    var go = el('button', 'link-btn', '去背单词 →');
+    go.type = 'button';
+    go.onclick = function () { switchView('vocab'); };
+    head.append(go);
+    c.append(head);
+    var grid = el('div', 'vocab-stat-grid');
+    [
+      [String(learned), '已学单词'],
+      [String(s.new), '今日新学'],
+      [String(s.sessions), '今日复习次数'],
+      [String(st.current), '连续打卡']
+    ].forEach(function (pair) {
+      var cell = el('div', 'vs');
+      cell.append(el('b', null, pair[0]));
+      cell.append(el('span', null, pair[1]));
+      grid.append(cell);
+    });
+    c.append(grid);
+    return c;
+  }
+  function renderVocab() {
+    var root = $('#view-vocab');
+    if (!root) return;
+    document.body.classList.toggle('in-session', vocabScreen === 'session' && !!vocabSession);
+    root.innerHTML = '';
+    if (!vocab.loaded && !vocab.loading && !vocab.error) loadVocabData();
+    if (vocabScreen === 'session' && vocabSession) { renderVocabSession(root); return; }
+    if (vocabScreen === 'plan') { renderVocabPlan(root); return; }
+    renderVocabMain(root);
+  }
+  function renderVocabMain(root) {
+    var head = el('header', 'page-head');
+    var left = el('div');
+    left.append(el('div', 'hi', greeting() + '，背几个词吧'));
+    left.append(el('h1', null, '背单词'));
+    left.append(el('p', 'sub', fmtDateHead(new Date())));
+    var st = vocabStreak();
+    head.append(left, el('div', 'pill', '连续 ' + st.current + ' 天'));
+    root.append(head);
+
+    if (!vocab.loaded) {
+      if (vocab.error) {
+        var ec = el('section', 'card');
+        ec.append(el('h2', null, '词库加载失败'));
+        ec.append(el('p', 'muted-p', '错误：' + vocab.error + '。请确认 data/ 词库文件可访问，然后点下面重试。'));
+        var retry = el('button', 'btn primary', '重新加载');
+        retry.type = 'button';
+        retry.onclick = function () { vocab.error = null; vocab.loaded = false; renderVocab(); };
+        ec.append(retry);
+        root.append(ec);
+      } else {
+        var wrap = el('div', 'vocab-grid');
+        wrap.append(el('div', 'vocab-skeleton'));
+        wrap.append(el('div', 'vocab-skeleton'));
+        wrap.append(el('p', 'vocab-note', '正在加载词库（四级 / 六级 / 雅思 / 工业），首次打开需要几秒…'));
+        root.append(wrap);
+      }
+      return;
+    }
+
+    ensureNewQueue();
+    var s = vocabToday();
+    var target = state.vocab.settings.dailyNew;
+    var remaining = Math.max(0, target - s.new);
+    var learned = Object.keys(state.vocab.progress).length;
+    var total = selectedUniqueCount();
+    var grid = el('div', 'vocab-grid');
+
+    var plan = el('section', 'card vocab-plan-card');
+    var ph = el('div', 'card-head');
+    ph.append(el('h2', null, '今日计划'));
+    ph.append(el('span', 'meta', '每日新词 ' + target));
+    plan.append(ph);
+    var r1 = el('div', 'vrow');
+    r1.append(el('span', 'vl', '新词'));
+    r1.append(el('span', 'vv green', s.new + ' / ' + target));
+    plan.append(r1);
+    var b1 = el('div', 'bar');
+    var f1 = el('i');
+    f1.style.width = Math.min(100, Math.round(s.new / Math.max(1, target) * 100)) + '%';
+    b1.append(f1);
+    plan.append(b1);
+    var r2 = el('div', 'vrow');
+    r2.append(el('span', 'vl', '随机复习'));
+    r2.append(el('span', 'vv', s.sessions + ' 次 · ' + s.reviews + ' 词'));
+    plan.append(r2);
+    plan.append(el('div', 'hint', s.sessions ? '今日已复习 ' + s.sessions + ' 次，可无限继续' : '复习次数不限，复习完还能再抽'));
+    grid.append(plan);
+
+    var pc = el('section', 'card');
+    var pch = el('div', 'card-head');
+    pch.append(el('h2', null, '词库进度'));
+    pch.append(el('span', 'meta', '已学 ' + learned + ' / ' + total));
+    pc.append(pch);
+    var tb = el('div', 'bar');
+    var tf = el('i');
+    tf.style.width = Math.min(100, Math.round(learned / Math.max(1, total) * 100)) + '%';
+    tb.append(tf);
+    pc.append(tb);
+    VOCAB_IDS.forEach(function (id) {
+      var b = vocab.banks[id];
+      if (!b) return;
+      var row = el('div', 'vocab-bank-row');
+      var name = el('span', 'bn', b.name.replace('CET-4 四级', '四级').replace('CET-6 六级', '六级').replace('IELTS 雅思', '雅思'));
+      row.append(name);
+      var bar = el('div', 'bar');
+      var fill = el('i');
+      var bc = bankLearnedCount(id);
+      fill.style.width = Math.min(100, Math.round(bc / Math.max(1, b.count) * 100)) + '%';
+      bar.append(fill);
+      row.append(bar);
+      row.append(el('span', 'bc', bc + '/' + b.count));
+      if (!state.vocab.settings.banks[id]) row.style.opacity = '.5';
+      pc.append(row);
+    });
+    pc.append(el('p', 'vocab-note', '六级词库包含四级词汇，已学进度按单词共享。'));
+    grid.append(pc);
+
+    var actions = el('div', 'vocab-actions');
+    var nb = el('button', 'btn-main', remaining > 0 ? '学习今日新词（剩 ' + remaining + '）' : '今日新词已完成');
+    nb.type = 'button';
+    nb.disabled = remaining <= 0;
+    nb.onclick = startNewSession;
+    actions.append(nb);
+    var rb = el('button', 'btn-soft', '随机复习 · ' + state.vocab.settings.reviewCount + ' 词');
+    rb.type = 'button';
+    rb.onclick = startReviewSession;
+    actions.append(rb);
+    grid.append(actions);
+
+    var setRow = el('div', 'vocab-settings-row');
+    var setMain = el('div', 'vs-main');
+    setMain.append(document.createTextNode('学习计划'));
+    setMain.append(el('b', null, '每日新词 ' + target + ' · 每次复习 ' + state.vocab.settings.reviewCount));
+    setRow.append(setMain);
+    var edit = el('button', 'link-btn', '修改 ›');
+    edit.type = 'button';
+    edit.onclick = function () { vocabScreen = 'plan'; renderVocab(); window.scrollTo(0, 0); };
+    setRow.append(edit);
+    grid.append(setRow);
+
+    root.append(grid);
+  }
+  function renderVocabPlan(root) {
+    var head = el('header', 'page-head');
+    var left = el('div');
+    var back = el('button', 'back-link', '← 返回单词');
+    back.type = 'button';
+    back.onclick = function () { vocabScreen = 'main'; renderVocab(); };
+    left.append(back);
+    left.append(el('h1', null, '学习计划'));
+    left.append(el('p', 'sub', '改完立即生效，不用重启'));
+    head.append(left);
+    root.append(head);
+
+    var grid = el('div', 'vocab-grid');
+    var daily = el('section', 'card plan-card');
+    var dl = el('div', 'plan-line');
+    dl.append(el('div', 'k', '每日新词数量'));
+    var dv = el('div', 'v', String(state.vocab.settings.dailyNew));
+    dl.append(dv);
+    daily.append(dl);
+    daily.append(el('div', 'plan-sub', '5 – 100 个 · 每天从所选词库里抽新词'));
+    var dr = el('input');
+    dr.type = 'range';
+    dr.min = '5'; dr.max = '100'; dr.step = '5';
+    dr.value = String(state.vocab.settings.dailyNew);
+    dr.addEventListener('input', function () {
+      state.vocab.settings.dailyNew = Number(dr.value);
+      dv.textContent = dr.value;
+      save();
+    });
+    daily.append(dr);
+    grid.append(daily);
+
+    var review = el('section', 'card plan-card');
+    var rl = el('div', 'plan-line');
+    rl.append(el('div', 'k', '每次随机复习数量'));
+    var rv = el('div', 'v', String(state.vocab.settings.reviewCount));
+    rl.append(rv);
+    review.append(rl);
+    review.append(el('div', 'plan-sub', '5 – 100 个 · 从背过的词里纯随机抽'));
+    var rr = el('input');
+    rr.type = 'range';
+    rr.min = '5'; rr.max = '100'; rr.step = '5';
+    rr.value = String(state.vocab.settings.reviewCount);
+    rr.addEventListener('input', function () {
+      state.vocab.settings.reviewCount = Number(rr.value);
+      rv.textContent = rr.value;
+      save();
+    });
+    review.append(rr);
+    grid.append(review);
+
+    var freq = el('section', 'card');
+    var fh = el('div', 'card-head');
+    fh.append(el('h2', null, '一天复习次数'));
+    fh.append(el('span', 'badge', '不限次数'));
+    freq.append(fh);
+    freq.append(el('p', 'muted-p', '每次复习完可以继续点「随机复习」，想复习几轮就复习几轮。'));
+    grid.append(freq);
+
+    var banks = el('section', 'card');
+    var bh = el('div', 'card-head');
+    bh.append(el('h2', null, '参与学习的词库'));
+    bh.append(el('span', 'meta', '至少开一个'));
+    banks.append(bh);
+    VOCAB_IDS.forEach(function (id) {
+      var b = vocab.banks[id];
+      if (!b) return;
+      var row = el('div', 'plan-row');
+      var prl = el('div', 'pr-l');
+      prl.append(el('b', null, b.name));
+      prl.append(el('span', null, b.count + ' 词' + (id === 'cet6' ? ' · 含四级' : '')));
+      row.append(prl);
+      var tg = el('button', 'toggle' + (state.vocab.settings.banks[id] ? ' on' : ''));
+      tg.type = 'button';
+      tg.setAttribute('role', 'switch');
+      tg.setAttribute('aria-checked', state.vocab.settings.banks[id] ? 'true' : 'false');
+      tg.append(el('i'));
+      tg.onclick = function () {
+        var turnOn = !state.vocab.settings.banks[id];
+        var any = false;
+        VOCAB_IDS.forEach(function (k) {
+          var on = k === id ? turnOn : state.vocab.settings.banks[k];
+          if (on && vocab.banks[k]) any = true;
+        });
+        if (!any) { toast('至少要保留一个词库'); return; }
+        state.vocab.settings.banks[id] = turnOn;
+        state.vocab.newQueue.ids = [];
+        save();
+        renderVocab();
+      };
+      row.append(tg);
+      banks.append(row);
+    });
+    banks.append(el('p', 'vocab-note', '关闭词库只影响新词抽取，已学单词和进度都会保留。'));
+    grid.append(banks);
+
+    var saveBtn = el('button', 'btn-main', '保存并返回');
+    saveBtn.type = 'button';
+    saveBtn.onclick = function () {
+      state.vocab.newQueue.ids = [];
+      ensureNewQueue();
+      save();
+      vocabScreen = 'main';
+      renderVocab();
+    };
+    grid.append(saveBtn);
+    root.append(grid);
+  }
+  function renderVocabSession(root) {
+    if (!vocabSession) { vocabScreen = 'main'; renderVocab(); return; }
+    var total = vocabSession.queue.length;
+    if (vocabSession.done) {
+      var done = el('section', 'card session-done');
+      var correct = 0, mid = 0, bad = 0;
+      for (var k in vocabSession.ratings) {
+        if (!Object.prototype.hasOwnProperty.call(vocabSession.ratings, k)) continue;
+        var q = vocabSession.ratings[k];
+        if (q >= 5) correct++; else if (q >= 3) mid++; else bad++;
+      }
+      done.append(el('div', 'done-title', vocabSession.mode === 'new' ? '今日新词完成' : '本轮复习完成'));
+      done.append(el('div', 'done-sub', '共 ' + total + ' 词'));
+      var dg = el('div', 'done-grid');
+      [
+        [String(correct), '认识'],
+        [String(mid), '模糊'],
+        [String(bad), '不认识']
+      ].forEach(function (pair) {
+        var cell = el('div', 'dg');
+        cell.append(el('b', null, pair[0]));
+        cell.append(el('span', null, pair[1]));
+        dg.append(cell);
+      });
+      done.append(dg);
+      var btns = el('div', 'vocab-actions');
+      if (vocabSession.mode === 'review') {
+        var again = el('button', 'btn-main', '再来一轮随机复习');
+        again.type = 'button';
+        again.onclick = startReviewSession;
+        btns.append(again);
+      } else {
+        var more = el('button', 'btn-main', '继续复习');
+        more.type = 'button';
+        more.onclick = startReviewSession;
+        btns.append(more);
+      }
+      var back = el('button', 'btn-soft', '返回单词页');
+      back.type = 'button';
+      back.onclick = function () { vocabScreen = 'main'; vocabSession = null; renderVocab(); };
+      btns.append(back);
+      done.append(btns);
+      root.append(done);
+      return;
+    }
+
+    var w = vocabSession.queue[vocabSession.idx];
+    var rec = vocab.lookup[w];
+    if (!rec) {
+      vocabSession.idx++;
+      if (vocabSession.idx >= total) vocabSession.done = true;
+      renderVocab();
+      return;
+    }
+    var item = rec.item;
+    var top = el('div', 'session-top');
+    var quit = el('button', 'st-back', '‹ 退出');
+    quit.type = 'button';
+    quit.onclick = function () { vocabScreen = 'main'; vocabSession = null; renderVocab(); };
+    top.append(quit);
+    top.append(el('div', 'st-count', vocabSession.mode === 'new' ? '新词' : '复习'));
+    top.append(el('div', 'st-count', (vocabSession.idx + 1) + ' / ' + total));
+    root.append(top);
+    var prog = el('div', 'session-progress');
+    var pf = el('i');
+    pf.style.width = Math.round(vocabSession.idx / total * 100) + '%';
+    prog.append(pf);
+    root.append(prog);
+
+    var card = el('section', 'session-card');
+    var tag = el('div', 'session-tag');
+    tag.append(el('span', 'badge', bankName(rec.bank)));
+    tag.append(el('span', 'meta', vocabSession.mode === 'new' ? '今日新词' : '随机复习'));
+    card.append(tag);
+    card.append(el('div', 'session-word', item.w));
+    if (item.p) card.append(el('div', 'session-phon', '/' + item.p + '/'));
+
+    if (vocabSession.mode === 'review' && !vocabSession.revealed) {
+      var reveal = el('div', 'session-reveal', '点击显示释义');
+      reveal.onclick = function () { vocabSession.revealed = true; renderVocab(); };
+      card.append(reveal);
+      root.append(card);
+      root.append(el('div', 'session-hint', '先回忆一下，再点开答案'));
+      return;
+    }
+
+    card.append(el('div', 'session-divider'));
+    card.append(el('div', 'session-zh', item.zh || '暂无释义'));
+    if (item.s && item.s.length) {
+      var ex = el('div', 'session-ex');
+      ex.append(el('div', null, item.s[0].en));
+      ex.append(el('div', 'cn', item.s[0].cn));
+      card.append(ex);
+    }
+    if (item.cols && item.cols.length) {
+      var cols = el('div', 'session-cols');
+      item.cols.forEach(function (c) {
+        var line = el('div', 'col-line');
+        line.append(el('b', null, c.en));
+        line.append(el('span', null, c.zh));
+        cols.append(line);
+      });
+      card.append(cols);
+    }
+    var row = el('div', 'rate-row');
+    [
+      ['bad', '不认识', 1],
+      ['mid', '模糊', 3],
+      ['good', '认识', 5]
+    ].forEach(function (r) {
+      var b = el('button', 'rate-btn ' + r[0], r[1]);
+      b.type = 'button';
+      b.onclick = function () { rateVocab(r[2]); };
+      row.append(b);
+    });
+    card.append(row);
+    card.append(el('div', 'session-hint', '按记忆程度选择，会自动安排下次复习'));
+    root.append(card);
+  }
   /* ---------------- 设置 ---------------- */
   function renderSettings() {
     var root = $('#view-settings');
@@ -989,7 +1725,8 @@
     about.append(el('h2', null, '关于'));
     var ul = el('ul', 'about-list');
     [
-      '个人工作台 v1 · 单文件网页，打开即用',
+      '个人工作台 v1 · 打开即用，词库按需加载',
+      '词库：CET-4 / CET-6 / IELTS / 工业场景（约 9,040 词）',
       '热搜由 GitHub Actions 每小时自动更新（百度热搜 / BBC 中文）',
       '数据只保存在本机浏览器，不会上传服务器',
       '开源地址：github.com/xiaobaiqiudai555/workbench'
@@ -1072,7 +1809,7 @@
 
   /* ---------------- 视图切换 ---------------- */
   function switchView(v) {
-    if (['today', 'week', 'stats', 'settings'].indexOf(v) < 0) v = 'today';
+    if (['today', 'vocab', 'week', 'stats', 'settings'].indexOf(v) < 0) v = 'today';
     view = v;
     var hash = '#/' + v;
     if (location.hash !== hash) {
@@ -1090,7 +1827,9 @@
     window.scrollTo(0, 0);
   }
   function renderAll() {
+    if (view !== 'vocab') document.body.classList.remove('in-session');
     if (view === 'today') renderToday();
+    else if (view === 'vocab') renderVocab();
     else if (view === 'week') renderWeek();
     else if (view === 'stats') renderStats();
     else renderSettings();
@@ -1113,7 +1852,7 @@
     if (se) se.onclick = exportJSON;
 
     var h = location.hash.replace(/^#\/?/, '');
-    view = ['today', 'week', 'stats', 'settings'].indexOf(h) >= 0 ? h : 'today';
+    view = ['today', 'vocab', 'week', 'stats', 'settings'].indexOf(h) >= 0 ? h : 'today';
     selectedDate = ymd(new Date());
     var views = document.querySelectorAll('.view');
     for (var k = 0; k < views.length; k++) {
@@ -1126,7 +1865,7 @@
 
     window.addEventListener('hashchange', function () {
       var hh = location.hash.replace(/^#\/?/, '');
-      if (hh && hh !== view && ['today', 'week', 'stats', 'settings'].indexOf(hh) >= 0) switchView(hh);
+      if (hh && hh !== view && ['today', 'vocab', 'week', 'stats', 'settings'].indexOf(hh) >= 0) switchView(hh);
     });
 
     setInterval(function () {
@@ -1134,8 +1873,7 @@
       if (today !== lastToday) {
         if (selectedDate === lastToday) selectedDate = today;
         lastToday = today;
-        if (view === 'today' || view === 'week' || view === 'stats') renderAll();
-      }
+        if (view === 'today' || view === 'week' || view === 'stats') renderAll();      }
     }, 60000);
   }
 
