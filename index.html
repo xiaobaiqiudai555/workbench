@@ -548,6 +548,41 @@
     return (d.getMonth() + 1) + '/' + d.getDate();
   }
 
+  function fetchWithTimeout(url, ms) {
+    var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+    var opts = { cache: 'default' };
+    if (ctrl) opts.signal = ctrl.signal;
+    return new Promise(function (resolve, reject) {
+      var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, ms) : null;
+      fetch(url, opts).then(function (r) {
+        if (timer) clearTimeout(timer);
+        resolve(r);
+      }, function (e) {
+        if (timer) clearTimeout(timer);
+        reject(e);
+      });
+    });
+  }
+
+  function clearAppCacheAndReload() {
+    var tasks = [];
+    try {
+      if ('caches' in window) {
+        tasks.push(caches.keys().then(function (keys) {
+          return Promise.all(keys.map(function (k) { return caches.delete(k); }));
+        }).catch(function () { /* ignore */ }));
+      }
+    } catch (e) { /* ignore */ }
+    try {
+      if ('serviceWorker' in navigator) {
+        tasks.push(navigator.serviceWorker.getRegistrations().then(function (regs) {
+          return Promise.all(regs.map(function (r) { return r.unregister(); }));
+        }).catch(function () { /* ignore */ }));
+      }
+    } catch (e) { /* ignore */ }
+    Promise.all(tasks).then(function () { location.reload(); }, function () { location.reload(); });
+  }
+
   /* ---------------- 状态 ---------------- */
   function defaultVocabState() {
     return {
@@ -1316,12 +1351,12 @@
     vocab.error = null;
     vocabLoadPromise = (async function () {
       try {
-        var metaRes = await fetch('./data/banks.json', { cache: 'default' });
+        var metaRes = await fetchWithTimeout('./data/banks.json', 20000);
         if (!metaRes.ok) throw new Error('词库索引 HTTP ' + metaRes.status);
         var meta = await metaRes.json();
         var ids = meta.banks.map(function (b) { return b.id; });
         var lists = await Promise.all(ids.map(function (id) {
-          return fetch('./data/' + id + '.json', { cache: 'default' })
+          return fetchWithTimeout('./data/' + id + '.json', 25000)
             .then(function (r) {
               if (!r.ok) throw new Error(id + ' HTTP ' + r.status);
               return r.json();
@@ -1344,7 +1379,9 @@
         vocab.lookup = lookup;
         vocab.loaded = true;
       } catch (e) {
-        vocab.error = (e && e.message) ? e.message : String(e);
+        vocab.error = (e && e.name === 'AbortError')
+          ? '加载超时（网络较慢或词库较大）'
+          : ((e && e.message) ? e.message : String(e));
       } finally {
         vocab.loading = false;
         vocabLoadPromise = null;
@@ -1476,17 +1513,27 @@
       if (vocab.error) {
         var ec = el('section', 'card');
         ec.append(el('h2', null, '词库加载失败'));
-        ec.append(el('p', 'muted-p', '错误：' + vocab.error + '。请确认 data/ 词库文件可访问，然后点下面重试。'));
+        var msg = vocab.error;
+        if (/abort|超时|timeout/i.test(msg)) msg = '加载超时（网络较慢或词库较大）';
+        var online = (typeof navigator.onLine === 'boolean') ? (navigator.onLine ? '在线' : '离线') : '未知';
+        ec.append(el('p', 'muted-p', '错误：' + msg + '。当前网络：' + online + '。'));
+        ec.append(el('p', 'muted-p', '单词页第一次打开需要联网加载约 4MB 词库；PWA 联网成功一次后会缓存，离线也能用。如果一直失败，先清缓存重试。'));
+        var row = el('div', 'btn-row');
         var retry = el('button', 'btn primary', '重新加载');
         retry.type = 'button';
         retry.onclick = function () { vocab.error = null; vocab.loaded = false; renderVocab(); };
-        ec.append(retry);
+        row.append(retry);
+        var clear = el('button', 'btn danger', '清除缓存并重试');
+        clear.type = 'button';
+        clear.onclick = clearAppCacheAndReload;
+        row.append(clear);
+        ec.append(row);
         root.append(ec);
       } else {
         var wrap = el('div', 'vocab-grid');
         wrap.append(el('div', 'vocab-skeleton'));
         wrap.append(el('div', 'vocab-skeleton'));
-        wrap.append(el('p', 'vocab-note', '正在加载词库（四级 / 六级 / 雅思 / 工业），首次打开需要几秒…'));
+        wrap.append(el('p', 'vocab-note', '正在加载词库（四级 / 六级 / 雅思 / 工业，约 4MB），第一次会慢一点；网络慢请稍等…'));
         root.append(wrap);
       }
       return;
@@ -2286,7 +2333,7 @@
       .catch(function (e) {
         zhouyiError = (e && e.message) ? e.message : String(e);
       })
-      .finally(function () {
+      .then(function () {
         zhouyiPromise = null;
         if (view === 'zhouyi') renderZhouyi();
       });

@@ -1,5 +1,5 @@
 /* 工作台 Service Worker：外壳与词库离线缓存，热搜网络优先 */
-const CACHE = 'workbench-v1';
+const CACHE = 'workbench-v2';
 const SHELL = [
   './',
   './index.html',
@@ -7,13 +7,19 @@ const SHELL = [
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/apple-touch-icon.png',
-  './icons/maskable-512.png'
+  './icons/maskable-512.png',
+  './data/banks.json',
+  './data/cet4.json',
+  './data/cet6.json',
+  './data/ielts.json',
+  './data/industrial.json',
+  './data/zhouyi.json'
 ];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE)
-      .then((cache) => cache.addAll(SHELL))
+      .then((cache) => Promise.all(SHELL.map((url) => cache.add(url).catch(() => null))))
       .then(() => self.skipWaiting())
   );
 });
