@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T23:29:39Z",
+ "updatedAt": "2026-12-01T16:20:14Z",
  "sources": {
   "baidu": "ok",
   "bbc": "ok"
@@ -7,86 +7,104 @@
  "baidu": [
   {
    "rank": 1,
-   "word": "习近平对法治宣传教育工作作重要指示",
-   "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E6%B3%95%E6%B2%BB%E5%AE%A3%E4%BC%A0%E6%95%99%E8%82%B2%E5%B7%A5%E4%BD%9C%E4%BD%9C%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA&sa=fyb_news",
-   "hot": 7808636,
+   "word": "习近平同金正恩会谈",
+   "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%90%8C%E9%87%91%E6%AD%A3%E6%81%A9%E4%BC%9A%E8%B0%88&sa=fyb_news",
+   "hot": 7809325,
    "isTop": true
   },
   {
    "rank": 2,
-   "word": "最强厄尔尼诺如何影响今冬",
-   "url": "https://m.baidu.com/s?word=%E6%9C%80%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA%E5%A6%82%E4%BD%95%E5%BD%B1%E5%93%8D%E4%BB%8A%E5%86%AC&sa=fyb_news",
-   "hot": 7713795,
+   "word": "中央决定任职 省委书记为何还要选举",
+   "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E5%86%B3%E5%AE%9A%E4%BB%BB%E8%81%8C+%E7%9C%81%E5%A7%94%E4%B9%A6%E8%AE%B0%E4%B8%BA%E4%BD%95%E8%BF%98%E8%A6%81%E9%80%89%E4%B8%BE&sa=fyb_news",
+   "hot": 7713528,
    "isTop": false
   },
   {
    "rank": 3,
-   "word": "拾金不昧不是拒付酬金的理由",
-   "url": "https://m.baidu.com/s?word=%E6%8B%BE%E9%87%91%E4%B8%8D%E6%98%A7%E4%B8%8D%E6%98%AF%E6%8B%92%E4%BB%98%E9%85%AC%E9%87%91%E7%9A%84%E7%90%86%E7%94%B1&sa=fyb_news",
-   "hot": 7616964,
+   "word": "满身勋章的老兵走了一上午没到检票口",
+   "url": "https://m.baidu.com/s?word=%E6%BB%A1%E8%BA%AB%E5%8B%8B%E7%AB%A0%E7%9A%84%E8%80%81%E5%85%B5%E8%B5%B0%E4%BA%86%E4%B8%80%E4%B8%8A%E5%8D%88%E6%B2%A1%E5%88%B0%E6%A3%80%E7%A5%A8%E5%8F%A3&sa=fyb_news",
+   "hot": 7619573,
    "isTop": false
   },
   {
    "rank": 4,
-   "word": "无人驾驶加速驶向现实生活",
-   "url": "https://m.baidu.com/s?word=%E6%97%A0%E4%BA%BA%E9%A9%BE%E9%A9%B6%E5%8A%A0%E9%80%9F%E9%A9%B6%E5%90%91%E7%8E%B0%E5%AE%9E%E7%94%9F%E6%B4%BB&sa=fyb_news",
-   "hot": 7522866,
+   "word": "中国人的三餐四季 正被世界看见",
+   "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E4%B8%89%E9%A4%90%E5%9B%9B%E5%AD%A3+%E6%AD%A3%E8%A2%AB%E4%B8%96%E7%95%8C%E7%9C%8B%E8%A7%81&sa=fyb_news",
+   "hot": 7522486,
    "isTop": false
   },
   {
    "rank": 5,
-   "word": "捡14万戒指女生拿到酬金 失主道歉",
-   "url": "https://m.baidu.com/s?word=%E6%8D%A114%E4%B8%87%E6%88%92%E6%8C%87%E5%A5%B3%E7%94%9F%E6%8B%BF%E5%88%B0%E9%85%AC%E9%87%91+%E5%A4%B1%E4%B8%BB%E9%81%93%E6%AD%89&sa=fyb_news",
-   "hot": 7427325,
+   "word": "首批去鹤岗买房的人现在如何了",
+   "url": "https://m.baidu.com/s?word=%E9%A6%96%E6%89%B9%E5%8E%BB%E9%B9%A4%E5%B2%97%E4%B9%B0%E6%88%BF%E7%9A%84%E4%BA%BA%E7%8E%B0%E5%9C%A8%E5%A6%82%E4%BD%95%E4%BA%86&sa=fyb_news",
+   "hot": 7429119,
    "isTop": false
   },
   {
    "rank": 6,
-   "word": "近千名大学生被卷入引流黑产",
-   "url": "https://m.baidu.com/s?word=%E8%BF%91%E5%8D%83%E5%90%8D%E5%A4%A7%E5%AD%A6%E7%94%9F%E8%A2%AB%E5%8D%B7%E5%85%A5%E5%BC%95%E6%B5%81%E9%BB%91%E4%BA%A7&sa=fyb_news",
-   "hot": 7330660,
+   "word": "为什么大家不爱发朋友圈了",
+   "url": "https://m.baidu.com/s?word=%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%A7%E5%AE%B6%E4%B8%8D%E7%88%B1%E5%8F%91%E6%9C%8B%E5%8F%8B%E5%9C%88%E4%BA%86&sa=fyb_news",
+   "hot": 7329287,
    "isTop": false
   },
   {
    "rank": 7,
-   "word": "8颗脐橙188元 商家称仅0.01%贵族能吃",
-   "url": "https://m.baidu.com/s?word=8%E9%A2%97%E8%84%90%E6%A9%99188%E5%85%83+%E5%95%86%E5%AE%B6%E7%A7%B0%E4%BB%850.01%25%E8%B4%B5%E6%97%8F%E8%83%BD%E5%90%83&sa=fyb_news",
-   "hot": 7232933,
+   "word": "金正恩首次对中国国事访问",
+   "url": "https://m.baidu.com/s?word=%E9%87%91%E6%AD%A3%E6%81%A9%E9%A6%96%E6%AC%A1%E5%AF%B9%E4%B8%AD%E5%9B%BD%E5%9B%BD%E4%BA%8B%E8%AE%BF%E9%97%AE&sa=fyb_news",
+   "hot": 7238890,
    "isTop": false
   },
   {
    "rank": 8,
-   "word": "人民日报评88元20只“红烧小鸡”",
-   "url": "https://m.baidu.com/s?word=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%8488%E5%85%8320%E5%8F%AA%E2%80%9C%E7%BA%A2%E7%83%A7%E5%B0%8F%E9%B8%A1%E2%80%9D&sa=fyb_news",
-   "hot": 7141204,
+   "word": "苹果彻底告别刘海屏",
+   "url": "https://m.baidu.com/s?word=%E8%8B%B9%E6%9E%9C%E5%BD%BB%E5%BA%95%E5%91%8A%E5%88%AB%E5%88%98%E6%B5%B7%E5%B1%8F&sa=fyb_news",
+   "hot": 7137028,
    "isTop": false
   },
   {
    "rank": 9,
-   "word": "王力宏李靓蕾调解全程零交流",
-   "url": "https://m.baidu.com/s?word=%E7%8E%8B%E5%8A%9B%E5%AE%8F%E6%9D%8E%E9%9D%93%E8%95%BE%E8%B0%83%E8%A7%A3%E5%85%A8%E7%A8%8B%E9%9B%B6%E4%BA%A4%E6%B5%81&sa=fyb_news",
-   "hot": 7042777,
+   "word": "35岁保时捷女销冠再夺第一",
+   "url": "https://m.baidu.com/s?word=35%E5%B2%81%E4%BF%9D%E6%97%B6%E6%8D%B7%E5%A5%B3%E9%94%80%E5%86%A0%E5%86%8D%E5%A4%BA%E7%AC%AC%E4%B8%80&sa=fyb_news",
+   "hot": 7047481,
    "isTop": false
   },
   {
    "rank": 10,
-   "word": "吴宜泽连丢两赛点后6-5绝杀霍尔特",
-   "url": "https://m.baidu.com/s?word=%E5%90%B4%E5%AE%9C%E6%B3%BD%E8%BF%9E%E4%B8%A2%E4%B8%A4%E8%B5%9B%E7%82%B9%E5%90%8E6-5%E7%BB%9D%E6%9D%80%E9%9C%8D%E5%B0%94%E7%89%B9&sa=fyb_news",
-   "hot": 6943770,
+   "word": "太飒了！三位歼-11BS女飞行员同框",
+   "url": "https://m.baidu.com/s?word=%E5%A4%AA%E9%A3%92%E4%BA%86%EF%BC%81%E4%B8%89%E4%BD%8D%E6%AD%BC-11BS%E5%A5%B3%E9%A3%9E%E8%A1%8C%E5%91%98%E5%90%8C%E6%A1%86&sa=fyb_news",
+   "hot": 6952424,
    "isTop": false
   }
  ],
  "intl": [
   {
-   "title": "金正恩將訪華，中方首次定性為「國事訪問」",
-   "url": "https://www.bbc.com/zhongwen/articles/cmly741wqgnlo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-11-30T08:20:13Z",
+   "title": "金正恩國事訪問中國並與習近平會談 目前我們都知道什麼",
+   "url": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-01T11:51:23Z",
    "source": "BBC 中文"
   },
   {
-   "title": "西班牙大選變天：右翼聯盟國會過半 終結桑切斯八年執政",
-   "url": "https://www.bbc.com/zhongwen/articles/cmze76l62ewpo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-11-30T09:29:55Z",
+   "title": "Nvidia：揭秘這家遊戲晶片製造商如何成為市值數兆美元的AI巨頭",
+   "url": "https://www.bbc.com/zhongwen/articles/cmvg2vypq11xo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-01T07:11:26Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "黃仁勳涉「中國間諜」爭議，赴國會接受質詢",
+   "url": "https://www.bbc.com/zhongwen/articles/cq8e0yexzd5go/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-01T09:41:38Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "「我還是個孩子，他們強迫我和男人睡覺」：印尼島女孩被迫生育並淪為「奴隸」",
+   "url": "https://www.bbc.com/zhongwen/articles/cqlyjgdrdk4yo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-01T06:55:12Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "西班牙右翼上台對歐洲意味著什麼？",
+   "url": "https://www.bbc.com/zhongwen/articles/ckvg2wlpr7zvo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-01T03:36:16Z",
    "source": "BBC 中文"
   },
   {
@@ -96,33 +114,9 @@
    "source": "BBC 中文"
   },
   {
-   "title": "國際刑警組織「銀色通緝令」：新機制會否被中國、俄羅斯濫用？",
-   "url": "https://www.bbc.com/zhongwen/articles/c6074md4x093o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-11-30T14:55:33Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "被美防長赫格塞斯稱為導師的牧師，主張廢除女性投票權",
-   "url": "https://www.bbc.com/zhongwen/articles/c6m2lvyxgvkeo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-11-30T06:02:39Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "台灣「九合一」選舉結果分析：蔣萬安連任、綠營翻轉六縣市、各黨備戰2028",
+   "title": "選後分析：蔣萬安連任、綠營翻轉六縣市、各黨備戰2028",
    "url": "https://www.bbc.com/zhongwen/articles/cqr7g0k8ek4no/trad?at_medium=RSS&at_campaign=rss",
    "pubDate": "2026-11-29T10:39:13Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "台灣「九合一」選舉與核電公投：開票結果實時更新",
-   "url": "https://www.bbc.com/zhongwen/articles/ck0jxz70e4z5o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-11-28T08:31:23Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "台灣九合一選舉：沈伯洋承認敗選 蔣萬安連任台北市長",
-   "url": "https://www.bbc.com/zhongwen/live/c60evlqlpx32t/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-11-28T00:00:00Z",
    "source": "BBC 中文"
   },
   {
@@ -132,9 +126,15 @@
    "source": "BBC 中文"
   },
   {
-   "title": "獨自上高級餐廳，為何成為「照顧自己」的新潮流？",
-   "url": "https://www.bbc.com/zhongwen/articles/c539g7vwwv2do/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-11-30T04:57:26Z",
+   "title": "台灣九合一選舉：沈伯洋承認敗選 蔣萬安連任台北市長",
+   "url": "https://www.bbc.com/zhongwen/live/c60evlqlpx32t/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-11-28T00:00:00Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "金正恩將訪華，中方首次定性為「國事訪問」",
+   "url": "https://www.bbc.com/zhongwen/articles/cmly741wqgnlo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-11-30T08:20:13Z",
    "source": "BBC 中文"
   }
  ]
