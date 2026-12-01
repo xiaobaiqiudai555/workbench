@@ -2443,9 +2443,9 @@
     root.innerHTML = '';
     var head = el('header', 'page-head');
     var left = el('div');
-    var back = el('button', 'fitness-back', '‹ 返回设置');
+    var back = el('button', 'fitness-back', '‹ 返回今日');
     back.type = 'button';
-    back.onclick = function () { switchView('settings'); };
+    back.onclick = function () { switchView('today'); };
     left.append(back);
     left.append(el('h1', null, '周易'));
     left.append(el('p', 'sub', '三枚铜钱 · 六爻成卦'));
