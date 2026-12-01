@@ -300,6 +300,46 @@
   body.in-fitness .tabbar{display:none}
   @media (max-width:900px){body.in-fitness .main{padding-bottom:24px}}
   @media (max-width:380px){.f-week-grid{grid-template-columns:repeat(2,1fr)}.f-item .f-detail{display:none}}
+  /* 周易模块 */
+  #view-zhouyi{max-width:820px}
+  .zy-grid{display:flex;flex-direction:column;gap:12px}
+  .zy-lead{font-size:13px;color:var(--sub);line-height:1.75}
+  .zy-question{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+  .zy-question input{width:100%;border:1px solid #e2e8f0;border-radius:10px;padding:10px 12px;font-size:14px;outline:none;background:#fff}
+  .zy-question input:focus{border-color:var(--teal)}
+  .zy-cast{width:100%;padding:14px;border-radius:14px;background:var(--teal);color:#fff;font-weight:800;font-size:15px}
+  .zy-cast:disabled{background:#d9e2e9;cursor:not-allowed}
+  .zy-hero{background:linear-gradient(135deg,#fbf7ef,#f6f1e6);border-radius:16px;padding:16px;border:1px solid #f0e8d8}
+  .zy-hero .zy-top{display:flex;align-items:center;gap:14px}
+  .zy-symbol{width:52px;height:52px;border-radius:50%;background:#f2e6c8;color:#7a5a1e;display:grid;place-items:center;font-size:24px;font-weight:800;flex:none}
+  .zy-title h2{font-size:24px;font-weight:800;color:#2f2412}
+  .zy-title p{font-size:12px;color:#8a764f;margin-top:2px}
+  .zy-tag{display:inline-block;font-size:10px;font-weight:700;color:#8a6a22;background:#f2e6c8;border-radius:99px;padding:2px 8px;margin-bottom:4px}
+  .zy-figure{margin-top:14px;display:flex;flex-direction:column;gap:6px}
+  .zy-row{display:flex;align-items:center;gap:8px;height:20px}
+  .zy-row .zy-lbl{width:30px;flex:none;text-align:right;font-size:10px;color:#a08b63;font-family:"Songti SC","SimSun",serif}
+  .zy-bars{flex:1;display:flex;gap:6px;min-width:0}
+  .zy-bar{height:9px;border-radius:2px;background:#3b2f18;flex:1}
+  .zy-move{flex:none;font-size:9px;font-weight:700;color:#b45309;background:#fef3c7;border-radius:99px;padding:1px 5px}
+  .zy-move-space{width:20px;flex:none}
+  .zy-sec{margin-top:14px;padding-top:14px;border-top:1px dashed #eadfc9}
+  .zy-sec h3{font-size:13px;font-weight:800;color:#6b5423;margin-bottom:6px}
+  .zy-original{font-family:"Songti SC","STSong","SimSun",serif;font-size:16px;line-height:1.9;color:#2f2a20;white-space:pre-wrap}
+  .zy-white{font-size:12px;line-height:1.8;color:#7b6f58;margin-top:6px;white-space:pre-wrap}
+  .zy-moves{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+  .zy-moves span{font-size:12px;font-weight:700;color:#8a5a00;background:#f7ead1;border-radius:99px;padding:3px 9px}
+  .zy-secondary{background:#fff;border-radius:16px;padding:16px;border:1px solid rgba(15,23,42,.03);box-shadow:var(--shadow)}
+  .zy-secondary .zy-name{font-size:18px;font-weight:800;color:#2f2412}
+  .zy-secondary .zy-sub{font-size:12px;color:#8a764f;margin-top:2px}
+  .zy-details{margin-top:12px;font-size:12px;color:var(--sub)}
+  .zy-details summary{cursor:pointer;color:var(--teal-deep);font-weight:600}
+  .zy-coin-row{display:flex;align-items:center;gap:10px;padding:4px 0;font-size:12px;color:var(--sub)}
+  .zy-coin-row b{color:var(--ink);width:48px}
+  .zy-coin{display:inline-block;min-width:16px;text-align:center;font-weight:700}
+  .zy-coin.h{color:#b45309}
+  .zy-coin.t{color:#94a3b8}
+  .in-zhouyi .tabbar{display:none}
+  @media (max-width:900px){body.in-zhouyi .main{padding-bottom:24px}}
   /* 设置 */
   .muted-p{font-size:13px;color:var(--sub);line-height:1.75;margin-top:8px}
   .btn-row{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
@@ -373,6 +413,7 @@
     <section class="view" id="view-today" aria-label="今日"></section>
     <section class="view" id="view-vocab" aria-label="单词" hidden></section>
     <section class="view" id="view-fitness" aria-label="健身" hidden></section>
+    <section class="view" id="view-zhouyi" aria-label="周易" hidden></section>
     <section class="view" id="view-week" aria-label="周矩阵" hidden></section>
     <section class="view" id="view-stats" aria-label="统计" hidden></section>
     <section class="view" id="view-settings" aria-label="设置" hidden></section>
@@ -590,6 +631,13 @@
   var fitnessPart = '胸';
   var fitnessAnalyzing = false;
   var fitnessError = '';
+  var zhouyiData = null;
+  var zhouyiPromise = null;
+  var zhouyiError = '';
+  var zhouyiCast = null;
+  var zhouyiCasting = false;
+  var zhouyiQuestion = '';
+  var zhouyiAi = { text: '', error: '', loading: false };
 
   function save() {
     clearTimeout(saveTimer);
@@ -1944,12 +1992,14 @@
     if (!v) { toast('API Key 不能为空'); return; }
     try { localStorage.setItem('workbench.aiKey', v); } catch (e) { toast('保存失败'); return; }
     toast('已保存 API Key（仅本机）');
-    renderFitness();
+    if (view === 'fitness') renderFitness();
+    else if (view === 'zhouyi') renderZhouyi();
   }
   function aiKeyClear() {
     try { localStorage.removeItem('workbench.aiKey'); } catch (e) { /* ignore */ }
     toast('已清除 API Key');
-    renderFitness();
+    if (view === 'fitness') renderFitness();
+    else if (view === 'zhouyi') renderZhouyi();
   }
   function maskKey(k) {
     if (!k) return '';
@@ -2207,6 +2257,362 @@
 
     root.append(grid);
   }
+  /* ---------------- 周易模块 ---------------- */
+  function loadZhouyiData() {
+    if (zhouyiData) return Promise.resolve();
+    if (zhouyiPromise) return zhouyiPromise;
+    zhouyiError = '';
+    zhouyiPromise = fetch('./data/zhouyi.json', { cache: 'default' })
+      .then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+      })
+      .then(function (d) {
+        var byBits = {}, byId = {};
+        (d.hexagrams || []).forEach(function (h) {
+          byBits[h.bits.join('')] = h;
+          byId[h.id] = h;
+        });
+        if (Object.keys(byBits).length !== 64) throw new Error('卦数据不完整');
+        zhouyiData = { list: d.hexagrams, byBits: byBits, byId: byId };
+      })
+      .catch(function (e) {
+        zhouyiError = (e && e.message) ? e.message : String(e);
+      })
+      .finally(function () {
+        zhouyiPromise = null;
+        if (view === 'zhouyi') renderZhouyi();
+      });
+    return zhouyiPromise;
+  }
+  function openZhouyi() {
+    zhouyiCast = null;
+    zhouyiCasting = false;
+    zhouyiQuestion = '';
+    zhouyiAi = { text: '', error: '', loading: false };
+    switchView('zhouyi');
+  }
+  function zyFigure(cast, which) {
+    var box = el('div', 'zy-figure');
+    var data = which === 'changed' ? cast.changed : cast.primary;
+    for (var i = 5; i >= 0; i--) {
+      var row = el('div', 'zy-row');
+      var line = data.lines[i] || (cast.primary.lines[i] || {});
+      row.append(el('span', 'zy-lbl', line.name || ''));
+      var bars = el('div', 'zy-bars');
+      var bit = which === 'changed'
+        ? (cast.moving[i] ? 1 - cast.lines[i] : cast.lines[i])
+        : cast.lines[i];
+      if (bit) {
+        bars.append(el('span', 'zy-bar'));
+      } else {
+        bars.append(el('span', 'zy-bar'));
+        bars.append(el('span', 'zy-bar'));
+      }
+      row.append(bars);
+      if (which === 'primary' && cast.moving[i]) row.append(el('span', 'zy-move', '动'));
+      else row.append(el('span', 'zy-move-space'));
+      box.append(row);
+    }
+    return box;
+  }
+  function castZhouyi(question) {
+    if (!zhouyiData) {
+      loadZhouyiData().then(function () { if (zhouyiData) castZhouyi(question); });
+      return;
+    }
+    if (zhouyiCasting) return;
+    zhouyiQuestion = String(question || '').trim();
+    zhouyiCasting = true;
+    zhouyiCast = null;
+    zhouyiAi = { text: '', error: '', loading: false };
+    renderZhouyi();
+    setTimeout(function () {
+      var coins = [], lines = [], moving = [];
+      for (var i = 0; i < 6; i++) {
+        var c = [Math.random() < 0.5 ? 1 : 0, Math.random() < 0.5 ? 1 : 0, Math.random() < 0.5 ? 1 : 0];
+        var sum = c.reduce(function (a, b) { return a + (b ? 3 : 2); }, 0);
+        coins.push({ faces: c, sum: sum });
+        lines.push(sum === 7 || sum === 9 ? 1 : 0);
+        moving.push(sum === 6 || sum === 9);
+      }
+      var primary = zhouyiData.byBits[lines.join('')];
+      var changedBits = lines.map(function (b, i) { return moving[i] ? 1 - b : b; });
+      var changed = zhouyiData.byBits[changedBits.join('')];
+      if (!primary || !changed) {
+        zhouyiCasting = false;
+        zhouyiError = '成卦失败，请再摇一次';
+        renderZhouyi();
+        return;
+      }
+      zhouyiCast = {
+        question: zhouyiQuestion,
+        coins: coins,
+        lines: lines,
+        moving: moving,
+        primary: primary,
+        changed: changed,
+        hasMove: moving.some(Boolean)
+      };
+      zhouyiCasting = false;
+      renderZhouyi();
+    }, 700);
+  }
+  function zhouyiPromptText() {
+    var c = zhouyiCast;
+    var parts = [];
+    parts.push('所问之事：' + (c.question || '（未填写具体问题）'));
+    parts.push('本卦：' + c.primary.image + '（' + c.primary.name + '）');
+    if (c.changed && c.changed.id !== c.primary.id) {
+      parts.push('变卦：' + c.changed.image + '（' + c.changed.name + '）');
+    }
+    var mv = [];
+    for (var i = 0; i < 6; i++) {
+      if (c.moving[i]) mv.push(c.primary.lines[i].name + '：' + c.primary.lines[i].text);
+    }
+    parts.push(mv.length ? '动爻：\n' + mv.join('\n') : '动爻：无（六爻皆静）');
+    parts.push('本卦卦辞：' + c.primary.guaci);
+    if (c.primary.guaciWhite) parts.push('本卦白话：' + c.primary.guaciWhite);
+    if (c.changed && c.changed.id !== c.primary.id) {
+      parts.push('变卦卦辞：' + c.changed.guaci);
+      if (c.changed.guaciWhite) parts.push('变卦白话：' + c.changed.guaciWhite);
+    }
+    return parts.join('\n') +
+      '\n\n请用现代白话解读，结合所问之事，分点说明：\n1. 卦象主旨\n2. 当前处境与提醒\n3. 可执行的建议\n要求：250–400字，理性务实，不宣扬迷信，不编造未提供的信息。';
+  }
+  async function askZhouyiAi() {
+    if (zhouyiAi.loading || !zhouyiCast) return;
+    var key = aiKeyGet();
+    if (!key) { zhouyiAi.error = '请先填写 DeepSeek API Key'; renderZhouyi(); return; }
+    zhouyiAi.loading = true;
+    zhouyiAi.error = '';
+    renderZhouyi();
+    var ctrl = new AbortController();
+    var timer = setTimeout(function () { ctrl.abort(); }, 45000);
+    try {
+      var res = await fetch('https://api.deepseek.com/chat/completions', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + key },
+        body: JSON.stringify({
+          model: 'deepseek-chat',
+          messages: [
+            { role: 'system', content: '你熟悉《周易》，解读理性、务实，不宣扬迷信，不编造数据。' },
+            { role: 'user', content: zhouyiPromptText() }
+          ],
+          temperature: 0.7,
+          max_tokens: 800
+        }),
+        signal: ctrl.signal
+      });
+      clearTimeout(timer);
+      if (!res.ok) {
+        var msg = res.status === 401 ? 'API Key 无效或已过期' : res.status === 402 ? 'API 余额不足' : '接口返回 HTTP ' + res.status;
+        throw new Error(msg);
+      }
+      var data = await res.json();
+      var text = data && data.choices && data.choices[0] && data.choices[0].message ? data.choices[0].message.content : '';
+      if (!text) throw new Error('接口没有返回解卦内容');
+      zhouyiAi.text = String(text).trim();
+    } catch (e) {
+      clearTimeout(timer);
+      zhouyiAi.error = e && e.name === 'AbortError' ? '请求超时，请稍后再试' : ((e && e.message) ? e.message : '解卦失败，请检查网络或 Key');
+    } finally {
+      zhouyiAi.loading = false;
+      if (view === 'zhouyi') renderZhouyi();
+    }
+  }
+  function renderZhouyi() {
+    var root = $('#view-zhouyi');
+    if (!root) return;
+    root.innerHTML = '';
+    var head = el('header', 'page-head');
+    var left = el('div');
+    var back = el('button', 'fitness-back', '‹ 返回设置');
+    back.type = 'button';
+    back.onclick = function () { switchView('settings'); };
+    left.append(back);
+    left.append(el('h1', null, '周易'));
+    left.append(el('p', 'sub', '三枚铜钱 · 六爻成卦'));
+    head.append(left, el('div', 'pill', '诚心起卦'));
+    root.append(head);
+
+    if (!zhouyiData && !zhouyiError) loadZhouyiData();
+    if (zhouyiError && !zhouyiData) {
+      var ec = el('section', 'card');
+      ec.append(el('h2', null, '卦数据加载失败'));
+      ec.append(el('p', 'muted-p', '错误：' + zhouyiError + '。请确认 data/zhouyi.json 可访问后重试。'));
+      var retry = el('button', 'btn primary', '重新加载');
+      retry.type = 'button';
+      retry.onclick = function () { zhouyiError = ''; zhouyiData = null; renderZhouyi(); };
+      ec.append(retry);
+      root.append(ec);
+      return;
+    }
+    if (!zhouyiData) {
+      var sk = el('div', 'vocab-grid');
+      sk.append(el('div', 'vocab-skeleton'));
+      sk.append(el('p', 'vocab-note', '正在加载六十四卦…'));
+      root.append(sk);
+      return;
+    }
+
+    if (zhouyiCasting) {
+      var cc = el('section', 'card');
+      cc.append(el('h2', null, '铜钱摇动中…'));
+      cc.append(el('p', 'zy-lead', '心中默念所问之事，六爻正在成形。'));
+      root.append(cc);
+      return;
+    }
+
+    if (!zhouyiCast) {
+      var intro = el('section', 'card');
+      intro.append(el('h2', null, '起卦'));
+      intro.append(el('p', 'zy-lead', '静心默念所问之事，三枚铜钱摇六次，从下往上成卦。'));
+      var wrap = el('div', 'zy-question');
+      var q = el('input');
+      q.type = 'text';
+      q.maxLength = 80;
+      q.placeholder = '所问之事（可留空）';
+      q.value = zhouyiQuestion;
+      wrap.append(q);
+      var btn = el('button', 'zy-cast', '摇一卦');
+      btn.type = 'button';
+      btn.onclick = function () { castZhouyi(q.value); };
+      wrap.append(btn);
+      intro.append(wrap);
+      intro.append(el('p', 'ai-note', '起卦结果只在当前页面显示，刷新或离开即清空，不留记录。'));
+      root.append(intro);
+      return;
+    }
+
+    var cast = zhouyiCast;
+    var primary = cast.primary;
+    var changed = cast.changed;
+    var grid = el('div', 'zy-grid');
+
+    var hero = el('section', 'card zy-hero');
+    var top = el('div', 'zy-top');
+    top.append(el('div', 'zy-symbol', '易'));
+    var ti = el('div', 'zy-title');
+    ti.append(el('span', 'zy-tag', '本卦'));
+    ti.append(el('h2', null, primary.image));
+    ti.append(el('p', null, primary.name + ' · ' + primary.summary));
+    top.append(ti);
+    hero.append(top);
+    if (cast.question) hero.append(el('p', 'zy-white', '所问：' + cast.question));
+    hero.append(zyFigure(cast, 'primary'));
+
+    var gs = el('div', 'zy-sec');
+    gs.append(el('h3', null, '本卦 · 卦辞'));
+    gs.append(el('div', 'zy-original', primary.guaci));
+    if (primary.guaciWhite) gs.append(el('div', 'zy-white', primary.guaciWhite));
+    hero.append(gs);
+
+    var mvIndexes = [];
+    for (var i = 0; i < 6; i++) if (cast.moving[i]) mvIndexes.push(i);
+    if (mvIndexes.length) {
+      var ms = el('div', 'zy-sec');
+      ms.append(el('h3', null, '动爻'));
+      var chips = el('div', 'zy-moves');
+      mvIndexes.forEach(function (idx) { chips.append(el('span', null, primary.lines[idx].name)); });
+      ms.append(chips);
+      hero.append(ms);
+      mvIndexes.forEach(function (idx) {
+        var line = primary.lines[idx];
+        var block = el('div', 'zy-sec');
+        block.append(el('h3', null, line.name + ' · 爻辞'));
+        block.append(el('div', 'zy-original', line.text));
+        if (line.white) block.append(el('div', 'zy-white', line.white));
+        hero.append(block);
+      });
+    } else {
+      hero.append(el('p', 'zy-white', '六爻皆静，以本卦卦辞为主；如想问变化趋势，可再摇一卦。'));
+    }
+
+    var det = el('details', 'zy-details');
+    det.append(el('summary', null, '查看摇卦明细（六爻）'));
+    for (var j = 5; j >= 0; j--) {
+      var coin = cast.coins[j];
+      var ln = primary.lines[j];
+      var row = el('div', 'zy-coin-row');
+      row.append(el('b', null, ln.name));
+      var faces = el('span');
+      coin.faces.forEach(function (f, k) {
+        faces.append(el('span', 'zy-coin ' + (f ? 'h' : 't'), f ? '正' : '反'));
+        if (k < 2) faces.append(document.createTextNode(' '));
+      });
+      row.append(faces);
+      var kind = coin.sum === 9 ? '老阳 → 阳' : coin.sum === 6 ? '老阴 → 阴' : coin.sum === 7 ? '少阳' : '少阴';
+      row.append(el('span', null, '（' + coin.sum + '）' + kind + (cast.moving[j] ? ' · 动' : '')));
+      det.append(row);
+    }
+    hero.append(det);
+    grid.append(hero);
+
+    if (changed && changed.id !== primary.id) {
+      var ccard = el('section', 'zy-secondary');
+      ccard.append(el('span', 'zy-tag', '变卦'));
+      ccard.append(el('div', 'zy-name', changed.image));
+      ccard.append(el('div', 'zy-sub', changed.name + ' · ' + changed.summary));
+      ccard.append(zyFigure(cast, 'changed'));
+      var cs = el('div', 'zy-sec');
+      cs.append(el('h3', null, '变卦 · 卦辞'));
+      cs.append(el('div', 'zy-original', changed.guaci));
+      if (changed.guaciWhite) cs.append(el('div', 'zy-white', changed.guaciWhite));
+      ccard.append(cs);
+      grid.append(ccard);
+    }
+
+    var ai = el('section', 'card ai-card');
+    var ah = el('div', 'card-head');
+    var at = el('div', 'hot-title');
+    at.append(el('h2', null, 'AI 解卦'));
+    at.append(el('span', 'badge', '联网'));
+    ah.append(at);
+    ai.append(ah);
+    if (zhouyiAi.text) ai.append(el('div', 'ai-text', zhouyiAi.text));
+    else ai.append(el('p', 'vocab-note', '还没有解卦结果。点下方按钮，结合所问之事生成解读。'));
+    var key = aiKeyGet();
+    if (key) ai.append(el('p', 'ai-note', '已保存 API Key：' + maskKey(key)));
+    var keyRow = el('div', 'ai-key-row');
+    var keyIn = el('input');
+    keyIn.type = 'password';
+    keyIn.placeholder = key ? '输入新 Key 可替换' : 'DeepSeek API Key（sk-...）';
+    keyIn.autocomplete = 'off';
+    var saveKey = el('button', null, '保存 Key');
+    saveKey.type = 'button';
+    saveKey.onclick = function () { aiKeySet(keyIn.value); };
+    keyRow.append(keyIn, saveKey);
+    if (key) {
+      var clrKey = el('button', null, '清除');
+      clrKey.type = 'button';
+      clrKey.onclick = aiKeyClear;
+      keyRow.append(clrKey);
+    }
+    ai.append(keyRow);
+    if (zhouyiAi.error) ai.append(el('div', 'ai-error', zhouyiAi.error));
+    var actions = el('div', 'ai-actions');
+    var gen = el('button', 'primary', zhouyiAi.loading ? '解卦中…' : (zhouyiAi.text ? '重新解读' : 'AI 解卦'));
+    gen.type = 'button';
+    gen.disabled = zhouyiAi.loading || !key;
+    gen.onclick = askZhouyiAi;
+    actions.append(gen);
+    ai.append(actions);
+    ai.append(el('p', 'ai-note', '点按钮才联网，只发送所问之事与本卦/变卦的卦辞爻辞；Key 只存本机。解卦结果不留存。'));
+    grid.append(ai);
+
+    var again = el('button', 'btn-soft', '再摇一卦');
+    again.type = 'button';
+    again.onclick = function () {
+      zhouyiCast = null;
+      zhouyiQuestion = '';
+      zhouyiAi = { text: '', error: '', loading: false };
+      renderZhouyi();
+    };
+    grid.append(again);
+
+    root.append(grid);
+  }
   /* ---------------- 设置 ---------------- */
   function renderSettings() {
     var root = $('#view-settings');
@@ -2249,6 +2655,17 @@
     danger.append(b2);
     root.append(danger);
 
+    var zy = el('section', 'card');
+    var zyh = el('div', 'card-head');
+    zyh.append(el('h2', null, '周易'));
+    var zyb = el('button', 'link-btn', '摇一卦 →');
+    zyb.type = 'button';
+    zyb.onclick = openZhouyi;
+    zyh.append(zyb);
+    zy.append(zyh);
+    zy.append(el('p', 'muted-p', '三枚铜钱起卦，六爻成卦；显示本卦、变卦、动爻，附原文、白话与 AI 解卦。起卦记录不留存。'));
+    root.append(zy);
+
     var about = el('section', 'card');
     about.append(el('h2', null, '关于'));
     var ul = el('ul', 'about-list');
@@ -2256,6 +2673,7 @@
       '个人工作台 v1 · 打开即用，词库按需加载',
       '词库：CET-4 / CET-6 / IELTS / 工业场景（约 9,040 词）',
       '健身记录 + AI 训练分析（需自备 DeepSeek API Key）',
+      '周易：六十四卦原文/白话 + AI 解卦（需 Key，不留历史）',
       '热搜由 GitHub Actions 每小时自动更新（百度热搜 / BBC 中文）',
       '数据只保存在本机浏览器，不会上传服务器',
       '开源地址：github.com/xiaobaiqiudai555/workbench'
@@ -2338,9 +2756,10 @@
 
   /* ---------------- 视图切换 ---------------- */
   function switchView(v) {
-    if (['today', 'vocab', 'fitness', 'week', 'stats', 'settings'].indexOf(v) < 0) v = 'today';
+    if (['today', 'vocab', 'fitness', 'zhouyi', 'week', 'stats', 'settings'].indexOf(v) < 0) v = 'today';
     view = v;
     document.body.classList.toggle('in-fitness', v === 'fitness');
+    document.body.classList.toggle('in-zhouyi', v === 'zhouyi');
     if (v !== 'vocab') document.body.classList.remove('in-session');
     var hash = '#/' + v;
     if (location.hash !== hash) {
@@ -2359,10 +2778,12 @@
   }
   function renderAll() {
     document.body.classList.toggle('in-fitness', view === 'fitness');
+    document.body.classList.toggle('in-zhouyi', view === 'zhouyi');
     if (view !== 'vocab') document.body.classList.remove('in-session');
     if (view === 'today') renderToday();
     else if (view === 'vocab') renderVocab();
     else if (view === 'fitness') renderFitness();
+    else if (view === 'zhouyi') renderZhouyi();
     else if (view === 'week') renderWeek();
     else if (view === 'stats') renderStats();
     else renderSettings();
@@ -2385,7 +2806,7 @@
     if (se) se.onclick = exportJSON;
 
     var h = location.hash.replace(/^#\/?/, '');
-    view = ['today', 'vocab', 'fitness', 'week', 'stats', 'settings'].indexOf(h) >= 0 ? h : 'today';
+    view = ['today', 'vocab', 'fitness', 'zhouyi', 'week', 'stats', 'settings'].indexOf(h) >= 0 ? h : 'today';
     selectedDate = ymd(new Date());
     var views = document.querySelectorAll('.view');
     for (var k = 0; k < views.length; k++) {
@@ -2398,7 +2819,7 @@
 
     window.addEventListener('hashchange', function () {
       var hh = location.hash.replace(/^#\/?/, '');
-      if (hh && hh !== view && ['today', 'vocab', 'fitness', 'week', 'stats', 'settings'].indexOf(hh) >= 0) switchView(hh);
+      if (hh && hh !== view && ['today', 'vocab', 'fitness', 'zhouyi', 'week', 'stats', 'settings'].indexOf(hh) >= 0) switchView(hh);
     });
 
     setInterval(function () {
