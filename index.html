@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8" />
@@ -40,12 +40,12 @@
     padding:22px 14px 18px;display:flex;flex-direction:column;gap:18px;
   }
   .brand{display:flex;align-items:center;gap:10px;padding:2px 8px}
-  .logo{width:40px;height:40px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:800;font-size:18px;flex:none}
+  .logo{width:40px;height:40px;border-radius:50%;background:var(--teal);display:block;flex:none;overflow:hidden;padding:0;position:relative}
   .brand b{display:block;font-size:15px;line-height:1.2}
   .brand span{display:block;font-size:11px;color:var(--muted);margin-top:2px}
   .side-nav{display:flex;flex-direction:column;gap:4px;margin-top:4px}
   .side-nav button{display:flex;align-items:center;gap:10px;padding:11px 12px;border-radius:12px;font-size:14px;font-weight:600;color:var(--sub);text-align:left;transition:background .15s,color .15s}
-  .side-nav button svg{width:18px;height:18px;flex:none}
+  .side-nav button .mascot-svg{width:30px;height:30px;flex:none}
   .side-nav button:hover{background:#f7fafc;color:var(--ink)}
   .side-nav button.active{background:var(--mint);color:var(--teal-deep)}
   .side .grow{flex:1}
@@ -360,6 +360,11 @@
   /* 底部导航 & 移动端 */
   .tabbar{display:none}
   .big-export{display:none}
+.side-nav button .mascot-svg,.tabbar button .mascot-svg{transition:transform .15s,opacity .15s,filter .15s;opacity:1}
+.side-nav button:hover .mascot-svg{opacity:1;filter:none}
+.side-nav button.active .mascot-svg,.tabbar button.active .mascot-svg{opacity:1;filter:none;transform:translateY(-1px) scale(1.06)}
+.logo img{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover}
+.mascot-sprite{position:absolute;width:0;height:0;overflow:hidden}
   @media (max-width:900px){
     .app{display:block}
     .side{display:none}
@@ -367,8 +372,9 @@
     .page-head h1{font-size:23px}
     .tabbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:6px 10px calc(6px + env(safe-area-inset-bottom))}
     .tabbar button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:5px 0;font-size:11px;font-weight:600;color:var(--muted);border-radius:10px}
-    .tabbar button svg{width:22px;height:22px}
+    .tabbar button .mascot-svg{width:30px;height:30px}
     .tabbar button.active{color:var(--teal-deep)}
+
     .big-export{display:block;width:100%;margin-top:12px;padding:14px;border-radius:14px;background:var(--mint);color:var(--teal-deep);font-weight:800;font-size:15px}
     .card{padding:15px}
     .back-link{display:inline-block}
@@ -382,31 +388,125 @@
 </style>
 </head>
 <body>
-<div class="app">
+<svg class="mascot-sprite" width="0" height="0" aria-hidden="true" focusable="false"><defs>
+  <symbol id="fish-today" viewBox="0 0 32 32">
+    <path d="M19 13.2c2.5-2.4 5.2-3.1 7.5-3.5v8.6c-2.3-.4-5-1.1-7.5-3.5z" fill="#FFD98E" stroke="#0B4F4E" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M10 5.5 12 2l3 4.2" fill="#FFD98E" stroke="#0B4F4E" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M4.5 11.5c0-4.9 3.5-8 8.2-8s8.2 3 8.2 7.8c0 5-3.5 8.2-8.2 8.2s-8.2-3.2-8.2-8z" fill="#FFF0C4" stroke="#0B4F4E" stroke-width="1.7"/>
+    <path d="M6.2 15c1.5 2.7 3.8 4.3 6.8 4.3s5.3-1.6 6.8-4.3c-2 1.2-4.2 1.8-6.8 1.8s-4.8-.6-6.8-1.8z" fill="#FFF9E8" stroke="none"/>
+    <circle cx="10.2" cy="10.8" r="2.6" fill="#fff" stroke="#0B4F4E" stroke-width="1"/>
+    <circle cx="10.5" cy="11" r="1.45" fill="#0B4F4E"/>
+    <circle cx="9.9" cy="10.3" r=".55" fill="#fff" stroke="none"/>
+    <ellipse cx="6.6" cy="14.2" rx="1.8" ry="1.1" fill="#F6A0A4" stroke="none"/>
+    <path d="M7 13.4c.7.7 1.7.8 2.4.3" fill="none" stroke="#0B4F4E" stroke-width="1.2" stroke-linecap="round"/>
+    <g transform="translate(11 19)" stroke="#0B4F4E" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+      <circle cx="5" cy="5" r="4.2" fill="#FFFDF5"/>
+      <path d="M5 2.6V5l2 1.3" fill="none" stroke-width="1.3"/>
+      <path d="M1.7 1.4 3.2 2.4M8.3 1.4 6.8 2.4" fill="none" stroke="#F6A0A4" stroke-width="2"/>
+      <path d="M1.6 9.2 0.6 10.4M8.4 9.2l1 1.2" fill="none" stroke="#F6A0A4" stroke-width="1.8"/>
+    </g>
+  </symbol>
+
+  <symbol id="fish-vocab" viewBox="0 0 32 32">
+    <path d="M19 11.2c2.5-2.4 5.2-3.1 7.5-3.5v8.6c-2.3-.4-5-1.1-7.5-3.5z" fill="#FFD98E" stroke="#0B4F4E" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M10 4.5 12 1l3 4.2" fill="#FFD98E" stroke="#0B4F4E" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M4.5 10.5c0-4.9 3.5-8 8.2-8s8.2 3 8.2 7.8c0 5-3.5 8.2-8.2 8.2s-8.2-3.2-8.2-8z" fill="#FFF0C4" stroke="#0B4F4E" stroke-width="1.7"/>
+    <path d="M6.2 14c1.5 2.7 3.8 4.3 6.8 4.3s5.3-1.6 6.8-4.3c-2 1.2-4.2 1.8-6.8 1.8s-4.8-.6-6.8-1.8z" fill="#FFF9E8" stroke="none"/>
+    <circle cx="10.2" cy="9.8" r="2.6" fill="#fff" stroke="#0B4F4E" stroke-width="1"/>
+    <circle cx="10.5" cy="10" r="1.45" fill="#0B4F4E"/>
+    <circle cx="9.9" cy="9.3" r=".55" fill="#fff" stroke="none"/>
+    <ellipse cx="6.6" cy="13.2" rx="1.8" ry="1.1" fill="#F6A0A4" stroke="none"/>
+    <path d="M7 12.4c.7.7 1.7.8 2.4.3" fill="none" stroke="#0B4F4E" stroke-width="1.2" stroke-linecap="round"/>
+    <g stroke="#0B4F4E" stroke-width="1.5" stroke-linejoin="round">
+      <path d="M6.5 22.5c2.7-1.4 5.4-1.4 8 0v6.2c-2.6-1.4-5.3-1.4-8 0z" fill="#7FD8D6"/>
+      <path d="M25.5 22.5c-2.7-1.4-5.4-1.4-8 0v6.2c2.6-1.4 5.3-1.4 8 0z" fill="#C8F3F0"/>
+      <path d="M14.5 22.5v6.2"/>
+      <path d="M9 24.2c1.4-.5 2.7-.4 4 .3M9 26.2c1.4-.5 2.7-.4 4 .3M21 24.2c-1.4-.5-2.7-.4-4 .3M21 26.2c-1.4-.5-2.7-.4-4 .3" fill="none" stroke-width="1.1"/>
+    </g>
+  </symbol>
+
+  <symbol id="fish-week" viewBox="0 0 32 32">
+    <path d="M19 11.2c2.5-2.4 5.2-3.1 7.5-3.5v8.6c-2.3-.4-5-1.1-7.5-3.5z" fill="#FFD98E" stroke="#0B4F4E" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M10 4.5 12 1l3 4.2" fill="#FFD98E" stroke="#0B4F4E" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M4.5 10.5c0-4.9 3.5-8 8.2-8s8.2 3 8.2 7.8c0 5-3.5 8.2-8.2 8.2s-8.2-3.2-8.2-8z" fill="#FFF0C4" stroke="#0B4F4E" stroke-width="1.7"/>
+    <path d="M6.2 14c1.5 2.7 3.8 4.3 6.8 4.3s5.3-1.6 6.8-4.3c-2 1.2-4.2 1.8-6.8 1.8s-4.8-.6-6.8-1.8z" fill="#FFF9E8" stroke="none"/>
+    <circle cx="10.2" cy="9.8" r="2.6" fill="#fff" stroke="#0B4F4E" stroke-width="1"/>
+    <circle cx="10.5" cy="10" r="1.45" fill="#0B4F4E"/>
+    <circle cx="9.9" cy="9.3" r=".55" fill="#fff" stroke="none"/>
+    <ellipse cx="6.6" cy="13.2" rx="1.8" ry="1.1" fill="#F6A0A4" stroke="none"/>
+    <path d="M7 12.4c.7.7 1.7.8 2.4.3" fill="none" stroke="#0B4F4E" stroke-width="1.2" stroke-linecap="round"/>
+    <g stroke="#0B4F4E" stroke-width="1.5" stroke-linejoin="round">
+      <rect x="7" y="21.5" width="19" height="8.5" rx="2.2" fill="#FFFDF5"/>
+      <path d="M7 24.5h19" fill="none"/>
+      <path d="M10.5 20v2M22.5 20v2" fill="none" stroke-linecap="round"/>
+      <g fill="#0EA5A4" stroke="none">
+        <circle cx="11.5" cy="27" r="1"/><circle cx="16" cy="27" r="1"/><circle cx="20.5" cy="27" r="1"/>
+      </g>
+      <g fill="#FFB27A" stroke="none">
+        <circle cx="14" cy="27" r="1"/><circle cx="18.5" cy="27" r="1"/>
+      </g>
+    </g>
+  </symbol>
+
+  <symbol id="fish-stats" viewBox="0 0 32 32">
+    <path d="M19 11.2c2.5-2.4 5.2-3.1 7.5-3.5v8.6c-2.3-.4-5-1.1-7.5-3.5z" fill="#FFD98E" stroke="#0B4F4E" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M10 4.5 12 1l3 4.2" fill="#FFD98E" stroke="#0B4F4E" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M4.5 10.5c0-4.9 3.5-8 8.2-8s8.2 3 8.2 7.8c0 5-3.5 8.2-8.2 8.2s-8.2-3.2-8.2-8z" fill="#FFF0C4" stroke="#0B4F4E" stroke-width="1.7"/>
+    <path d="M6.2 14c1.5 2.7 3.8 4.3 6.8 4.3s5.3-1.6 6.8-4.3c-2 1.2-4.2 1.8-6.8 1.8s-4.8-.6-6.8-1.8z" fill="#FFF9E8" stroke="none"/>
+    <circle cx="10.2" cy="9.8" r="2.6" fill="#fff" stroke="#0B4F4E" stroke-width="1"/>
+    <circle cx="10.5" cy="10" r="1.45" fill="#0B4F4E"/>
+    <circle cx="9.9" cy="9.3" r=".55" fill="#fff" stroke="none"/>
+    <ellipse cx="6.6" cy="13.2" rx="1.8" ry="1.1" fill="#F6A0A4" stroke="none"/>
+    <path d="M7 12.4c.7.7 1.7.8 2.4.3" fill="none" stroke="#0B4F4E" stroke-width="1.2" stroke-linecap="round"/>
+    <g stroke="#0B4F4E" stroke-width="1.5" stroke-linejoin="round">
+      <rect x="8" y="25" width="4" height="4" rx="1" fill="#7FD8D6"/>
+      <rect x="14" y="22" width="4" height="7" rx="1" fill="#0EA5A4"/>
+      <rect x="20" y="19" width="4" height="10" rx="1" fill="#FFB27A"/>
+      <path d="M7 30h19" fill="none" stroke-linecap="round"/>
+    </g>
+  </symbol>
+
+  <symbol id="fish-settings" viewBox="0 0 32 32">
+    <path d="M19 11.2c2.5-2.4 5.2-3.1 7.5-3.5v8.6c-2.3-.4-5-1.1-7.5-3.5z" fill="#FFD98E" stroke="#0B4F4E" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M10 4.5 12 1l3 4.2" fill="#FFD98E" stroke="#0B4F4E" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M4.5 10.5c0-4.9 3.5-8 8.2-8s8.2 3 8.2 7.8c0 5-3.5 8.2-8.2 8.2s-8.2-3.2-8.2-8z" fill="#FFF0C4" stroke="#0B4F4E" stroke-width="1.7"/>
+    <path d="M6.2 14c1.5 2.7 3.8 4.3 6.8 4.3s5.3-1.6 6.8-4.3c-2 1.2-4.2 1.8-6.8 1.8s-4.8-.6-6.8-1.8z" fill="#FFF9E8" stroke="none"/>
+    <circle cx="10.2" cy="9.8" r="2.6" fill="#fff" stroke="#0B4F4E" stroke-width="1"/>
+    <circle cx="10.5" cy="10" r="1.45" fill="#0B4F4E"/>
+    <circle cx="9.9" cy="9.3" r=".55" fill="#fff" stroke="none"/>
+    <ellipse cx="6.6" cy="13.2" rx="1.8" ry="1.1" fill="#F6A0A4" stroke="none"/>
+    <path d="M7 12.4c.7.7 1.7.8 2.4.3" fill="none" stroke="#0B4F4E" stroke-width="1.2" stroke-linecap="round"/>
+    <g transform="translate(12 20)" stroke="#0B4F4E" stroke-width="1.5" stroke-linejoin="round">
+      <circle cx="5.5" cy="5.5" r="3.2" fill="#FFB27A"/>
+      <circle cx="5.5" cy="5.5" r="1.2" fill="#FFF9E8"/>
+      <path d="M5.5 0v1.8M5.5 9.2V11M0 5.5h1.8M9.2 5.5H11M1.6 1.6l1.3 1.3M8.1 8.1l1.3 1.3M9.4 1.6 8.1 2.9M2.9 8.1 1.6 9.4" stroke-linecap="round"/>
+    </g>
+  </symbol>
+</defs></svg><div class="app">
   <aside class="side">
     <div class="brand">
-      <div class="logo">台</div>
+      <div class="logo"><img src="./icons/icon-192.png" alt=""></div>
       <div><b>肥鱼工作台</b><span>个人空间</span></div>
     </div>
     <nav class="side-nav" aria-label="主导航">
       <button type="button" data-view="today">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.2M12 19.8V22M2 12h2.2M19.8 12H22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M19.1 4.9l-1.6 1.6M6.5 17.5l-1.6 1.6"/></svg>
+        <svg class="mascot-svg" aria-hidden="true"><use href="#fish-today"></use></svg>
         今日
       </button>
       <button type="button" data-view="vocab">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        <svg class="mascot-svg" aria-hidden="true"><use href="#fish-vocab"></use></svg>
         单词
       </button>
       <button type="button" data-view="week">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="3"/><path d="M3.5 10h17M10 10v9.5"/></svg>
+        <svg class="mascot-svg" aria-hidden="true"><use href="#fish-week"></use></svg>
         周矩阵
       </button>
       <button type="button" data-view="stats">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 21h17"/><path d="M6 21v-7M12 21V5M18 21V9"/></svg>
+        <svg class="mascot-svg" aria-hidden="true"><use href="#fish-stats"></use></svg>
         统计
       </button>
       <button type="button" data-view="settings">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9c.2.6.8 1 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+        <svg class="mascot-svg" aria-hidden="true"><use href="#fish-settings"></use></svg>
         设置
       </button>
     </nav>
@@ -427,19 +527,19 @@
 
 <nav class="tabbar" aria-label="底部导航">
   <button type="button" data-view="today">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.2M12 19.8V22M2 12h2.2M19.8 12H22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M19.1 4.9l-1.6 1.6M6.5 17.5l-1.6 1.6"/></svg>
+    <svg class="mascot-svg" aria-hidden="true"><use href="#fish-today"></use></svg>
     <span>今日</span>
   </button>
   <button type="button" data-view="vocab">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+    <svg class="mascot-svg" aria-hidden="true"><use href="#fish-vocab"></use></svg>
     <span>单词</span>
   </button>
   <button type="button" data-view="week">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="3"/><path d="M3.5 10h17M10 10v9.5"/></svg>
+    <svg class="mascot-svg" aria-hidden="true"><use href="#fish-week"></use></svg>
     <span>周矩阵</span>
   </button>
   <button type="button" data-view="stats">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 21h17"/><path d="M6 21v-7M12 21V5M18 21V9"/></svg>
+    <svg class="mascot-svg" aria-hidden="true"><use href="#fish-stats"></use></svg>
     <span>统计</span>
   </button>
 </nav>
@@ -2950,4 +3050,9 @@
 </script>
 </body>
 </html>
+
+
+
+
+
 
