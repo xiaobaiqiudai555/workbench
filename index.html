@@ -340,6 +340,9 @@
   .zy-coin.t{color:#94a3b8}
   .in-zhouyi .tabbar{display:none}
   @media (max-width:900px){body.in-zhouyi .main{padding-bottom:24px}}
+  .zy-teaser{background:linear-gradient(135deg,#fbf7ef,#f6f1e6);border:1px solid #f0e8d8}
+  .zy-teaser h2{color:#2f2412}
+  .zy-teaser .zy-lead{color:#8a764f;margin-top:2px}
   /* 设置 */
   .muted-p{font-size:13px;color:var(--sub);line-height:1.75;margin-top:8px}
   .btn-row{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
@@ -955,6 +958,7 @@
 
     colSide.append(miniCard('灵感', '一闪而过的念头…', state.inspiration, selectedDate));
     colSide.append(miniCard('读书笔记', '今天读到…', state.reading, selectedDate));
+    colSide.append(buildZhouyiTeaser());
     colSide.append(buildHotCard());
 
     var exportBtn = el('button', 'big-export', '导出数据');
@@ -2285,6 +2289,18 @@
       });
     return zhouyiPromise;
   }
+  function buildZhouyiTeaser() {
+    var c = el('section', 'card zy-teaser');
+    var head = el('div', 'card-head');
+    head.append(el('h2', null, '周易'));
+    var go = el('button', 'link-btn', '摇一卦 →');
+    go.type = 'button';
+    go.onclick = openZhouyi;
+    head.append(go);
+    c.append(head);
+    c.append(el('p', 'zy-lead', '三枚铜钱 · 六爻成卦；本卦/变卦/动爻，原文 + 白话 + AI 解卦。'));
+    return c;
+  }
   function openZhouyi() {
     zhouyiCast = null;
     zhouyiCasting = false;
@@ -2654,17 +2670,6 @@
     };
     danger.append(b2);
     root.append(danger);
-
-    var zy = el('section', 'card');
-    var zyh = el('div', 'card-head');
-    zyh.append(el('h2', null, '周易'));
-    var zyb = el('button', 'link-btn', '摇一卦 →');
-    zyb.type = 'button';
-    zyb.onclick = openZhouyi;
-    zyh.append(zyb);
-    zy.append(zyh);
-    zy.append(el('p', 'muted-p', '三枚铜钱起卦，六爻成卦；显示本卦、变卦、动爻，附原文、白话与 AI 解卦。起卦记录不留存。'));
-    root.append(zy);
 
     var about = el('section', 'card');
     about.append(el('h2', null, '关于'));
