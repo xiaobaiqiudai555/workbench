@@ -1,5 +1,5 @@
 ﻿/* 工作台 Service Worker：外壳与词库离线缓存，热搜网络优先 */
-const CACHE = 'workbench-v6';
+const CACHE = 'workbench-v7';
 const SHELL = [
   './',
   './index.html',
@@ -78,6 +78,7 @@ async function cacheFirst(req) {
     return new Response('离线，请连网后重试', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
   }
 }
+
 
 
 
