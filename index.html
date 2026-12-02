@@ -16,15 +16,15 @@
 <style>
   :root{
     --teal:#0ea5a4; --teal-deep:#0b7f7e; --mint:#e6f6f4; --mint-2:#f0faf8;
-    --bg:#f5f7fa; --card:#fff; --ink:#1e2430; --sub:#64748b; --muted:#94a3b8;
-    --line:#eef2f6; --green:#16a34a; --orange:#f59e0b;
-    --radius:16px; --shadow:0 1px 2px rgba(16,24,40,.05);
+    --bg:#e9eff6; --card:#fff; --ink:#1e2430; --sub:#64748b; --muted:#94a3b8;
+    --line:#e7eef6; --green:#16a34a; --orange:#f59e0b;
+    --radius:18px; --shadow:0 1px 2px rgba(16,24,40,.04), 0 12px 30px -18px rgba(16,24,40,.18); --shadow-lg:0 3px 8px rgba(16,24,40,.04), 0 26px 56px -24px rgba(16,24,40,.24); --shadow-sm:0 1px 2px rgba(16,24,40,.04);
   }
   *{box-sizing:border-box}
   [hidden]{display:none!important}
   html,body{margin:0;padding:0}
   body{
-    background:var(--bg);color:var(--ink);
+    background:radial-gradient(760px 480px at 88% -10%,rgba(14,165,164,.10),transparent 60%),radial-gradient(640px 480px at -8% 30%,rgba(77,107,254,.06),transparent 58%),linear-gradient(180deg,#eef3f9 0%,#e8eef6 58%,#edf3f9 100%);background-attachment:fixed;color:var(--ink);
     font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
     -webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;
   }
@@ -36,7 +36,7 @@
   .app{display:grid;grid-template-columns:236px minmax(0,1fr);min-height:100vh}
   /* ---------------- 侧边栏（电脑） ---------------- */
   .side{
-    position:sticky;top:0;height:100vh;background:#fff;border-right:1px solid var(--line);
+    position:sticky;top:0;height:100vh;background:rgba(255,255,255,.86);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-right:1px solid rgba(231,238,246,.9);box-shadow:10px 0 34px -30px rgba(16,24,40,.35);
     padding:22px 14px 18px;display:flex;flex-direction:column;gap:18px;
   }
   .brand{display:flex;align-items:center;gap:10px;padding:2px 8px}
@@ -52,19 +52,19 @@
   .side-export{background:var(--teal);color:#fff;padding:12px;border-radius:12px;font-weight:700;font-size:14px;transition:background .15s}
   .side-export:hover{background:#0c9897}
   /* ---------------- 主区域 ---------------- */
-  .main{padding:28px 36px 44px;min-width:0}
+  .main{padding:28px 36px 44px;min-width:0;position:relative}
   #view-week,#view-stats,#view-settings{max-width:820px}
-  .page-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin:0 0 14px}
+  .page-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin:0 0 18px}
   .hi{font-size:13px;color:var(--sub);margin-bottom:2px}
-  .page-head h1{font-size:26px;line-height:1.25;font-weight:800;letter-spacing:.2px}
+  .page-head h1{font-size:28px;line-height:1.22;font-weight:800;letter-spacing:-.2px}
   .page-head .sub{font-size:13px;color:var(--muted);margin-top:3px}
   .pill{background:var(--mint);color:var(--teal-deep);font-weight:700;font-size:13px;padding:6px 12px;border-radius:999px;white-space:nowrap;margin-bottom:3px}
   .back-today{margin-top:5px;font-size:12px;color:var(--teal-deep);font-weight:700}
   .today-layout{display:grid;grid-template-columns:minmax(0,1fr) 356px;gap:14px;align-items:start}
   .col-main,.col-side{min-width:0}
   .col-main .card + .card,.col-side .card + .card{margin-top:12px}
-  .card{background:var(--card);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);border:1px solid rgba(15,23,42,.03)}
-  .card-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+  .card{position:relative;background:#fff;border-radius:var(--radius);padding:17px;box-shadow:inset 0 1px 0 #fff,0 1px 2px rgba(16,24,40,.04),0 14px 32px -18px rgba(16,24,40,.25);border:1px solid #dfe8f2}
+  .card-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:11px;padding-bottom:9px;border-bottom:1px dashed #e3ebf3}
   .card-head h2{font-size:16px;font-weight:700;letter-spacing:.1px}
   .meta{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
   .bar{height:8px;background:#edf1f5;border-radius:99px;overflow:hidden}
@@ -345,6 +345,145 @@
   .zy-teaser{background:linear-gradient(135deg,#fbf7ef,#f6f1e6);border:1px solid #f0e8d8}
   .zy-teaser h2{color:#2f2412}
   .zy-teaser .zy-lead{color:#8a764f;margin-top:2px}
+  /* ---------------- 卡片层次系统 ---------------- */
+  .card{transition:box-shadow .18s ease,border-color .18s ease,transform .18s ease}
+  @media (hover:hover){
+    .card:hover{box-shadow:var(--shadow-lg);border-color:#dbe7f1}
+    .card-soft:hover{box-shadow:var(--shadow);transform:none}
+  }
+  .card-hero{
+    background:linear-gradient(135deg,#f0fbf9 0%,#fff 58%,#f7fbff 100%);
+    border-color:#cfe9e4;
+    box-shadow:inset 0 1px 0 #fff,0 3px 8px rgba(16,24,40,.04),0 24px 48px -22px rgba(16,24,40,.28);
+  }
+  .card-hero::before{
+    content:"";position:absolute;left:17px;right:17px;top:-1px;height:4px;border-radius:0 0 4px 4px;
+    background:linear-gradient(90deg,var(--teal),#7fe7e3 55%,rgba(127,231,227,0));
+  }
+  .card-primary{
+    background:#fff;border-color:#dcebe8;
+    box-shadow:inset 0 1px 0 #fff,0 2px 5px rgba(16,24,40,.04),0 20px 44px -22px rgba(16,24,40,.28);
+  }
+  .card-primary::before{
+    content:"";position:absolute;left:0;top:20px;bottom:20px;width:3px;border-radius:0 3px 3px 0;
+    background:linear-gradient(180deg,var(--teal),#99f6e4);
+  }
+  .card-soft{
+    background:linear-gradient(180deg,#f7fafd 0%,#f2f7fb 100%);
+    border-color:#e1e9f2;box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 20px -18px rgba(16,24,40,.22);
+  }
+  .card-blue{
+    background:radial-gradient(360px 200px at 100% 0%,rgba(77,107,254,.10),transparent 70%),
+      linear-gradient(135deg,#eef5ff,#fff 60%,#f7fbff);
+    border-color:#d7e4f8;box-shadow:inset 0 1px 0 #fff,0 10px 24px -18px rgba(16,24,40,.22);
+  }
+  .card-danger{
+    background:linear-gradient(180deg,#fffafa,#fff6f6);border-color:#fbd5d5;box-shadow:inset 0 1px 0 #fff,0 8px 20px -18px rgba(220,38,38,.18);
+  }
+  .card h2{position:relative}
+  .card h2::before{
+    content:"";display:inline-block;width:4px;height:15px;border-radius:99px;
+    background:linear-gradient(180deg,var(--teal),#6ee7e5);
+    box-shadow:0 0 0 3px rgba(14,165,164,.06);margin-right:9px;vertical-align:-1px;
+  }
+  .card-head h2{display:inline-flex;align-items:center}
+  .card-head .meta{
+    background:#f4f8fc;border:1px solid #e8eef6;border-radius:999px;
+    padding:2px 8px;font-size:11px;
+  }
+  .card-blue h2::before{background:linear-gradient(180deg,#4d6bfe,#93c5fd);box-shadow:0 0 0 3px rgba(77,107,254,.07)}
+  .card-danger h2::before{background:linear-gradient(180deg,#ef4444,#fca5a5);box-shadow:0 0 0 3px rgba(239,68,68,.07)}
+  .zy-hero h2::before,.zy-teaser h2::before{background:linear-gradient(180deg,#b8892f,#e7c574);box-shadow:0 0 0 3px rgba(180,137,47,.08)}
+
+  /* 任务行 / 内嵌面板 */
+  .todo-list{
+    background:linear-gradient(180deg,#f4f8fc,#eef4f9);border:1px solid #dfe8f2;
+    border-radius:14px;padding:8px;gap:6px;box-shadow:inset 0 1px 2px rgba(16,24,40,.03);
+  }
+  .todo{
+    background:#fff;border:1px solid #e9eff6;border-radius:12px;padding:10px 12px;
+    box-shadow:0 1px 2px rgba(16,24,40,.03);
+    transition:transform .15s,box-shadow .15s,border-color .15s,background .15s;
+  }
+  .todo:hover{
+    background:#fff;border-color:#d8e6f0;
+    box-shadow:0 8px 20px -12px rgba(16,24,40,.28);transform:translateY(-1px);
+  }
+  .todo.done{background:#f8fafc;border-color:#edf2f7;box-shadow:none}
+  .todo.done:hover{transform:none;box-shadow:none}
+  .todo .time{
+    background:#f3f7fb;border:1px solid #e8eef6;border-radius:99px;
+    padding:2px 7px;font-size:11px;
+  }
+  .todos-card .empty{
+    background:#f7fafc;border:1px dashed #dbe6ef;border-radius:12px;
+    padding:18px 12px;margin-top:4px;
+  }
+  .add-todo input{
+    background:#fff;border:1px solid #e2eaf3;
+    box-shadow:inset 0 1px 2px rgba(16,24,40,.03);
+  }
+  .mini textarea{
+    background:#fff;border:1px solid #e6edf5;
+    box-shadow:inset 0 1px 2px rgba(16,24,40,.03);
+  }
+  .hot-list li + li{border-top:1px dashed #eef2f6}
+  .hot-list a{padding:9px 8px}
+  .hot-list li:nth-child(-n+3) a{background:linear-gradient(90deg,rgba(230,246,244,.65),transparent)}
+  .hot-list li:nth-child(-n+3) a:hover{background:linear-gradient(90deg,rgba(230,246,244,.9),transparent)}
+
+  /* 单词 / 健身 / 周矩阵 / 统计 的统计块 */
+  .vocab-stat-grid .vs{
+    background:#fff;border:1px solid #e3ebf3;
+    border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 18px -16px rgba(16,24,40,.22);
+  }
+  .vocab-bank-row{padding:10px 0;border-bottom:1px dashed #edf2f7}
+  .vocab-bank-row:last-of-type{border-bottom:0}
+  .vocab-settings-row{box-shadow:var(--shadow-sm)}
+  .f-item{
+    background:#fff;border:1px solid #e9eff6;border-radius:11px;
+    box-shadow:0 1px 2px rgba(16,24,40,.03);
+  }
+  .f-week-grid .cell{
+    background:#fff;border:1px solid #e3ebf3;
+    border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 18px -16px rgba(16,24,40,.22);
+  }
+  .custom-row{
+    background:#fff;border:1px solid #e9eff6;
+    box-shadow:0 1px 2px rgba(16,24,40,.03);
+  }
+  .chip{
+    border:1px solid rgba(15,23,42,.05);
+    box-shadow:0 1px 2px rgba(16,24,40,.04),inset 0 1px 0 rgba(255,255,255,.7);
+  }
+  .day-row + .day-row{border-top:1px dashed #eef2f6}
+  .day-row{padding:9px 4px}
+  .daily-rows{
+    background:#f7fafc;border:1px solid #e6edf5;border-radius:14px;padding:8px;
+    box-shadow:inset 0 1px 2px rgba(16,24,40,.02);
+  }
+  .f-form{
+    background:#fff;border:1px solid #e6edf5;border-radius:14px;padding:12px;
+    box-shadow:inset 0 1px 2px rgba(16,24,40,.03);
+  }
+  .flame{box-shadow:0 0 0 6px rgba(245,158,11,.07),inset 0 1px 0 #fff}
+  .btn-soft,.f-add,.zy-cast,.custom-add button{
+    box-shadow:0 8px 20px -12px rgba(14,165,164,.55);
+  }
+  .btn.primary,.btn.danger{box-shadow:0 8px 20px -12px rgba(16,24,40,.35)}
+  .ai-card .ai-text{
+    background:#fff;border:1px solid #e8eef6;border-radius:14px;padding:12px;
+    box-shadow:inset 0 1px 2px rgba(16,24,40,.02);
+  }
+  .ai-key-row input{box-shadow:inset 0 1px 2px rgba(16,24,40,.03)}
+  .ai-actions .primary{box-shadow:0 8px 20px -12px rgba(14,165,164,.55)}
+  @media (hover:hover){
+    .todo .check{transition:transform .15s,background .15s,border-color .15s}
+    .todo:hover .check{transform:scale(1.06)}
+    .chip:hover{transform:translateY(-2px);box-shadow:0 8px 18px -12px rgba(16,24,40,.3)}
+    .f-item:hover,.custom-row:hover,.vocab-settings-row:hover{box-shadow:var(--shadow)}
+  }
+
   /* 设置 */
   .muted-p{font-size:13px;color:var(--sub);line-height:1.75;margin-top:8px}
   .btn-row{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
@@ -377,6 +516,7 @@
 
     .big-export{display:block;width:100%;margin-top:12px;padding:14px;border-radius:14px;background:var(--mint);color:var(--teal-deep);font-weight:800;font-size:15px}
     .card{padding:15px}
+    .card-hero::before{left:15px;right:15px}
     .back-link{display:inline-block}
     .add-todo input,.mini textarea{font-size:16px}
   }
@@ -986,7 +1126,7 @@
 
   /* ---------------- 今日 ---------------- */
   function miniCard(title, placeholder, bucket, date) {
-    var c = el('section', 'card mini');
+    var c = el('section', 'card card-soft mini');
     c.append(el('h2', null, title));
     var ta = el('textarea');
     ta.placeholder = placeholder;
@@ -1031,7 +1171,7 @@
     var colSide = el('div', 'col-side');
 
     /* 进度卡 */
-    var pc = el('section', 'card progress-card');
+    var pc = el('section', 'card card-hero progress-card');
     var ph = el('div', 'card-head');
     ph.append(el('h2', null, isToday ? '今日进度' : '当日进度'));
     ph.append(el('span', 'meta', st.done + ' / ' + st.total + ' 完成'));
@@ -1049,7 +1189,7 @@
     colMain.append(pc);
 
     /* 待办卡 */
-    var tc = el('section', 'card todos-card');
+    var tc = el('section', 'card card-primary todos-card');
     var th = el('div', 'card-head');
     th.append(el('h2', null, '待办清单'));
     th.append(el('span', 'meta', '已完成 ' + st.done + ' / ' + st.total));
@@ -1123,7 +1263,7 @@
     head.append(left);
     root.append(head);
 
-    var hero = el('section', 'card week-hero');
+    var hero = el('section', 'card card-hero week-hero');
     var top = el('div', 'hero-top');
     top.append(el('span', 'k', '本周完成率'));
     top.append(el('span', 'checkin', '打卡 ' + wk.checked + ' / 7 天'));
@@ -1136,7 +1276,7 @@
     hero.append(hbar);
     root.append(hero);
 
-    var cc = el('section', 'card week-chips-card');
+    var cc = el('section', 'card card-soft week-chips-card');
     var ch = el('div', 'card-head');
     ch.append(el('h2', null, '7 天完成率'));
     ch.append(el('span', 'meta', '点击可查看'));
@@ -1215,7 +1355,7 @@
 
     var streak = currentStreak();
     var best = longestStreak();
-    var sc = el('section', 'card streak-card');
+    var sc = el('section', 'card card-hero streak-card');
     var flame = el('div', 'flame');
     flame.innerHTML = FLAME_SVG;
     var info = el('div', 'streak-info');
@@ -1229,7 +1369,7 @@
     root.append(sc);
 
     var wk = weekOf();
-    var rc = el('section', 'card rate-card');
+    var rc = el('section', 'card card-soft rate-card');
     var rl = el('div');
     rl.append(el('div', 'k', '本周完成率'));
     var rv = el('div', 'big');
@@ -1566,7 +1706,7 @@
     var s = vocabToday();
     var st = vocabStreak();
     var learned = Object.keys(state.vocab.progress).length;
-    var c = el('section', 'card vocab-stat-card');
+    var c = el('section', 'card card-soft vocab-stat-card');
     var head = el('div', 'card-head');
     head.append(el('h2', null, '背单词'));
     var go = el('button', 'link-btn', '去背单词 →');
@@ -1647,7 +1787,7 @@
     var total = selectedUniqueCount();
     var grid = el('div', 'vocab-grid');
 
-    var plan = el('section', 'card vocab-plan-card');
+    var plan = el('section', 'card card-hero vocab-plan-card');
     var ph = el('div', 'card-head');
     ph.append(el('h2', null, '今日计划'));
     ph.append(el('span', 'meta', '每日新词 ' + target));
@@ -1668,7 +1808,7 @@
     plan.append(el('div', 'hint', s.sessions ? '今日已复习 ' + s.sessions + ' 次，可无限继续' : '复习次数不限，复习完还能再抽'));
     grid.append(plan);
 
-    var pc = el('section', 'card');
+    var pc = el('section', 'card card-soft');
     var pch = el('div', 'card-head');
     pch.append(el('h2', null, '词库进度'));
     pch.append(el('span', 'meta', '已学 ' + learned + ' / ' + total));
@@ -2027,7 +2167,7 @@
     var ds = ymd(new Date());
     var day = fitnessGetDay(ds, false);
     var st = fitnessDayStats(ds);
-    var c = el('section', 'card fitness-teaser');
+    var c = el('section', 'card card-blue fitness-teaser');
     var head = el('div', 'card-head');
     head.append(el('h2', null, '今日训练'));
     head.append(el('span', 'meta', st.duration ? st.duration + ' 分钟' : '未记录'));
@@ -2056,7 +2196,7 @@
   function buildFitnessStatCard() {
     var wk = fitnessWeek();
     var streak = fitnessStreak();
-    var c = el('section', 'card');
+    var c = el('section', 'card card-soft');
     var head = el('div', 'card-head');
     head.append(el('h2', null, '健身统计'));
     var go = el('button', 'link-btn', '查看详情 →');
@@ -2243,7 +2383,7 @@
 
     var grid = el('div', 'fitness-grid');
 
-    var today = el('section', 'card');
+    var today = el('section', 'card card-hero');
     var th = el('div', 'card-head');
     th.append(el('h2', null, '今日训练'));
     th.append(el('span', 'f-head-meta', st.duration ? st.duration + ' 分钟' : '未记录时长'));
@@ -2326,7 +2466,7 @@
     grid.append(today);
 
     var wk = fitnessWeek();
-    var wc = el('section', 'card');
+    var wc = el('section', 'card card-soft');
     var wh = el('div', 'card-head');
     wh.append(el('h2', null, '本周统计'));
     wh.append(el('span', 'meta', wk.days + ' 天训练'));
@@ -2365,7 +2505,7 @@
     }
     grid.append(wc);
 
-    var ai = el('section', 'card ai-card');
+    var ai = el('section', 'card card-soft ai-card');
     var ah = el('div', 'card-head');
     var at = el('div', 'hot-title');
     at.append(el('h2', null, 'AI 训练分析'));
@@ -2631,7 +2771,7 @@
     }
 
     if (!zhouyiCast) {
-      var intro = el('section', 'card');
+      var intro = el('section', 'card card-hero');
       intro.append(el('h2', null, '起卦'));
       intro.append(el('p', 'zy-lead', '静心默念所问之事，三枚铜钱摇六次，从下往上成卦。'));
       var wrap = el('div', 'zy-question');
@@ -2729,7 +2869,7 @@
       grid.append(ccard);
     }
 
-    var ai = el('section', 'card ai-card');
+    var ai = el('section', 'card card-soft ai-card');
     var ah = el('div', 'card-head');
     var at = el('div', 'hot-title');
     at.append(el('h2', null, 'AI 解卦'));
@@ -2793,7 +2933,7 @@
     head.append(left);
     root.append(head);
 
-    var installCard = el('section', 'card');
+    var installCard = el('section', 'card card-hero');
     installCard.append(el('h2', null, '安装 App'));
     var standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || !!navigator.standalone;
     if (standalone) {
@@ -2826,7 +2966,7 @@
     installCard.append(el('p', 'ai-note', 'APK 是联网版，数据存本机；PWA 安装版支持离线。'));
     root.append(installCard);
 
-    var privacy = el('section', 'card');
+    var privacy = el('section', 'card card-soft');
     privacy.append(el('h2', null, '数据与备份'));
     privacy.append(el('p', 'muted-p', '所有数据（待办、灵感、读书笔记、自定义统计）只保存在当前浏览器的 localStorage 里，不会上传到任何服务器。换设备或清理浏览器数据前，记得先导出备份。'));
     var row = el('div', 'btn-row');
@@ -2837,7 +2977,7 @@
     privacy.append(row);
     root.append(privacy);
 
-    var danger = el('section', 'card');
+    var danger = el('section', 'card card-danger');
     danger.append(el('h2', null, '清空数据'));
     danger.append(el('p', 'muted-p', '删除本机保存的全部数据，无法恢复。建议先导出备份。'));
     var b2 = el('button', 'btn danger', '清空全部数据');
@@ -3050,6 +3190,11 @@
 </script>
 </body>
 </html>
+
+
+
+
+
 
 
 
