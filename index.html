@@ -493,6 +493,10 @@
   .btn.danger{background:#fef2f2;color:#dc2626;margin-top:12px}
   .btn.danger:hover{background:#fee2e2}
   .about-list{margin:8px 0 0;padding-left:18px;font-size:13px;color:var(--sub);line-height:1.95}
+  .about-wrap{display:flex;align-items:flex-start;gap:18px}
+  .about-text{flex:1;min-width:0}
+  .about-mascot{width:120px;height:auto;flex:none;object-fit:contain;filter:drop-shadow(0 12px 18px rgba(36,71,184,.16))}
+  @media (max-width:600px){.about-mascot{width:92px}}
   .back-link{font-size:13px;color:var(--teal-deep);font-weight:700;margin-bottom:2px;display:none}
   .icon-btn{width:38px;height:38px;border-radius:12px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;color:var(--sub)}
   @media (min-width:901px){.icon-btn{display:none}}
@@ -2957,9 +2961,9 @@
     } else {
       installCard.append(el('p', 'muted-p', '安卓 Chrome：浏览器菜单 →「安装应用」或「添加到主屏幕」。iPhone Safari：分享 →「添加到主屏幕」。安装后可全屏使用，并支持离线。'));
     }
-    var apk = el('a', 'link-btn', '下载安卓 APK 1.3.0');
-    apk.href = './dist/workbench-1.3.0.apk';
-    apk.setAttribute('download', 'workbench-1.3.0.apk');
+    var apk = el('a', 'link-btn', '下载安卓 APK 1.4.0');
+    apk.href = './dist/workbench-1.4.0.apk';
+    apk.setAttribute('download', 'workbench-1.4.0.apk');
     apk.style.display = 'block';
     apk.style.marginTop = '10px';
     installCard.append(apk);
@@ -2995,7 +2999,9 @@
     root.append(danger);
 
     var about = el('section', 'card');
-    about.append(el('h2', null, '关于'));
+    var aboutWrap = el('div', 'about-wrap');
+    var aboutText = el('div', 'about-text');
+    aboutText.append(el('h2', null, '关于'));
     var ul = el('ul', 'about-list');
     [
       '肥鱼工作台 v1 · 打开即用，词库按需加载',
@@ -3006,7 +3012,12 @@
       '数据只保存在本机浏览器，不会上传服务器',
       '开源地址：github.com/xiaobaiqiudai555/workbench'
     ].forEach(function (t) { ul.append(el('li', null, t)); });
-    about.append(ul);
+    aboutText.append(ul);
+    var mascot = el('img', 'about-mascot');
+    mascot.src = './icons/mascot-qfish.png';
+    mascot.alt = '小肥鱼';
+    aboutWrap.append(aboutText, mascot);
+    about.append(aboutWrap);
     root.append(about);
   }
 
@@ -3190,6 +3201,7 @@
 </script>
 </body>
 </html>
+
 
 
 
