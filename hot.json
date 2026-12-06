@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T00:20:46Z",
+ "updatedAt": "2026-12-06T07:57:06Z",
  "sources": {
   "baidu": "ok",
   "bbc": "ok"
@@ -7,80 +7,104 @@
  "baidu": [
   {
    "rank": 1,
-   "word": "从党性入手 抓住作风问题本质",
-   "url": "https://m.baidu.com/s?word=%E4%BB%8E%E5%85%9A%E6%80%A7%E5%85%A5%E6%89%8B+%E6%8A%93%E4%BD%8F%E4%BD%9C%E9%A3%8E%E9%97%AE%E9%A2%98%E6%9C%AC%E8%B4%A8&sa=fyb_news",
-   "hot": 7808641,
+   "word": "新质生产力加速发展",
+   "url": "https://m.baidu.com/s?word=%E6%96%B0%E8%B4%A8%E7%94%9F%E4%BA%A7%E5%8A%9B%E5%8A%A0%E9%80%9F%E5%8F%91%E5%B1%95&sa=fyb_news",
+   "hot": 7808631,
    "isTop": true
   },
   {
    "rank": 2,
-   "word": "1年吃掉1套房的药现在每月只要100多",
-   "url": "https://m.baidu.com/s?word=1%E5%B9%B4%E5%90%83%E6%8E%891%E5%A5%97%E6%88%BF%E7%9A%84%E8%8D%AF%E7%8E%B0%E5%9C%A8%E6%AF%8F%E6%9C%88%E5%8F%AA%E8%A6%81100%E5%A4%9A&sa=fyb_news",
-   "hot": 7712607,
+   "word": "遭袭华人厨师去世前已买回国机票",
+   "url": "https://m.baidu.com/s?word=%E9%81%AD%E8%A2%AD%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E5%8E%BB%E4%B8%96%E5%89%8D%E5%B7%B2%E4%B9%B0%E5%9B%9E%E5%9B%BD%E6%9C%BA%E7%A5%A8&sa=fyb_news",
+   "hot": 7712478,
    "isTop": false
   },
   {
    "rank": 3,
-   "word": "白岩松谈“静音车厢打牌近一小时”",
-   "url": "https://m.baidu.com/s?word=%E7%99%BD%E5%B2%A9%E6%9D%BE%E8%B0%88%E2%80%9C%E9%9D%99%E9%9F%B3%E8%BD%A6%E5%8E%A2%E6%89%93%E7%89%8C%E8%BF%91%E4%B8%80%E5%B0%8F%E6%97%B6%E2%80%9D&sa=fyb_news",
-   "hot": 7618019,
+   "word": "央视调查贵阳车检集体涨价",
+   "url": "https://m.baidu.com/s?word=%E5%A4%AE%E8%A7%86%E8%B0%83%E6%9F%A5%E8%B4%B5%E9%98%B3%E8%BD%A6%E6%A3%80%E9%9B%86%E4%BD%93%E6%B6%A8%E4%BB%B7&sa=fyb_news",
+   "hot": 7617338,
    "isTop": false
   },
   {
    "rank": 4,
-   "word": "世界最快高铁列车完成设计定型",
-   "url": "https://m.baidu.com/s?word=%E4%B8%96%E7%95%8C%E6%9C%80%E5%BF%AB%E9%AB%98%E9%93%81%E5%88%97%E8%BD%A6%E5%AE%8C%E6%88%90%E8%AE%BE%E8%AE%A1%E5%AE%9A%E5%9E%8B&sa=fyb_news",
-   "hot": 7520233,
+   "word": "暴雪天气如何防",
+   "url": "https://m.baidu.com/s?word=%E6%9A%B4%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%A6%82%E4%BD%95%E9%98%B2&sa=fyb_news",
+   "hot": 7521398,
    "isTop": false
   },
   {
    "rank": 5,
-   "word": "一级演员汪洌被查",
-   "url": "https://m.baidu.com/s?word=%E4%B8%80%E7%BA%A7%E6%BC%94%E5%91%98%E6%B1%AA%E6%B4%8C%E8%A2%AB%E6%9F%A5&sa=fyb_news",
-   "hot": 7425402,
+   "word": "国务院安委会约谈福建泉州、山西太原",
+   "url": "https://m.baidu.com/s?word=%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%AE%89%E5%A7%94%E4%BC%9A%E7%BA%A6%E8%B0%88%E7%A6%8F%E5%BB%BA%E6%B3%89%E5%B7%9E%E3%80%81%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F&sa=fyb_news",
+   "hot": 7428587,
    "isTop": false
   },
   {
    "rank": 6,
-   "word": "隧道事故客车乘客多为福建籍务工人员",
-   "url": "https://m.baidu.com/s?word=%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E5%AE%A2%E8%BD%A6%E4%B9%98%E5%AE%A2%E5%A4%9A%E4%B8%BA%E7%A6%8F%E5%BB%BA%E7%B1%8D%E5%8A%A1%E5%B7%A5%E4%BA%BA%E5%91%98&sa=fyb_news",
-   "hot": 7331927,
+   "word": "网友晒童年旧照引共鸣：全是萌娃球",
+   "url": "https://m.baidu.com/s?word=%E7%BD%91%E5%8F%8B%E6%99%92%E7%AB%A5%E5%B9%B4%E6%97%A7%E7%85%A7%E5%BC%95%E5%85%B1%E9%B8%A3%EF%BC%9A%E5%85%A8%E6%98%AF%E8%90%8C%E5%A8%83%E7%90%83&sa=fyb_news",
+   "hot": 7329715,
    "isTop": false
   },
   {
    "rank": 7,
-   "word": "沈海高速隧道着火事故追踪",
-   "url": "https://m.baidu.com/s?word=%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E9%9A%A7%E9%81%93%E7%9D%80%E7%81%AB%E4%BA%8B%E6%95%85%E8%BF%BD%E8%B8%AA&sa=fyb_news",
-   "hot": 7232998,
+   "word": "长沙一水果摊主因颜值走红",
+   "url": "https://m.baidu.com/s?word=%E9%95%BF%E6%B2%99%E4%B8%80%E6%B0%B4%E6%9E%9C%E6%91%8A%E4%B8%BB%E5%9B%A0%E9%A2%9C%E5%80%BC%E8%B5%B0%E7%BA%A2&sa=fyb_news",
+   "hot": 7231556,
    "isTop": false
   },
   {
    "rank": 8,
-   "word": "坏回暖 反季开花",
-   "url": "https://m.baidu.com/s?word=%E5%9D%8F%E5%9B%9E%E6%9A%96+%E5%8F%8D%E5%AD%A3%E5%BC%80%E8%8A%B1&sa=fyb_news",
-   "hot": 7138984,
+   "word": "故宫红墙白雪美如画",
+   "url": "https://m.baidu.com/s?word=%E6%95%85%E5%AE%AB%E7%BA%A2%E5%A2%99%E7%99%BD%E9%9B%AA%E7%BE%8E%E5%A6%82%E7%94%BB&sa=fyb_news",
+   "hot": 7136706,
    "isTop": false
   },
   {
    "rank": 9,
-   "word": "“魔力擦”还能用来洗碗吗",
-   "url": "https://m.baidu.com/s?word=%E2%80%9C%E9%AD%94%E5%8A%9B%E6%93%A6%E2%80%9D%E8%BF%98%E8%83%BD%E7%94%A8%E6%9D%A5%E6%B4%97%E7%A2%97%E5%90%97&sa=fyb_news",
-   "hot": 7042627,
+   "word": "北京下雪",
+   "url": "https://m.baidu.com/s?word=%E5%8C%97%E4%BA%AC%E4%B8%8B%E9%9B%AA&sa=fyb_news",
+   "hot": 7045137,
    "isTop": false
   },
   {
    "rank": 10,
-   "word": "陆毅女儿出道首秀",
-   "url": "https://m.baidu.com/s?word=%E9%99%86%E6%AF%85%E5%A5%B3%E5%84%BF%E5%87%BA%E9%81%93%E9%A6%96%E7%A7%80&sa=fyb_news",
-   "hot": 6281474,
+   "word": "吴宜泽：世锦赛冠军、世界第一我都有了",
+   "url": "https://m.baidu.com/s?word=%E5%90%B4%E5%AE%9C%E6%B3%BD%EF%BC%9A%E4%B8%96%E9%94%A6%E8%B5%9B%E5%86%A0%E5%86%9B%E3%80%81%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E6%88%91%E9%83%BD%E6%9C%89%E4%BA%86&sa=fyb_news",
+   "hot": 6949550,
    "isTop": false
   }
  ],
  "intl": [
   {
+   "title": "華裔廚師在紐約地鐵遭毆打後身亡  數千民眾遊行悼念",
+   "url": "https://www.bbc.com/zhongwen/articles/c6j9m8d9gmk0o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-06T07:07:27Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "巴基斯坦礦井遭武裝份子攻擊 八人死亡，包括三名外國人",
+   "url": "https://www.bbc.com/zhongwen/articles/c5n4e8rjner8o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-06T04:21:30Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "OpenAI與Anthropic表示，其研究發現促使美國發布加密技術警告",
+   "url": "https://www.bbc.com/zhongwen/articles/cr5y14z96pgeo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-06T04:35:43Z",
+   "source": "BBC 中文"
+  },
+  {
    "title": "調查：越來越多非洲年輕人欲赴中國留學就業",
    "url": "https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&at_campaign=rss",
    "pubDate": "2026-12-05T00:14:03Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "AI人工智慧能破解數學界最大謎團，但誰有資格獲得100萬美元獎金呢？",
+   "url": "https://www.bbc.com/zhongwen/articles/crpdw62973w3o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-06T02:18:53Z",
    "source": "BBC 中文"
   },
   {
@@ -90,15 +114,15 @@
    "source": "BBC 中文"
   },
   {
-   "title": "黃之鋒就「勾結外國勢力危害國家安全」十年刑期提上訴",
-   "url": "https://www.bbc.com/zhongwen/articles/cmgj3wzwwj6vo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-04T06:53:37Z",
-   "source": "BBC 中文"
-  },
-  {
    "title": "中國提新規 擬限制人類與機器人建立情感關係",
    "url": "https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/trad?at_medium=RSS&at_campaign=rss",
    "pubDate": "2026-12-04T03:19:01Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "黃之鋒就「勾結外國勢力危害國家安全」十年刑期提上訴",
+   "url": "https://www.bbc.com/zhongwen/articles/cmgj3wzwwj6vo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-04T06:53:37Z",
    "source": "BBC 中文"
   },
   {
@@ -108,33 +132,9 @@
    "source": "BBC 中文"
   },
   {
-   "title": "在太空建造AI數據中心：更環保的方案還是高風險的實驗？",
-   "url": "https://www.bbc.com/zhongwen/articles/cwlylgz180ldo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-04T01:44:23Z",
-   "source": "BBC 中文"
-  },
-  {
    "title": "今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高",
    "url": "https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad?at_medium=RSS&at_campaign=rss",
    "pubDate": "2026-12-04T09:57:17Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "中國男子將一位日本女子推落東京鐵軌，將被控謀殺",
-   "url": "https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-03T04:41:13Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "Nvidia：揭秘這家遊戲晶片製造商如何成為市值數兆美元的AI巨頭",
-   "url": "https://www.bbc.com/zhongwen/articles/cmvg2vypq11xo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-01T07:11:26Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "中國微短劇熱潮下的監管風暴：「霸道總裁」、穿越劇等常見套路遭整治",
-   "url": "https://www.bbc.com/zhongwen/articles/cwm2my7v3j56o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-03T09:17:24Z",
    "source": "BBC 中文"
   }
  ]
