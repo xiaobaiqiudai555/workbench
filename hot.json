@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T07:57:06Z",
+ "updatedAt": "2026-12-06T17:18:48Z",
  "sources": {
   "baidu": "ok",
   "bbc": "ok"
@@ -7,72 +7,72 @@
  "baidu": [
   {
    "rank": 1,
-   "word": "新质生产力加速发展",
-   "url": "https://m.baidu.com/s?word=%E6%96%B0%E8%B4%A8%E7%94%9F%E4%BA%A7%E5%8A%9B%E5%8A%A0%E9%80%9F%E5%8F%91%E5%B1%95&sa=fyb_news",
-   "hot": 7808631,
+   "word": "从张居正法之必行看总书记用典考量",
+   "url": "https://m.baidu.com/s?word=%E4%BB%8E%E5%BC%A0%E5%B1%85%E6%AD%A3%E6%B3%95%E4%B9%8B%E5%BF%85%E8%A1%8C%E7%9C%8B%E6%80%BB%E4%B9%A6%E8%AE%B0%E7%94%A8%E5%85%B8%E8%80%83%E9%87%8F&sa=fyb_news",
+   "hot": 7808359,
    "isTop": true
   },
   {
    "rank": 2,
-   "word": "遭袭华人厨师去世前已买回国机票",
-   "url": "https://m.baidu.com/s?word=%E9%81%AD%E8%A2%AD%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E5%8E%BB%E4%B8%96%E5%89%8D%E5%B7%B2%E4%B9%B0%E5%9B%9E%E5%9B%BD%E6%9C%BA%E7%A5%A8&sa=fyb_news",
-   "hot": 7712478,
+   "word": "四连冠！国乒8比1力克日本",
+   "url": "https://m.baidu.com/s?word=%E5%9B%9B%E8%BF%9E%E5%86%A0%EF%BC%81%E5%9B%BD%E4%B9%928%E6%AF%941%E5%8A%9B%E5%85%8B%E6%97%A5%E6%9C%AC&sa=fyb_news",
+   "hot": 7711812,
    "isTop": false
   },
   {
    "rank": 3,
-   "word": "央视调查贵阳车检集体涨价",
-   "url": "https://m.baidu.com/s?word=%E5%A4%AE%E8%A7%86%E8%B0%83%E6%9F%A5%E8%B4%B5%E9%98%B3%E8%BD%A6%E6%A3%80%E9%9B%86%E4%BD%93%E6%B6%A8%E4%BB%B7&sa=fyb_news",
-   "hot": 7617338,
+   "word": "杭州12月气温31°C 西湖边上演乱穿衣",
+   "url": "https://m.baidu.com/s?word=%E6%9D%AD%E5%B7%9E12%E6%9C%88%E6%B0%94%E6%B8%A931%C2%B0C+%E8%A5%BF%E6%B9%96%E8%BE%B9%E4%B8%8A%E6%BC%94%E4%B9%B1%E7%A9%BF%E8%A1%A3&sa=fyb_news",
+   "hot": 7616595,
    "isTop": false
   },
   {
    "rank": 4,
-   "word": "暴雪天气如何防",
-   "url": "https://m.baidu.com/s?word=%E6%9A%B4%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%A6%82%E4%BD%95%E9%98%B2&sa=fyb_news",
-   "hot": 7521398,
+   "word": "蓝天上的答卷",
+   "url": "https://m.baidu.com/s?word=%E8%93%9D%E5%A4%A9%E4%B8%8A%E7%9A%84%E7%AD%94%E5%8D%B7&sa=fyb_news",
+   "hot": 7523973,
    "isTop": false
   },
   {
    "rank": 5,
-   "word": "国务院安委会约谈福建泉州、山西太原",
-   "url": "https://m.baidu.com/s?word=%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%AE%89%E5%A7%94%E4%BC%9A%E7%BA%A6%E8%B0%88%E7%A6%8F%E5%BB%BA%E6%B3%89%E5%B7%9E%E3%80%81%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F&sa=fyb_news",
-   "hot": 7428587,
+   "word": "你在南方艳阳高照 我在北方大雪纷飞",
+   "url": "https://m.baidu.com/s?word=%E4%BD%A0%E5%9C%A8%E5%8D%97%E6%96%B9%E8%89%B3%E9%98%B3%E9%AB%98%E7%85%A7+%E6%88%91%E5%9C%A8%E5%8C%97%E6%96%B9%E5%A4%A7%E9%9B%AA%E7%BA%B7%E9%A3%9E&sa=fyb_news",
+   "hot": 7427005,
    "isTop": false
   },
   {
    "rank": 6,
-   "word": "网友晒童年旧照引共鸣：全是萌娃球",
-   "url": "https://m.baidu.com/s?word=%E7%BD%91%E5%8F%8B%E6%99%92%E7%AB%A5%E5%B9%B4%E6%97%A7%E7%85%A7%E5%BC%95%E5%85%B1%E9%B8%A3%EF%BC%9A%E5%85%A8%E6%98%AF%E8%90%8C%E5%A8%83%E7%90%83&sa=fyb_news",
-   "hot": 7329715,
+   "word": "王楚钦打崩张本智和",
+   "url": "https://m.baidu.com/s?word=%E7%8E%8B%E6%A5%9A%E9%92%A6%E6%89%93%E5%B4%A9%E5%BC%A0%E6%9C%AC%E6%99%BA%E5%92%8C&sa=fyb_news",
+   "hot": 7331643,
    "isTop": false
   },
   {
    "rank": 7,
-   "word": "长沙一水果摊主因颜值走红",
-   "url": "https://m.baidu.com/s?word=%E9%95%BF%E6%B2%99%E4%B8%80%E6%B0%B4%E6%9E%9C%E6%91%8A%E4%B8%BB%E5%9B%A0%E9%A2%9C%E5%80%BC%E8%B5%B0%E7%BA%A2&sa=fyb_news",
-   "hot": 7231556,
+   "word": "机器狼狼窝将展出",
+   "url": "https://m.baidu.com/s?word=%E6%9C%BA%E5%99%A8%E7%8B%BC%E7%8B%BC%E7%AA%9D%E5%B0%86%E5%B1%95%E5%87%BA&sa=fyb_news",
+   "hot": 7237079,
    "isTop": false
   },
   {
    "rank": 8,
-   "word": "故宫红墙白雪美如画",
-   "url": "https://m.baidu.com/s?word=%E6%95%85%E5%AE%AB%E7%BA%A2%E5%A2%99%E7%99%BD%E9%9B%AA%E7%BE%8E%E5%A6%82%E7%94%BB&sa=fyb_news",
-   "hot": 7136706,
+   "word": "1岁4个月娃乘车偶遇满车人民子弟兵",
+   "url": "https://m.baidu.com/s?word=1%E5%B2%814%E4%B8%AA%E6%9C%88%E5%A8%83%E4%B9%98%E8%BD%A6%E5%81%B6%E9%81%87%E6%BB%A1%E8%BD%A6%E4%BA%BA%E6%B0%91%E5%AD%90%E5%BC%9F%E5%85%B5&sa=fyb_news",
+   "hot": 7137471,
    "isTop": false
   },
   {
    "rank": 9,
-   "word": "北京下雪",
-   "url": "https://m.baidu.com/s?word=%E5%8C%97%E4%BA%AC%E4%B8%8B%E9%9B%AA&sa=fyb_news",
-   "hot": 7045137,
+   "word": "大同强降雪 红墙飞檐美如水墨画",
+   "url": "https://m.baidu.com/s?word=%E5%A4%A7%E5%90%8C%E5%BC%BA%E9%99%8D%E9%9B%AA+%E7%BA%A2%E5%A2%99%E9%A3%9E%E6%AA%90%E7%BE%8E%E5%A6%82%E6%B0%B4%E5%A2%A8%E7%94%BB&sa=fyb_news",
+   "hot": 7044308,
    "isTop": false
   },
   {
    "rank": 10,
-   "word": "吴宜泽：世锦赛冠军、世界第一我都有了",
-   "url": "https://m.baidu.com/s?word=%E5%90%B4%E5%AE%9C%E6%B3%BD%EF%BC%9A%E4%B8%96%E9%94%A6%E8%B5%9B%E5%86%A0%E5%86%9B%E3%80%81%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E6%88%91%E9%83%BD%E6%9C%89%E4%BA%86&sa=fyb_news",
-   "hot": 6949550,
+   "word": "天安门武警雪中站成最美风景",
+   "url": "https://m.baidu.com/s?word=%E5%A4%A9%E5%AE%89%E9%97%A8%E6%AD%A6%E8%AD%A6%E9%9B%AA%E4%B8%AD%E7%AB%99%E6%88%90%E6%9C%80%E7%BE%8E%E9%A3%8E%E6%99%AF&sa=fyb_news",
+   "hot": 6945907,
    "isTop": false
   }
  ],
@@ -87,6 +87,12 @@
    "title": "巴基斯坦礦井遭武裝份子攻擊 八人死亡，包括三名外國人",
    "url": "https://www.bbc.com/zhongwen/articles/c5n4e8rjner8o/trad?at_medium=RSS&at_campaign=rss",
    "pubDate": "2026-12-06T04:21:30Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "日本獨自用餐的藝術  為何值得一個人細細品味？",
+   "url": "https://www.bbc.com/zhongwen/articles/c6j9m8xl782yo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-06T08:38:09Z",
    "source": "BBC 中文"
   },
   {
@@ -129,12 +135,6 @@
    "title": "黃仁勳在聽證會承認「晶片被走私到中國」",
    "url": "https://www.bbc.com/zhongwen/articles/ckr5g7z3dmljo/trad?at_medium=RSS&at_campaign=rss",
    "pubDate": "2026-12-04T02:35:44Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高",
-   "url": "https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-04T09:57:17Z",
    "source": "BBC 中文"
   }
  ]
