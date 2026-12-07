@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T08:40:59Z",
+ "updatedAt": "2026-12-07T23:05:19Z",
  "sources": {
   "baidu": "ok",
   "bbc": "ok"
@@ -7,72 +7,72 @@
  "baidu": [
   {
    "rank": 1,
-   "word": "习近平主持召开中共中央政治局会议",
-   "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E6%8C%81%E5%8F%AC%E5%BC%80%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%94%BF%E6%B2%BB%E5%B1%80%E4%BC%9A%E8%AE%AE&sa=fyb_news",
-   "hot": 7808557,
+   "word": "习近平主持党外人士座谈会",
+   "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E6%8C%81%E5%85%9A%E5%A4%96%E4%BA%BA%E5%A3%AB%E5%BA%A7%E8%B0%88%E4%BC%9A&sa=fyb_news",
+   "hot": 7808934,
    "isTop": true
   },
   {
    "rank": 2,
-   "word": "梁杰财在纽约遇袭身亡 外交部回应",
-   "url": "https://m.baidu.com/s?word=%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%9C%A8%E7%BA%BD%E7%BA%A6%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1+%E5%A4%96%E4%BA%A4%E9%83%A8%E5%9B%9E%E5%BA%94&sa=fyb_news",
-   "hot": 7714471,
+   "word": "中央定调2027年经济 释放重要信号",
+   "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%832027%E5%B9%B4%E7%BB%8F%E6%B5%8E+%E9%87%8A%E6%94%BE%E9%87%8D%E8%A6%81%E4%BF%A1%E5%8F%B7&sa=fyb_news",
+   "hot": 7711992,
    "isTop": false
   },
   {
    "rank": 3,
-   "word": "中方回应中国男子在日推人坠轨致死",
-   "url": "https://m.baidu.com/s?word=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E4%B8%AD%E5%9B%BD%E7%94%B7%E5%AD%90%E5%9C%A8%E6%97%A5%E6%8E%A8%E4%BA%BA%E5%9D%A0%E8%BD%A8%E8%87%B4%E6%AD%BB&sa=fyb_news",
-   "hot": 7617594,
+   "word": "俄中将盯中国武器40分钟",
+   "url": "https://m.baidu.com/s?word=%E4%BF%84%E4%B8%AD%E5%B0%86%E7%9B%AF%E4%B8%AD%E5%9B%BD%E6%AD%A6%E5%99%A840%E5%88%86%E9%92%9F&sa=fyb_news",
+   "hot": 7618844,
    "isTop": false
   },
   {
    "rank": 4,
-   "word": "开局之年新兴赛道活力涌现",
-   "url": "https://m.baidu.com/s?word=%E5%BC%80%E5%B1%80%E4%B9%8B%E5%B9%B4%E6%96%B0%E5%85%B4%E8%B5%9B%E9%81%93%E6%B4%BB%E5%8A%9B%E6%B6%8C%E7%8E%B0&sa=fyb_news",
-   "hot": 7524007,
+   "word": "多地迎“雪假” 学生怎么过",
+   "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D+%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87&sa=fyb_news",
+   "hot": 7522042,
    "isTop": false
   },
   {
    "rank": 5,
-   "word": "男子捂死女友扔下楼 从无罪改判死缓",
-   "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E6%8D%82%E6%AD%BB%E5%A5%B3%E5%8F%8B%E6%89%94%E4%B8%8B%E6%A5%BC+%E4%BB%8E%E6%97%A0%E7%BD%AA%E6%94%B9%E5%88%A4%E6%AD%BB%E7%BC%93&sa=fyb_news",
-   "hot": 7427377,
+   "word": "又一亚裔乘客纽约地铁遇袭 民众奔逃",
+   "url": "https://m.baidu.com/s?word=%E5%8F%88%E4%B8%80%E4%BA%9A%E8%A3%94%E4%B9%98%E5%AE%A2%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E9%81%87%E8%A2%AD+%E6%B0%91%E4%BC%97%E5%A5%94%E9%80%83&sa=fyb_news",
+   "hot": 7426830,
    "isTop": false
   },
   {
    "rank": 6,
-   "word": "甲亢哥与卤鹅哥再见面 激动相拥",
-   "url": "https://m.baidu.com/s?word=%E7%94%B2%E4%BA%A2%E5%93%A5%E4%B8%8E%E5%8D%A4%E9%B9%85%E5%93%A5%E5%86%8D%E8%A7%81%E9%9D%A2+%E6%BF%80%E5%8A%A8%E7%9B%B8%E6%8B%A5&sa=fyb_news",
-   "hot": 7333944,
+   "word": "波兰总理抵达北京 随行人员大包小包",
+   "url": "https://m.baidu.com/s?word=%E6%B3%A2%E5%85%B0%E6%80%BB%E7%90%86%E6%8A%B5%E8%BE%BE%E5%8C%97%E4%BA%AC+%E9%9A%8F%E8%A1%8C%E4%BA%BA%E5%91%98%E5%A4%A7%E5%8C%85%E5%B0%8F%E5%8C%85&sa=fyb_news",
+   "hot": 7329091,
    "isTop": false
   },
   {
    "rank": 7,
-   "word": "南天门计划亮相 外国军人不停拍拍拍",
-   "url": "https://m.baidu.com/s?word=%E5%8D%97%E5%A4%A9%E9%97%A8%E8%AE%A1%E5%88%92%E4%BA%AE%E7%9B%B8+%E5%A4%96%E5%9B%BD%E5%86%9B%E4%BA%BA%E4%B8%8D%E5%81%9C%E6%8B%8D%E6%8B%8D%E6%8B%8D&sa=fyb_news",
-   "hot": 7235691,
+   "word": "航展现场惊现“齐天大圣”",
+   "url": "https://m.baidu.com/s?word=%E8%88%AA%E5%B1%95%E7%8E%B0%E5%9C%BA%E6%83%8A%E7%8E%B0%E2%80%9C%E9%BD%90%E5%A4%A9%E5%A4%A7%E5%9C%A3%E2%80%9D&sa=fyb_news",
+   "hot": 7238791,
    "isTop": false
   },
   {
    "rank": 8,
-   "word": "官方证实：梁杰财是中国公民",
-   "url": "https://m.baidu.com/s?word=%E5%AE%98%E6%96%B9%E8%AF%81%E5%AE%9E%EF%BC%9A%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%98%AF%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91&sa=fyb_news",
-   "hot": 7140188,
+   "word": "下完大雪找不到自己的车了",
+   "url": "https://m.baidu.com/s?word=%E4%B8%8B%E5%AE%8C%E5%A4%A7%E9%9B%AA%E6%89%BE%E4%B8%8D%E5%88%B0%E8%87%AA%E5%B7%B1%E7%9A%84%E8%BD%A6%E4%BA%86&sa=fyb_news",
+   "hot": 7136127,
    "isTop": false
   },
   {
    "rank": 9,
-   "word": "歼-35A飞行表演 尾焰喷出马赫环",
-   "url": "https://m.baidu.com/s?word=%E6%AD%BC-35A%E9%A3%9E%E8%A1%8C%E8%A1%A8%E6%BC%94+%E5%B0%BE%E7%84%B0%E5%96%B7%E5%87%BA%E9%A9%AC%E8%B5%AB%E7%8E%AF&sa=fyb_news",
-   "hot": 7042630,
+   "word": "贾玲短视频账号停更10个月",
+   "url": "https://m.baidu.com/s?word=%E8%B4%BE%E7%8E%B2%E7%9F%AD%E8%A7%86%E9%A2%91%E8%B4%A6%E5%8F%B7%E5%81%9C%E6%9B%B410%E4%B8%AA%E6%9C%88&sa=fyb_news",
+   "hot": 7040168,
    "isTop": false
   },
   {
    "rank": 10,
-   "word": "107个快递薅光老人养老钱",
-   "url": "https://m.baidu.com/s?word=107%E4%B8%AA%E5%BF%AB%E9%80%92%E8%96%85%E5%85%89%E8%80%81%E4%BA%BA%E5%85%BB%E8%80%81%E9%92%B1&sa=fyb_news",
-   "hot": 6945254,
+   "word": "巴特尔任自然资源部党组书记",
+   "url": "https://m.baidu.com/s?word=%E5%B7%B4%E7%89%B9%E5%B0%94%E4%BB%BB%E8%87%AA%E7%84%B6%E8%B5%84%E6%BA%90%E9%83%A8%E5%85%9A%E7%BB%84%E4%B9%A6%E8%AE%B0&sa=fyb_news",
+   "hot": 6948028,
    "isTop": false
   }
  ],
