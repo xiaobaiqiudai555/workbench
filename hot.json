@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T20:42:54Z",
+ "updatedAt": "2026-12-09T05:57:14Z",
  "sources": {
   "baidu": "ok",
   "bbc": "ok"
@@ -7,86 +7,98 @@
  "baidu": [
   {
    "rank": 1,
-   "word": "习近平会见波兰总理图斯克",
-   "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BC%9A%E8%A7%81%E6%B3%A2%E5%85%B0%E6%80%BB%E7%90%86%E5%9B%BE%E6%96%AF%E5%85%8B&sa=fyb_news",
-   "hot": 7808174,
+   "word": "总书记引领中国经济巨轮行稳致远",
+   "url": "https://m.baidu.com/s?word=%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%BC%95%E9%A2%86%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%B7%A8%E8%BD%AE%E8%A1%8C%E7%A8%B3%E8%87%B4%E8%BF%9C&sa=fyb_news",
+   "hot": 7809335,
    "isTop": true
   },
   {
    "rank": 2,
-   "word": "纽约又有2名亚裔遇袭",
-   "url": "https://m.baidu.com/s?word=%E7%BA%BD%E7%BA%A6%E5%8F%88%E6%9C%892%E5%90%8D%E4%BA%9A%E8%A3%94%E9%81%87%E8%A2%AD&sa=fyb_news",
-   "hot": 7713144,
+   "word": "国台办：决不允许把台湾变成“地狱”",
+   "url": "https://m.baidu.com/s?word=%E5%9B%BD%E5%8F%B0%E5%8A%9E%EF%BC%9A%E5%86%B3%E4%B8%8D%E5%85%81%E8%AE%B8%E6%8A%8A%E5%8F%B0%E6%B9%BE%E5%8F%98%E6%88%90%E2%80%9C%E5%9C%B0%E7%8B%B1%E2%80%9D&sa=fyb_news",
+   "hot": 7712783,
    "isTop": false
   },
   {
    "rank": 3,
-   "word": "机票跌成“地板价”",
-   "url": "https://m.baidu.com/s?word=%E6%9C%BA%E7%A5%A8%E8%B7%8C%E6%88%90%E2%80%9C%E5%9C%B0%E6%9D%BF%E4%BB%B7%E2%80%9D&sa=fyb_news",
-   "hot": 7618604,
+   "word": "“卖导弹的小姐姐”又来中国航展了",
+   "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%8D%96%E5%AF%BC%E5%BC%B9%E7%9A%84%E5%B0%8F%E5%A7%90%E5%A7%90%E2%80%9D%E5%8F%88%E6%9D%A5%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E4%BA%86&sa=fyb_news",
+   "hot": 7618586,
    "isTop": false
   },
   {
    "rank": 4,
-   "word": "6组数据 看懂2026中国经济新态势",
-   "url": "https://m.baidu.com/s?word=6%E7%BB%84%E6%95%B0%E6%8D%AE+%E7%9C%8B%E6%87%822026%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%96%B0%E6%80%81%E5%8A%BF&sa=fyb_news",
-   "hot": 7522424,
+   "word": "向“新”转型 为世界提供发展新范式",
+   "url": "https://m.baidu.com/s?word=%E5%90%91%E2%80%9C%E6%96%B0%E2%80%9D%E8%BD%AC%E5%9E%8B+%E4%B8%BA%E4%B8%96%E7%95%8C%E6%8F%90%E4%BE%9B%E5%8F%91%E5%B1%95%E6%96%B0%E8%8C%83%E5%BC%8F&sa=fyb_news",
+   "hot": 7520093,
    "isTop": false
   },
   {
    "rank": 5,
-   "word": "11月销量前十仅一款燃油车",
-   "url": "https://m.baidu.com/s?word=11%E6%9C%88%E9%94%80%E9%87%8F%E5%89%8D%E5%8D%81%E4%BB%85%E4%B8%80%E6%AC%BE%E7%87%83%E6%B2%B9%E8%BD%A6&sa=fyb_news",
-   "hot": 7427926,
+   "word": "两张相隔30年的照片让人绷不住了",
+   "url": "https://m.baidu.com/s?word=%E4%B8%A4%E5%BC%A0%E7%9B%B8%E9%9A%9430%E5%B9%B4%E7%9A%84%E7%85%A7%E7%89%87%E8%AE%A9%E4%BA%BA%E7%BB%B7%E4%B8%8D%E4%BD%8F%E4%BA%86&sa=fyb_news",
+   "hot": 7428649,
    "isTop": false
   },
   {
    "rank": 6,
-   "word": "“在纽约等地铁 只能躲大垃圾箱后”",
-   "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%9C%A8%E7%BA%BD%E7%BA%A6%E7%AD%89%E5%9C%B0%E9%93%81+%E5%8F%AA%E8%83%BD%E8%BA%B2%E5%A4%A7%E5%9E%83%E5%9C%BE%E7%AE%B1%E5%90%8E%E2%80%9D&sa=fyb_news",
-   "hot": 7329754,
+   "word": "《流浪地球3》最新海报",
+   "url": "https://m.baidu.com/s?word=%E3%80%8A%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%833%E3%80%8B%E6%9C%80%E6%96%B0%E6%B5%B7%E6%8A%A5&sa=fyb_news",
+   "hot": 7333007,
    "isTop": false
   },
   {
    "rank": 7,
-   "word": "“2大1小”套餐儿童限高0.6米",
-   "url": "https://m.baidu.com/s?word=%E2%80%9C2%E5%A4%A71%E5%B0%8F%E2%80%9D%E5%A5%97%E9%A4%90%E5%84%BF%E7%AB%A5%E9%99%90%E9%AB%980.6%E7%B1%B3&sa=fyb_news",
-   "hot": 7237125,
+   "word": "美财长怼记者：我们为什么要制裁中国",
+   "url": "https://m.baidu.com/s?word=%E7%BE%8E%E8%B4%A2%E9%95%BF%E6%80%BC%E8%AE%B0%E8%80%85%EF%BC%9A%E6%88%91%E4%BB%AC%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E5%88%B6%E8%A3%81%E4%B8%AD%E5%9B%BD&sa=fyb_news",
+   "hot": 7232282,
    "isTop": false
   },
   {
    "rank": 8,
-   "word": "珠海原市长被开除党籍：使用假身份证",
-   "url": "https://m.baidu.com/s?word=%E7%8F%A0%E6%B5%B7%E5%8E%9F%E5%B8%82%E9%95%BF%E8%A2%AB%E5%BC%80%E9%99%A4%E5%85%9A%E7%B1%8D%EF%BC%9A%E4%BD%BF%E7%94%A8%E5%81%87%E8%BA%AB%E4%BB%BD%E8%AF%81&sa=fyb_news",
-   "hot": 7142087,
+   "word": "运油-20亮相珠海航展飞行表演",
+   "url": "https://m.baidu.com/s?word=%E8%BF%90%E6%B2%B9-20%E4%BA%AE%E7%9B%B8%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E9%A3%9E%E8%A1%8C%E8%A1%A8%E6%BC%94&sa=fyb_news",
+   "hot": 7141699,
    "isTop": false
   },
   {
    "rank": 9,
-   "word": "中国侨联就梁杰财遇害发声明",
-   "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E4%BE%A8%E8%81%94%E5%B0%B1%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%87%E5%AE%B3%E5%8F%91%E5%A3%B0%E6%98%8E&sa=fyb_news",
-   "hot": 7043078,
+   "word": "贴吧最孤独的人出现了",
+   "url": "https://m.baidu.com/s?word=%E8%B4%B4%E5%90%A7%E6%9C%80%E5%AD%A4%E7%8B%AC%E7%9A%84%E4%BA%BA%E5%87%BA%E7%8E%B0%E4%BA%86&sa=fyb_news",
+   "hot": 7046938,
    "isTop": false
   },
   {
    "rank": 10,
-   "word": "原特斯拉中国核心高管入职小米",
-   "url": "https://m.baidu.com/s?word=%E5%8E%9F%E7%89%B9%E6%96%AF%E6%8B%89%E4%B8%AD%E5%9B%BD%E6%A0%B8%E5%BF%83%E9%AB%98%E7%AE%A1%E5%85%A5%E8%81%8C%E5%B0%8F%E7%B1%B3&sa=fyb_news",
-   "hot": 6943877,
+   "word": "上海多家银行大额存单开售即秒空",
+   "url": "https://m.baidu.com/s?word=%E4%B8%8A%E6%B5%B7%E5%A4%9A%E5%AE%B6%E9%93%B6%E8%A1%8C%E5%A4%A7%E9%A2%9D%E5%AD%98%E5%8D%95%E5%BC%80%E5%94%AE%E5%8D%B3%E7%A7%92%E7%A9%BA&sa=fyb_news",
+   "hot": 6953481,
    "isTop": false
   }
  ],
  "intl": [
   {
-   "title": "紐約中國移民廚師梁傑財遇害案，目前已知的細節",
-   "url": "https://www.bbc.com/zhongwen/articles/cmwy8xzq5vwdo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-08T19:14:29Z",
+   "title": "為何兩名被控謀殺梁傑財的紐約青少年，命運可能截然不同？",
+   "url": "https://www.bbc.com/zhongwen/articles/cm868d77yldlo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-09T04:25:15Z",
    "source": "BBC 中文"
   },
   {
-   "title": "「很不好」——Nvidia律師詳述得悉黃仁勳婚外情經過",
-   "url": "https://www.bbc.com/zhongwen/articles/c3dx1pr5vqjxo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-08T09:33:02Z",
+   "title": "美國起訴 Megaspeed 關聯人士 涉對華轉運巨額輝達芯片",
+   "url": "https://www.bbc.com/zhongwen/articles/cm5y1xl2l641o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-09T03:40:19Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "AI告訴BBC如何製造並引爆炸彈",
+   "url": "https://www.bbc.com/zhongwen/articles/c5rmgpnrd11jo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-09T00:20:13Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "美國 NASA 新太空望遠鏡首批圖像曝光",
+   "url": "https://www.bbc.com/zhongwen/articles/cwp80p18g210o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-09T00:20:18Z",
    "source": "BBC 中文"
   },
   {
@@ -96,9 +108,9 @@
    "source": "BBC 中文"
   },
   {
-   "title": "「洋流」掀「造神」爭議：台灣選民和學者怎麼看？",
-   "url": "https://www.bbc.com/zhongwen/articles/c98r747662jgo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-08T06:22:00Z",
+   "title": "紐約中國移民廚師梁傑財遇害案，目前已知的細節",
+   "url": "https://www.bbc.com/zhongwen/articles/cmwy8xzq5vwdo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-08T19:14:29Z",
    "source": "BBC 中文"
   },
   {
@@ -108,33 +120,21 @@
    "source": "BBC 中文"
   },
   {
+   "title": "「很不好」——Nvidia律師詳述得悉黃仁勳婚外情經過",
+   "url": "https://www.bbc.com/zhongwen/articles/c3dx1pr5vqjxo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-08T09:33:02Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "「洋流」掀「造神」爭議：台灣選民和學者怎麼看？",
+   "url": "https://www.bbc.com/zhongwen/articles/c98r747662jgo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-08T06:22:00Z",
+   "source": "BBC 中文"
+  },
+  {
    "title": "當中國真人短劇遇冷，觀眾自費赴橫店拍戲：「都喜歡演壞人」",
    "url": "https://www.bbc.com/zhongwen/articles/cr742vlyq389o/trad?at_medium=RSS&at_campaign=rss",
    "pubDate": "2026-12-08T00:39:44Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "英國將向烏克蘭提供更多「風暴影」導彈",
-   "url": "https://www.bbc.com/zhongwen/articles/c35y18nqly8zo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-08T03:57:21Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "家長陪孩子閱讀，為何能提升下一代的人生機遇？",
-   "url": "https://www.bbc.com/zhongwen/articles/cm4gnxgnew04o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-08T06:56:11Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "印度的晶片製造雄心正在起飛 能追上台灣或韓國嗎？",
-   "url": "https://www.bbc.com/zhongwen/articles/cj20q3nvp01xo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-07T07:44:12Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "馬航MH370搜索重啟，家屬表示「仍抱希望」",
-   "url": "https://www.bbc.com/zhongwen/articles/cqp83dyz36mko/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-07T03:16:17Z",
    "source": "BBC 中文"
   }
  ]
