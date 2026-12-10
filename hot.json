@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T21:27:43Z",
+ "updatedAt": "2026-12-10T10:33:55Z",
  "sources": {
   "baidu": "ok",
   "bbc": "ok"
@@ -7,76 +7,112 @@
  "baidu": [
   {
    "rank": 1,
-   "word": "中央军委主席习近平签署命令",
-   "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E5%86%9B%E5%A7%94%E4%B8%BB%E5%B8%AD%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%AD%BE%E7%BD%B2%E5%91%BD%E4%BB%A4&sa=fyb_news",
-   "hot": 7808400,
+   "word": "创新是引领发展的第一动力",
+   "url": "https://m.baidu.com/s?word=%E5%88%9B%E6%96%B0%E6%98%AF%E5%BC%95%E9%A2%86%E5%8F%91%E5%B1%95%E7%9A%84%E7%AC%AC%E4%B8%80%E5%8A%A8%E5%8A%9B&sa=fyb_news",
+   "hot": 7809569,
    "isTop": true
   },
   {
    "rank": 2,
-   "word": "顺丰回应“货到付款”事件",
-   "url": "https://m.baidu.com/s?word=%E9%A1%BA%E4%B8%B0%E5%9B%9E%E5%BA%94%E2%80%9C%E8%B4%A7%E5%88%B0%E4%BB%98%E6%AC%BE%E2%80%9D%E4%BA%8B%E4%BB%B6&sa=fyb_news",
-   "hot": 7712262,
+   "word": "华春莹代表中国政府赠送“和韵梅瓶”",
+   "url": "https://m.baidu.com/s?word=%E5%8D%8E%E6%98%A5%E8%8E%B9%E4%BB%A3%E8%A1%A8%E4%B8%AD%E5%9B%BD%E6%94%BF%E5%BA%9C%E8%B5%A0%E9%80%81%E2%80%9C%E5%92%8C%E9%9F%B5%E6%A2%85%E7%93%B6%E2%80%9D&sa=fyb_news",
+   "hot": 7714020,
    "isTop": false
   },
   {
    "rank": 3,
-   "word": "“老辈子种菜真是没轻没重的”",
-   "url": "https://m.baidu.com/s?word=%E2%80%9C%E8%80%81%E8%BE%88%E5%AD%90%E7%A7%8D%E8%8F%9C%E7%9C%9F%E6%98%AF%E6%B2%A1%E8%BD%BB%E6%B2%A1%E9%87%8D%E7%9A%84%E2%80%9D&sa=fyb_news",
-   "hot": 7615872,
+   "word": "抢跑胖东来 郑州酒店老板们杀疯了",
+   "url": "https://m.baidu.com/s?word=%E6%8A%A2%E8%B7%91%E8%83%96%E4%B8%9C%E6%9D%A5+%E9%83%91%E5%B7%9E%E9%85%92%E5%BA%97%E8%80%81%E6%9D%BF%E4%BB%AC%E6%9D%80%E7%96%AF%E4%BA%86&sa=fyb_news",
+   "hot": 7618432,
    "isTop": false
   },
   {
    "rank": 4,
-   "word": "“青春小店”如何激发城市活力",
-   "url": "https://m.baidu.com/s?word=%E2%80%9C%E9%9D%92%E6%98%A5%E5%B0%8F%E5%BA%97%E2%80%9D%E5%A6%82%E4%BD%95%E6%BF%80%E5%8F%91%E5%9F%8E%E5%B8%82%E6%B4%BB%E5%8A%9B&sa=fyb_news",
-   "hot": 7523787,
+   "word": "中式生活何以走红海外",
+   "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%BC%8F%E7%94%9F%E6%B4%BB%E4%BD%95%E4%BB%A5%E8%B5%B0%E7%BA%A2%E6%B5%B7%E5%A4%96&sa=fyb_news",
+   "hot": 7521172,
    "isTop": false
   },
   {
    "rank": 5,
-   "word": "王晶电影《麻将女王》内地票房3.5万",
-   "url": "https://m.baidu.com/s?word=%E7%8E%8B%E6%99%B6%E7%94%B5%E5%BD%B1%E3%80%8A%E9%BA%BB%E5%B0%86%E5%A5%B3%E7%8E%8B%E3%80%8B%E5%86%85%E5%9C%B0%E7%A5%A8%E6%88%BF3.5%E4%B8%87&sa=fyb_news",
-   "hot": 7428202,
+   "word": "适当提高退休人员基本养老金",
+   "url": "https://m.baidu.com/s?word=%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E9%80%80%E4%BC%91%E4%BA%BA%E5%91%98%E5%9F%BA%E6%9C%AC%E5%85%BB%E8%80%81%E9%87%91&sa=fyb_news",
+   "hot": 7428046,
    "isTop": false
   },
   {
    "rank": 6,
-   "word": "俞敏洪开始“卖课”了",
-   "url": "https://m.baidu.com/s?word=%E4%BF%9E%E6%95%8F%E6%B4%AA%E5%BC%80%E5%A7%8B%E2%80%9C%E5%8D%96%E8%AF%BE%E2%80%9D%E4%BA%86&sa=fyb_news",
-   "hot": 7332048,
+   "word": "Kindle越卖越贵 年轻人为何买单",
+   "url": "https://m.baidu.com/s?word=Kindle%E8%B6%8A%E5%8D%96%E8%B6%8A%E8%B4%B5+%E5%B9%B4%E8%BD%BB%E4%BA%BA%E4%B8%BA%E4%BD%95%E4%B9%B0%E5%8D%95&sa=fyb_news",
+   "hot": 7329781,
    "isTop": false
   },
   {
    "rank": 7,
-   "word": "谢娜10年没联系张卫健",
-   "url": "https://m.baidu.com/s?word=%E8%B0%A2%E5%A8%9C10%E5%B9%B4%E6%B2%A1%E8%81%94%E7%B3%BB%E5%BC%A0%E5%8D%AB%E5%81%A5&sa=fyb_news",
-   "hot": 7233791,
+   "word": "中央经济工作会议在北京举行",
+   "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E5%9C%A8%E5%8C%97%E4%BA%AC%E4%B8%BE%E8%A1%8C&sa=fyb_news",
+   "hot": 7237673,
    "isTop": false
   },
   {
    "rank": 8,
-   "word": "大漠叔叔：中国新装备先进得像开挂",
-   "url": "https://m.baidu.com/s?word=%E5%A4%A7%E6%BC%A0%E5%8F%94%E5%8F%94%EF%BC%9A%E4%B8%AD%E5%9B%BD%E6%96%B0%E8%A3%85%E5%A4%87%E5%85%88%E8%BF%9B%E5%BE%97%E5%83%8F%E5%BC%80%E6%8C%82&sa=fyb_news",
-   "hot": 7137332,
+   "word": "丁禹兮受邀到联合国总部述职",
+   "url": "https://m.baidu.com/s?word=%E4%B8%81%E7%A6%B9%E5%85%AE%E5%8F%97%E9%82%80%E5%88%B0%E8%81%94%E5%90%88%E5%9B%BD%E6%80%BB%E9%83%A8%E8%BF%B0%E8%81%8C&sa=fyb_news",
+   "hot": 7142486,
    "isTop": false
   },
   {
    "rank": 9,
-   "word": "男子辞职减肥7个月瘦50斤",
-   "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E8%BE%9E%E8%81%8C%E5%87%8F%E8%82%A57%E4%B8%AA%E6%9C%88%E7%98%A650%E6%96%A4&sa=fyb_news",
-   "hot": 7041795,
+   "word": "东北人把冰玩出了花",
+   "url": "https://m.baidu.com/s?word=%E4%B8%9C%E5%8C%97%E4%BA%BA%E6%8A%8A%E5%86%B0%E7%8E%A9%E5%87%BA%E4%BA%86%E8%8A%B1&sa=fyb_news",
+   "hot": 7045914,
    "isTop": false
   },
   {
    "rank": 10,
-   "word": "中俄蒙罕见公开表态 日本心虚了",
-   "url": "https://m.baidu.com/s?word=%E4%B8%AD%E4%BF%84%E8%92%99%E7%BD%95%E8%A7%81%E5%85%AC%E5%BC%80%E8%A1%A8%E6%80%81+%E6%97%A5%E6%9C%AC%E5%BF%83%E8%99%9A%E4%BA%86&sa=fyb_news",
-   "hot": 6951722,
+   "word": "榨菜有了世界通用名称：“Zhacai”",
+   "url": "https://m.baidu.com/s?word=%E6%A6%A8%E8%8F%9C%E6%9C%89%E4%BA%86%E4%B8%96%E7%95%8C%E9%80%9A%E7%94%A8%E5%90%8D%E7%A7%B0%EF%BC%9A%E2%80%9CZhacai%E2%80%9D&sa=fyb_news",
+   "hot": 6951146,
    "isTop": false
   }
  ],
  "intl": [
+  {
+   "title": "梁傑財遇害 為何引發中國網絡討伐谷愛凌等亞裔名人？",
+   "url": "https://www.bbc.com/zhongwen/articles/cx62p1z336rjo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-10T09:57:25Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "花23萬元能買個「鐵飯碗」？BBC調查中國的招聘陷阱",
+   "url": "https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-10T01:50:58Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "美聯儲升息，特朗普要求降息：這意味著什麼？",
+   "url": "https://www.bbc.com/zhongwen/articles/cwz0kj427yvzo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-10T05:28:33Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "「人類動物園」：種族歧視如何被包裝成娛樂與教育",
+   "url": "https://www.bbc.com/zhongwen/articles/c6kg74r21pxpo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-10T09:52:43Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "「洗過頭」了嗎？來揭開洗澡迷思真相",
+   "url": "https://www.bbc.com/zhongwen/articles/c8r4g7642v1no/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-10T10:09:52Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "Nvidia將黃仁勳年薪降至1美元 涉中國間諜醜聞恐面臨巨額罰款",
+   "url": "https://www.bbc.com/zhongwen/articles/c63rgyl7w73eo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-10T03:04:00Z",
+   "source": "BBC 中文"
+  },
   {
    "title": "陳吉寧落馬後，為何派副總理張國清赴上海「救火」？",
    "url": "https://www.bbc.com/zhongwen/articles/cx30g211574zo/trad?at_medium=RSS&at_campaign=rss",
@@ -84,51 +120,15 @@
    "source": "BBC 中文"
   },
   {
-   "title": "航空旅客管理軟件 Amadeus 故障波及香港日本 影響上萬旅客",
-   "url": "https://www.bbc.com/zhongwen/articles/cm62p6j8el7qo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-09T12:10:07Z",
+   "title": "我才14歲，被控強姦我的男人怎能成功辯稱我是自願的？",
+   "url": "https://www.bbc.com/zhongwen/articles/c8qlqp9wv0yro/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-10T01:19:10Z",
    "source": "BBC 中文"
   },
   {
    "title": "為何兩名被控謀殺梁傑財的紐約青少年，命運可能截然不同？",
    "url": "https://www.bbc.com/zhongwen/articles/cm868d77yldlo/trad?at_medium=RSS&at_campaign=rss",
    "pubDate": "2026-12-09T04:25:15Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "家屬指ChatGPT致兒子死亡　醫生警告使用人工智能有風險",
-   "url": "https://www.bbc.com/zhongwen/articles/cwm2mpej25zzo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-09T08:53:14Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "二戰以來德國首次選出極右翼州政府",
-   "url": "https://www.bbc.com/zhongwen/articles/cxq6ep023944o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-09T07:57:27Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "美國起訴 Megaspeed 關聯人士 涉對華轉運巨額輝達芯片",
-   "url": "https://www.bbc.com/zhongwen/articles/cm5y1xl2l641o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-09T03:40:19Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "AI告訴BBC如何製造並引爆炸彈",
-   "url": "https://www.bbc.com/zhongwen/articles/c5rmgpnrd11jo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-09T00:20:13Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "美國 NASA 新太空望遠鏡首批圖像曝光",
-   "url": "https://www.bbc.com/zhongwen/articles/cwp80p18g210o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-09T00:20:18Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "「扶貧中」引爆中國輿論：VOGUE 編輯失言與青年就業焦慮",
-   "url": "https://www.bbc.com/zhongwen/articles/c620524p924no/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-08T09:51:55Z",
    "source": "BBC 中文"
   },
   {
