@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T04:32:40Z",
+ "updatedAt": "2026-12-11T22:11:37Z",
  "sources": {
   "baidu": "ok",
   "bbc": "ok"
@@ -7,76 +7,124 @@
  "baidu": [
   {
    "rank": 1,
-   "word": "明年经济工作怎么干？这场会议划重点",
-   "url": "https://m.baidu.com/s?word=%E6%98%8E%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E6%80%8E%E4%B9%88%E5%B9%B2%EF%BC%9F%E8%BF%99%E5%9C%BA%E4%BC%9A%E8%AE%AE%E5%88%92%E9%87%8D%E7%82%B9&sa=fyb_news",
-   "hot": 7809312,
+   "word": "习近平主席为全球经济治理把脉开方",
+   "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E4%B8%BA%E5%85%A8%E7%90%83%E7%BB%8F%E6%B5%8E%E6%B2%BB%E7%90%86%E6%8A%8A%E8%84%89%E5%BC%80%E6%96%B9&sa=fyb_news",
+   "hot": 7808648,
    "isTop": true
   },
   {
    "rank": 2,
-   "word": "加拿大重新调整对华关系",
-   "url": "https://m.baidu.com/s?word=%E5%8A%A0%E6%8B%BF%E5%A4%A7%E9%87%8D%E6%96%B0%E8%B0%83%E6%95%B4%E5%AF%B9%E5%8D%8E%E5%85%B3%E7%B3%BB&sa=fyb_news",
-   "hot": 7712774,
+   "word": "谁能不爱这个“胖妞”",
+   "url": "https://m.baidu.com/s?word=%E8%B0%81%E8%83%BD%E4%B8%8D%E7%88%B1%E8%BF%99%E4%B8%AA%E2%80%9C%E8%83%96%E5%A6%9E%E2%80%9D&sa=fyb_news",
+   "hot": 7714652,
    "isTop": false
   },
   {
    "rank": 3,
-   "word": "家长称女儿学号14不吉利举报老师",
-   "url": "https://m.baidu.com/s?word=%E5%AE%B6%E9%95%BF%E7%A7%B0%E5%A5%B3%E5%84%BF%E5%AD%A6%E5%8F%B714%E4%B8%8D%E5%90%89%E5%88%A9%E4%B8%BE%E6%8A%A5%E8%80%81%E5%B8%88&sa=fyb_news",
-   "hot": 7616486,
+   "word": "特朗普谈中方将出席G20峰会",
+   "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E8%B0%88%E4%B8%AD%E6%96%B9%E5%B0%86%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&sa=fyb_news",
+   "hot": 7618951,
    "isTop": false
   },
   {
    "rank": 4,
-   "word": "你的工作 也是宏观经济的大事",
-   "url": "https://m.baidu.com/s?word=%E4%BD%A0%E7%9A%84%E5%B7%A5%E4%BD%9C+%E4%B9%9F%E6%98%AF%E5%AE%8F%E8%A7%82%E7%BB%8F%E6%B5%8E%E7%9A%84%E5%A4%A7%E4%BA%8B&sa=fyb_news",
-   "hot": 7522390,
+   "word": "大国粮仓是如何交出高分答卷的",
+   "url": "https://m.baidu.com/s?word=%E5%A4%A7%E5%9B%BD%E7%B2%AE%E4%BB%93%E6%98%AF%E5%A6%82%E4%BD%95%E4%BA%A4%E5%87%BA%E9%AB%98%E5%88%86%E7%AD%94%E5%8D%B7%E7%9A%84&sa=fyb_news",
+   "hot": 7521652,
    "isTop": false
   },
   {
    "rank": 5,
-   "word": "梁杰财案15岁嫌犯指控降为袭击未遂",
-   "url": "https://m.baidu.com/s?word=%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%8815%E5%B2%81%E5%AB%8C%E7%8A%AF%E6%8C%87%E6%8E%A7%E9%99%8D%E4%B8%BA%E8%A2%AD%E5%87%BB%E6%9C%AA%E9%81%82&sa=fyb_news",
-   "hot": 7426824,
+   "word": "中国证监会出重拳 开出1.1亿元罚单",
+   "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E8%AF%81%E7%9B%91%E4%BC%9A%E5%87%BA%E9%87%8D%E6%8B%B3+%E5%BC%80%E5%87%BA1.1%E4%BA%BF%E5%85%83%E7%BD%9A%E5%8D%95&sa=fyb_news",
+   "hot": 7426443,
    "isTop": false
   },
   {
    "rank": 6,
-   "word": "女子花11万元打造庭院撞款墓地",
-   "url": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%90%E8%8A%B111%E4%B8%87%E5%85%83%E6%89%93%E9%80%A0%E5%BA%AD%E9%99%A2%E6%92%9E%E6%AC%BE%E5%A2%93%E5%9C%B0&sa=fyb_news",
-   "hot": 7328945,
+   "word": "女子衣服被高铁门夹住遭拖行",
+   "url": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%90%E8%A1%A3%E6%9C%8D%E8%A2%AB%E9%AB%98%E9%93%81%E9%97%A8%E5%A4%B9%E4%BD%8F%E9%81%AD%E6%8B%96%E8%A1%8C&sa=fyb_news",
+   "hot": 7328590,
    "isTop": false
   },
   {
    "rank": 7,
-   "word": "内塔尼亚胡高喊：我发誓推翻你们",
-   "url": "https://m.baidu.com/s?word=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E9%AB%98%E5%96%8A%EF%BC%9A%E6%88%91%E5%8F%91%E8%AA%93%E6%8E%A8%E7%BF%BB%E4%BD%A0%E4%BB%AC&sa=fyb_news",
-   "hot": 7232737,
+   "word": "邓亚萍：我不会复出 毕竟岁数在这儿",
+   "url": "https://m.baidu.com/s?word=%E9%82%93%E4%BA%9A%E8%90%8D%EF%BC%9A%E6%88%91%E4%B8%8D%E4%BC%9A%E5%A4%8D%E5%87%BA+%E6%AF%95%E7%AB%9F%E5%B2%81%E6%95%B0%E5%9C%A8%E8%BF%99%E5%84%BF&sa=fyb_news",
+   "hot": 7232618,
    "isTop": false
   },
   {
    "rank": 8,
-   "word": "《英雄联盟》 TGA年度最佳电竞游戏",
-   "url": "https://m.baidu.com/s?word=%E3%80%8A%E8%8B%B1%E9%9B%84%E8%81%94%E7%9B%9F%E3%80%8B+TGA%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E7%94%B5%E7%AB%9E%E6%B8%B8%E6%88%8F&sa=fyb_news",
-   "hot": 7143550,
+   "word": "“超级买家”中国 正在加单",
+   "url": "https://m.baidu.com/s?word=%E2%80%9C%E8%B6%85%E7%BA%A7%E4%B9%B0%E5%AE%B6%E2%80%9D%E4%B8%AD%E5%9B%BD+%E6%AD%A3%E5%9C%A8%E5%8A%A0%E5%8D%95&sa=fyb_news",
+   "hot": 7135851,
    "isTop": false
   },
   {
    "rank": 9,
-   "word": "内塔尼亚胡下台",
-   "url": "https://m.baidu.com/s?word=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E4%B8%8B%E5%8F%B0&sa=fyb_news",
-   "hot": 7041162,
+   "word": "吴克群回应被台当局扬言处罚",
+   "url": "https://m.baidu.com/s?word=%E5%90%B4%E5%85%8B%E7%BE%A4%E5%9B%9E%E5%BA%94%E8%A2%AB%E5%8F%B0%E5%BD%93%E5%B1%80%E6%89%AC%E8%A8%80%E5%A4%84%E7%BD%9A&sa=fyb_news",
+   "hot": 7047247,
    "isTop": false
   },
   {
    "rank": 10,
-   "word": "男子路边嗑瓜子围观警察 突然被带走",
-   "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E8%B7%AF%E8%BE%B9%E5%97%91%E7%93%9C%E5%AD%90%E5%9B%B4%E8%A7%82%E8%AD%A6%E5%AF%9F+%E7%AA%81%E7%84%B6%E8%A2%AB%E5%B8%A6%E8%B5%B0&sa=fyb_news",
-   "hot": 6949013,
+   "word": "张萌中了肝吸虫连续发烧2周",
+   "url": "https://m.baidu.com/s?word=%E5%BC%A0%E8%90%8C%E4%B8%AD%E4%BA%86%E8%82%9D%E5%90%B8%E8%99%AB%E8%BF%9E%E7%BB%AD%E5%8F%91%E7%83%A72%E5%91%A8&sa=fyb_news",
+   "hot": 6944860,
    "isTop": false
   }
  ],
  "intl": [
+  {
+   "title": "「在街上不要說中文」：東京推人落軌案後，在日華人夾在悲傷與敵意之間",
+   "url": "https://www.bbc.com/zhongwen/articles/cvy0e62kd857o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-11T09:01:26Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "哈里、梅根、馬克龍全遭殃 道德黑客曝光護照資料外洩事件",
+   "url": "https://www.bbc.com/zhongwen/articles/c5gm3d0gx9kko/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-11T13:34:06Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "特朗普稱曾就梁傑財案致電習近平 市長曼達尼就回應遲緩致歉",
+   "url": "https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-11T13:53:26Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？",
+   "url": "https://www.bbc.com/zhongwen/articles/cq702yd3896yo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-11T10:07:58Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "中央經濟工作會議定調2027：就業躍升為最大關切",
+   "url": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-11T11:19:33Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "加迪·艾森科特：成功取代內塔尼亞胡的以色列新總理",
+   "url": "https://www.bbc.com/zhongwen/articles/cq1k9y90we1ro/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-11T15:35:19Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "艾森科特成為以色列新總理 將如何改變這個國家？",
+   "url": "https://www.bbc.com/zhongwen/articles/cwp83ldeym1xo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-11T06:50:50Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "紐約地鐵有多少罪案？",
+   "url": "https://www.bbc.com/zhongwen/articles/cmdx1dggpe92o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-11T13:49:05Z",
+   "source": "BBC 中文"
+  },
   {
    "title": "從所羅門群島條約到針對港人間諜案 當前中澳關係的六大看點",
    "url": "https://www.bbc.com/zhongwen/articles/cm8682p0xw7vo/trad?at_medium=RSS&at_campaign=rss",
@@ -84,57 +132,9 @@
    "source": "BBC 中文"
   },
   {
-   "title": "紐約地鐵有多少罪案？",
-   "url": "https://www.bbc.com/zhongwen/articles/cmdx1dggpe92o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-11T02:36:10Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "梁傑財遇害 為何引發中國網絡討伐谷愛凌等亞裔名人？",
-   "url": "https://www.bbc.com/zhongwen/articles/cx62p1z336rjo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-10T09:57:25Z",
-   "source": "BBC 中文"
-  },
-  {
    "title": "花23萬元能買個「鐵飯碗」？BBC調查中國的招聘陷阱",
    "url": "https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad?at_medium=RSS&at_campaign=rss",
    "pubDate": "2026-12-10T15:09:21Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "你常吃的解酒食品可能讓宿醉更糟糕 不妨試試這四種替代品",
-   "url": "https://www.bbc.com/zhongwen/articles/c5evrl2wlmm8o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-11T00:12:07Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "美聯儲升息，特朗普要求降息：這意味著什麼？",
-   "url": "https://www.bbc.com/zhongwen/articles/cwz0kj427yvzo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-10T05:28:33Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "Nvidia將黃仁勳年薪降至1美元 涉中國間諜醜聞恐面臨巨額罰款",
-   "url": "https://www.bbc.com/zhongwen/articles/c63rgyl7w73eo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-10T03:04:00Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "「人類動物園」：種族歧視如何被包裝成娛樂與教育",
-   "url": "https://www.bbc.com/zhongwen/articles/c6kg74r21pxpo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-10T09:52:43Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "陳吉寧落馬後，為何派副總理張國清赴上海「救火」？",
-   "url": "https://www.bbc.com/zhongwen/articles/cx30g211574zo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-09T08:03:08Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "我才14歲，被控強姦我的男人怎能成功辯稱我是自願的？",
-   "url": "https://www.bbc.com/zhongwen/articles/c8qlqp9wv0yro/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-10T01:19:10Z",
    "source": "BBC 中文"
   }
  ]
