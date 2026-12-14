@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T20:08:28Z",
+ "updatedAt": "2026-12-14T09:01:56Z",
  "sources": {
   "baidu": "ok",
   "bbc": "ok"
@@ -7,80 +7,116 @@
  "baidu": [
   {
    "rank": 1,
-   "word": "一起“秒懂”G20 迈阿密峰会谈什么",
-   "url": "https://m.baidu.com/s?word=%E4%B8%80%E8%B5%B7%E2%80%9C%E7%A7%92%E6%87%82%E2%80%9DG20+%E8%BF%88%E9%98%BF%E5%AF%86%E5%B3%B0%E4%BC%9A%E8%B0%88%E4%BB%80%E4%B9%88&sa=fyb_news",
-   "hot": 7808916,
+   "word": "习近平会见德国总理默茨",
+   "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BC%9A%E8%A7%81%E5%BE%B7%E5%9B%BD%E6%80%BB%E7%90%86%E9%BB%98%E8%8C%A8&sa=fyb_news",
+   "hot": 7808914,
    "isTop": true
   },
   {
    "rank": 2,
-   "word": "习近平抵达美国迈阿密出席G20峰会",
-   "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E7%BE%8E%E5%9B%BD%E8%BF%88%E9%98%BF%E5%AF%86%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&sa=fyb_news",
-   "hot": 7713550,
+   "word": "习近平对甘肃5.8级地震作重要指示",
+   "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E7%94%98%E8%82%835.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E4%BD%9C%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA&sa=fyb_news",
+   "hot": 7713668,
    "isTop": false
   },
   {
    "rank": 3,
-   "word": "礼兵分列红毯两侧欢迎习主席",
-   "url": "https://m.baidu.com/s?word=%E7%A4%BC%E5%85%B5%E5%88%86%E5%88%97%E7%BA%A2%E6%AF%AF%E4%B8%A4%E4%BE%A7%E6%AC%A2%E8%BF%8E%E4%B9%A0%E4%B8%BB%E5%B8%AD&sa=fyb_news",
-   "hot": 7617903,
+   "word": "明年起部分消费税调整 涉及小汽车",
+   "url": "https://m.baidu.com/s?word=%E6%98%8E%E5%B9%B4%E8%B5%B7%E9%83%A8%E5%88%86%E6%B6%88%E8%B4%B9%E7%A8%8E%E8%B0%83%E6%95%B4+%E6%B6%89%E5%8F%8A%E5%B0%8F%E6%B1%BD%E8%BD%A6&sa=fyb_news",
+   "hot": 7617034,
    "isTop": false
   },
   {
    "rank": 4,
-   "word": "从APEC到G20 中国方案汇聚发展合力",
-   "url": "https://m.baidu.com/s?word=%E4%BB%8EAPEC%E5%88%B0G20+%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%E6%B1%87%E8%81%9A%E5%8F%91%E5%B1%95%E5%90%88%E5%8A%9B&sa=fyb_news",
-   "hot": 7521050,
+   "word": "多支救援力量赶赴震区",
+   "url": "https://m.baidu.com/s?word=%E5%A4%9A%E6%94%AF%E6%95%91%E6%8F%B4%E5%8A%9B%E9%87%8F%E8%B5%B6%E8%B5%B4%E9%9C%87%E5%8C%BA&sa=fyb_news",
+   "hot": 7522227,
    "isTop": false
   },
   {
    "rank": 5,
-   "word": "特朗普：将为G20与会政要举行晚宴",
-   "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E5%B0%86%E4%B8%BAG20%E4%B8%8E%E4%BC%9A%E6%94%BF%E8%A6%81%E4%B8%BE%E8%A1%8C%E6%99%9A%E5%AE%B4&sa=fyb_news",
-   "hot": 7429285,
+   "word": "高市早苗转着圈“鞠躬6连”",
+   "url": "https://m.baidu.com/s?word=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E8%BD%AC%E7%9D%80%E5%9C%88%E2%80%9C%E9%9E%A0%E8%BA%AC6%E8%BF%9E%E2%80%9D&sa=fyb_news",
+   "hot": 7428768,
    "isTop": false
   },
   {
    "rank": 6,
-   "word": "8省区部分地区有大到暴雪",
-   "url": "https://m.baidu.com/s?word=8%E7%9C%81%E5%8C%BA%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%E6%9C%89%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA&sa=fyb_news",
-   "hot": 7334072,
+   "word": "武汉82趟列车临时停运",
+   "url": "https://m.baidu.com/s?word=%E6%AD%A6%E6%B1%8982%E8%B6%9F%E5%88%97%E8%BD%A6%E4%B8%B4%E6%97%B6%E5%81%9C%E8%BF%90&sa=fyb_news",
+   "hot": 7328542,
    "isTop": false
   },
   {
    "rank": 7,
-   "word": "医保不再为价高药多付费",
-   "url": "https://m.baidu.com/s?word=%E5%8C%BB%E4%BF%9D%E4%B8%8D%E5%86%8D%E4%B8%BA%E4%BB%B7%E9%AB%98%E8%8D%AF%E5%A4%9A%E4%BB%98%E8%B4%B9&sa=fyb_news",
-   "hot": 7233453,
+   "word": "1米83艺考女生从207斤减到110斤",
+   "url": "https://m.baidu.com/s?word=1%E7%B1%B383%E8%89%BA%E8%80%83%E5%A5%B3%E7%94%9F%E4%BB%8E207%E6%96%A4%E5%87%8F%E5%88%B0110%E6%96%A4&sa=fyb_news",
+   "hot": 7236979,
    "isTop": false
   },
   {
    "rank": 8,
-   "word": "孙颖莎4比3王艺迪夺得女单冠军",
-   "url": "https://m.baidu.com/s?word=%E5%AD%99%E9%A2%96%E8%8E%8E4%E6%AF%943%E7%8E%8B%E8%89%BA%E8%BF%AA%E5%A4%BA%E5%BE%97%E5%A5%B3%E5%8D%95%E5%86%A0%E5%86%9B&sa=fyb_news",
-   "hot": 7137572,
+   "word": "甘肃地震已致61人遇难百余人受伤",
+   "url": "https://m.baidu.com/s?word=%E7%94%98%E8%82%83%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B461%E4%BA%BA%E9%81%87%E9%9A%BE%E7%99%BE%E4%BD%99%E4%BA%BA%E5%8F%97%E4%BC%A4&sa=fyb_news",
+   "hot": 7138061,
    "isTop": false
   },
   {
    "rank": 9,
-   "word": "“我是人民警察 不会害你”",
-   "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%88%91%E6%98%AF%E4%BA%BA%E6%B0%91%E8%AD%A6%E5%AF%9F+%E4%B8%8D%E4%BC%9A%E5%AE%B3%E4%BD%A0%E2%80%9D&sa=fyb_news",
-   "hot": 7039222,
+   "word": "甘肃会宁地震已致甘肃6380间房屋倒损",
+   "url": "https://m.baidu.com/s?word=%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B4%E7%94%98%E8%82%836380%E9%97%B4%E6%88%BF%E5%B1%8B%E5%80%92%E6%8D%9F&sa=fyb_news",
+   "hot": 7044369,
    "isTop": false
   },
   {
    "rank": 10,
-   "word": "六道白烟寄哀思 战鹰奋飞慰忠魂",
-   "url": "https://m.baidu.com/s?word=%E5%85%AD%E9%81%93%E7%99%BD%E7%83%9F%E5%AF%84%E5%93%80%E6%80%9D+%E6%88%98%E9%B9%B0%E5%A5%8B%E9%A3%9E%E6%85%B0%E5%BF%A0%E9%AD%82&sa=fyb_news",
-   "hot": 6950855,
+   "word": "一图了解G20",
+   "url": "https://m.baidu.com/s?word=%E4%B8%80%E5%9B%BE%E4%BA%86%E8%A7%A3G20&sa=fyb_news",
+   "hot": 6944312,
    "isTop": false
   }
  ],
  "intl": [
   {
-   "title": "習近平赴美出席G20峰會：接機規格、貿易、AI、能源等四大看點",
-   "url": "https://www.bbc.com/zhongwen/articles/cqevrm89mlyro/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-13T03:08:13Z",
+   "title": "中國甘肅地震致61人死亡 應急人員在嚴寒下搜救",
+   "url": "https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-14T05:18:31Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "習近平抵美出席G20：特朗普未親自接機，白宮為何降低「習特會」期待？",
+   "url": "https://www.bbc.com/zhongwen/articles/cjy5xzqy2039o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-14T07:16:12Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "G20峰會：特朗普如何將邁阿密變成全球政治中心",
+   "url": "https://www.bbc.com/zhongwen/articles/cmly7rj5k085o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-14T04:34:53Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "遭丈夫下藥、陌生人性侵，英國女子：「這種事可能發生在任何人身上」",
+   "url": "https://www.bbc.com/zhongwen/articles/c8x2rzp9k1kwo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-14T06:22:41Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "失蹤馬航MH370搜尋重啟，但找到它就能解開謎團嗎？",
+   "url": "https://www.bbc.com/zhongwen/articles/cjvg2770xrxro/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-14T02:46:11Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "白金漢宮曾就安德魯銀行家與朝鮮聯繫發警告 香港商人牽涉其中",
+   "url": "https://www.bbc.com/zhongwen/articles/ck20v93q25wdo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-14T07:45:36Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "貝安德稱若普京透過影片參加G20峰會 他將提出公開譴責",
+   "url": "https://www.bbc.com/zhongwen/articles/cvde10d11lppo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-14T00:28:52Z",
    "source": "BBC 中文"
   },
   {
@@ -90,51 +126,15 @@
    "source": "BBC 中文"
   },
   {
+   "title": "習近平赴美出席G20峰會：接機規格、貿易、AI、能源等四大看點",
+   "url": "https://www.bbc.com/zhongwen/articles/cqevrm89mlyro/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-13T03:08:13Z",
+   "source": "BBC 中文"
+  },
+  {
    "title": "投了500份求職申請仍沒回音：中國頂尖大學優異生的求職之戰",
    "url": "https://www.bbc.com/zhongwen/articles/cmz6q44729exo/trad?at_medium=RSS&at_campaign=rss",
    "pubDate": "2026-12-13T10:23:03Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "中國汽車正在全球取代日本車嗎？相似的劇本，迥異的時代",
-   "url": "https://www.bbc.com/zhongwen/articles/cvn0d7n64djwo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-13T05:02:29Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "為何擁抱獨處有助改善心理健康",
-   "url": "https://www.bbc.com/zhongwen/articles/c920xj07mp13o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-13T10:07:17Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "「在街上不要說中文」：東京推人落軌案後，在日華人夾在悲傷與敵意之間",
-   "url": "https://www.bbc.com/zhongwen/articles/cvy0e62kd857o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-11T09:01:26Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "中央經濟工作會議定調2027：就業躍升為最大關切",
-   "url": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-11T11:19:33Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？",
-   "url": "https://www.bbc.com/zhongwen/articles/cq702yd3896yo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-11T10:07:58Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "哈里、梅根、馬克龍全遭殃 道德黑客曝光護照資料外洩事件",
-   "url": "https://www.bbc.com/zhongwen/articles/c5gm3d0gx9kko/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-11T13:34:06Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "特朗普稱曾就梁傑財案致電習近平 市長曼達尼就回應遲緩致歉",
-   "url": "https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-11T13:53:26Z",
    "source": "BBC 中文"
   }
  ]
