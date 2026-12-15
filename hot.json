@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T09:01:56Z",
+ "updatedAt": "2026-12-15T06:52:35Z",
  "sources": {
   "baidu": "ok",
   "bbc": "ok"
@@ -7,80 +7,98 @@
  "baidu": [
   {
    "rank": 1,
-   "word": "习近平会见德国总理默茨",
-   "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BC%9A%E8%A7%81%E5%BE%B7%E5%9B%BD%E6%80%BB%E7%90%86%E9%BB%98%E8%8C%A8&sa=fyb_news",
-   "hot": 7808914,
+   "word": "习近平会见英国首相伯纳姆",
+   "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BC%9A%E8%A7%81%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E4%BC%AF%E7%BA%B3%E5%A7%86&sa=fyb_news",
+   "hot": 7809367,
    "isTop": true
   },
   {
    "rank": 2,
-   "word": "习近平对甘肃5.8级地震作重要指示",
-   "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E7%94%98%E8%82%835.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E4%BD%9C%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA&sa=fyb_news",
-   "hot": 7713668,
+   "word": "习近平抵达海湖庄园 特朗普夫妇迎接",
+   "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD+%E7%89%B9%E6%9C%97%E6%99%AE%E5%A4%AB%E5%A6%87%E8%BF%8E%E6%8E%A5&sa=fyb_news",
+   "hot": 7713427,
    "isTop": false
   },
   {
    "rank": 3,
-   "word": "明年起部分消费税调整 涉及小汽车",
-   "url": "https://m.baidu.com/s?word=%E6%98%8E%E5%B9%B4%E8%B5%B7%E9%83%A8%E5%88%86%E6%B6%88%E8%B4%B9%E7%A8%8E%E8%B0%83%E6%95%B4+%E6%B6%89%E5%8F%8A%E5%B0%8F%E6%B1%BD%E8%BD%A6&sa=fyb_news",
-   "hot": 7617034,
+   "word": "雪中黄鹤楼",
+   "url": "https://m.baidu.com/s?word=%E9%9B%AA%E4%B8%AD%E9%BB%84%E9%B9%A4%E6%A5%BC&sa=fyb_news",
+   "hot": 7618320,
    "isTop": false
   },
   {
    "rank": 4,
-   "word": "多支救援力量赶赴震区",
-   "url": "https://m.baidu.com/s?word=%E5%A4%9A%E6%94%AF%E6%95%91%E6%8F%B4%E5%8A%9B%E9%87%8F%E8%B5%B6%E8%B5%B4%E9%9C%87%E5%8C%BA&sa=fyb_news",
-   "hot": 7522227,
+   "word": "战机飞越致敬 欢迎二十国集团领导人",
+   "url": "https://m.baidu.com/s?word=%E6%88%98%E6%9C%BA%E9%A3%9E%E8%B6%8A%E8%87%B4%E6%95%AC+%E6%AC%A2%E8%BF%8E%E4%BA%8C%E5%8D%81%E5%9B%BD%E9%9B%86%E5%9B%A2%E9%A2%86%E5%AF%BC%E4%BA%BA&sa=fyb_news",
+   "hot": 7520244,
    "isTop": false
   },
   {
    "rank": 5,
-   "word": "高市早苗转着圈“鞠躬6连”",
-   "url": "https://m.baidu.com/s?word=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E8%BD%AC%E7%9D%80%E5%9C%88%E2%80%9C%E9%9E%A0%E8%BA%AC6%E8%BF%9E%E2%80%9D&sa=fyb_news",
-   "hot": 7428768,
+   "word": "特朗普和莫迪牵手走上白地毯",
+   "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E5%92%8C%E8%8E%AB%E8%BF%AA%E7%89%B5%E6%89%8B%E8%B5%B0%E4%B8%8A%E7%99%BD%E5%9C%B0%E6%AF%AF&sa=fyb_news",
+   "hot": 7424979,
    "isTop": false
   },
   {
    "rank": 6,
-   "word": "武汉82趟列车临时停运",
-   "url": "https://m.baidu.com/s?word=%E6%AD%A6%E6%B1%8982%E8%B6%9F%E5%88%97%E8%BD%A6%E4%B8%B4%E6%97%B6%E5%81%9C%E8%BF%90&sa=fyb_news",
-   "hot": 7328542,
+   "word": "AI《我爱我家》续集被要求即刻下架",
+   "url": "https://m.baidu.com/s?word=AI%E3%80%8A%E6%88%91%E7%88%B1%E6%88%91%E5%AE%B6%E3%80%8B%E7%BB%AD%E9%9B%86%E8%A2%AB%E8%A6%81%E6%B1%82%E5%8D%B3%E5%88%BB%E4%B8%8B%E6%9E%B6&sa=fyb_news",
+   "hot": 7329195,
    "isTop": false
   },
   {
    "rank": 7,
-   "word": "1米83艺考女生从207斤减到110斤",
-   "url": "https://m.baidu.com/s?word=1%E7%B1%B383%E8%89%BA%E8%80%83%E5%A5%B3%E7%94%9F%E4%BB%8E207%E6%96%A4%E5%87%8F%E5%88%B0110%E6%96%A4&sa=fyb_news",
-   "hot": 7236979,
+   "word": "90岁航母专家辅导重孙作业直言崩溃",
+   "url": "https://m.baidu.com/s?word=90%E5%B2%81%E8%88%AA%E6%AF%8D%E4%B8%93%E5%AE%B6%E8%BE%85%E5%AF%BC%E9%87%8D%E5%AD%99%E4%BD%9C%E4%B8%9A%E7%9B%B4%E8%A8%80%E5%B4%A9%E6%BA%83&sa=fyb_news",
+   "hot": 7232917,
    "isTop": false
   },
   {
    "rank": 8,
-   "word": "甘肃地震已致61人遇难百余人受伤",
-   "url": "https://m.baidu.com/s?word=%E7%94%98%E8%82%83%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B461%E4%BA%BA%E9%81%87%E9%9A%BE%E7%99%BE%E4%BD%99%E4%BA%BA%E5%8F%97%E4%BC%A4&sa=fyb_news",
-   "hot": 7138061,
+   "word": "三甲医生回应“多吃水煮蛋”",
+   "url": "https://m.baidu.com/s?word=%E4%B8%89%E7%94%B2%E5%8C%BB%E7%94%9F%E5%9B%9E%E5%BA%94%E2%80%9C%E5%A4%9A%E5%90%83%E6%B0%B4%E7%85%AE%E8%9B%8B%E2%80%9D&sa=fyb_news",
+   "hot": 7143581,
    "isTop": false
   },
   {
    "rank": 9,
-   "word": "甘肃会宁地震已致甘肃6380间房屋倒损",
-   "url": "https://m.baidu.com/s?word=%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B4%E7%94%98%E8%82%836380%E9%97%B4%E6%88%BF%E5%B1%8B%E5%80%92%E6%8D%9F&sa=fyb_news",
-   "hot": 7044369,
+   "word": "为自证清白 老师含泪写下3万字材料",
+   "url": "https://m.baidu.com/s?word=%E4%B8%BA%E8%87%AA%E8%AF%81%E6%B8%85%E7%99%BD+%E8%80%81%E5%B8%88%E5%90%AB%E6%B3%AA%E5%86%99%E4%B8%8B3%E4%B8%87%E5%AD%97%E6%9D%90%E6%96%99&sa=fyb_news",
+   "hot": 7047709,
    "isTop": false
   },
   {
    "rank": 10,
-   "word": "一图了解G20",
-   "url": "https://m.baidu.com/s?word=%E4%B8%80%E5%9B%BE%E4%BA%86%E8%A7%A3G20&sa=fyb_news",
-   "hot": 6944312,
+   "word": "致敬风雪夜的守护者",
+   "url": "https://m.baidu.com/s?word=%E8%87%B4%E6%95%AC%E9%A3%8E%E9%9B%AA%E5%A4%9C%E7%9A%84%E5%AE%88%E6%8A%A4%E8%80%85&sa=fyb_news",
+   "hot": 6951764,
    "isTop": false
   }
  ],
  "intl": [
   {
-   "title": "中國甘肅地震致61人死亡 應急人員在嚴寒下搜救",
-   "url": "https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-14T05:18:31Z",
+   "title": "特朗普與習近平今年第四度會晤，哪些關鍵議題攸關雙方利益？",
+   "url": "https://www.bbc.com/zhongwen/articles/cr9d7w7devq4o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-15T03:15:06Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "梁傑財紐約遇襲致死：涉案青少年不認罪",
+   "url": "https://www.bbc.com/zhongwen/articles/cmqx5njlzl55o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-15T06:17:36Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "G20峰會：普京稱烏克蘭戰爭「並非入侵」  貝安德敦促他「立即停止殺戮」",
+   "url": "https://www.bbc.com/zhongwen/articles/c6702l0g178qo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-15T04:27:03Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "少年校內殺學姐因「精神失常」判無罪，死者母親追尋公道",
+   "url": "https://www.bbc.com/zhongwen/articles/cwrkg3r1ly7go/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-15T00:00:51Z",
    "source": "BBC 中文"
   },
   {
@@ -90,9 +108,15 @@
    "source": "BBC 中文"
   },
   {
-   "title": "G20峰會：特朗普如何將邁阿密變成全球政治中心",
-   "url": "https://www.bbc.com/zhongwen/articles/cmly7rj5k085o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-14T04:34:53Z",
+   "title": "「雙城論壇」：蔣萬安連任後首次在台北舉行  有哪些看點？",
+   "url": "https://www.bbc.com/zhongwen/articles/cqp830jvvnzeo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-14T09:13:09Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "中國甘肅地震致61人死亡 應急人員在嚴寒下搜救",
+   "url": "https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-14T05:18:31Z",
    "source": "BBC 中文"
   },
   {
@@ -102,39 +126,15 @@
    "source": "BBC 中文"
   },
   {
-   "title": "失蹤馬航MH370搜尋重啟，但找到它就能解開謎團嗎？",
-   "url": "https://www.bbc.com/zhongwen/articles/cjvg2770xrxro/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-14T02:46:11Z",
+   "title": "G20峰會：特朗普如何將邁阿密變成全球政治中心",
+   "url": "https://www.bbc.com/zhongwen/articles/cmly7rj5k085o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-14T04:34:53Z",
    "source": "BBC 中文"
   },
   {
    "title": "白金漢宮曾就安德魯銀行家與朝鮮聯繫發警告 香港商人牽涉其中",
    "url": "https://www.bbc.com/zhongwen/articles/ck20v93q25wdo/trad?at_medium=RSS&at_campaign=rss",
    "pubDate": "2026-12-14T07:45:36Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "貝安德稱若普京透過影片參加G20峰會 他將提出公開譴責",
-   "url": "https://www.bbc.com/zhongwen/articles/cvde10d11lppo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-14T00:28:52Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "美國多地舉行悼念集會，遇害廚師梁傑財的家人呼籲團結",
-   "url": "https://www.bbc.com/zhongwen/articles/c60md77jgkwlo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-13T03:35:22Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "習近平赴美出席G20峰會：接機規格、貿易、AI、能源等四大看點",
-   "url": "https://www.bbc.com/zhongwen/articles/cqevrm89mlyro/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-13T03:08:13Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "投了500份求職申請仍沒回音：中國頂尖大學優異生的求職之戰",
-   "url": "https://www.bbc.com/zhongwen/articles/cmz6q44729exo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-13T10:23:03Z",
    "source": "BBC 中文"
   }
  ]
