@@ -1,5 +1,5 @@
-﻿/* 工作台 Service Worker：外壳与词库离线缓存，热搜网络优先 */
-const CACHE = 'workbench-v9';
+/* 工作台 Service Worker：外壳与词库离线缓存，热搜网络优先 */
+const CACHE = 'workbench-v10';
 const SHELL = [
   './',
   './index.html',
@@ -8,7 +8,7 @@ const SHELL = [
   './icons/icon-512.png',
   './icons/apple-touch-icon.png',
   './icons/maskable-512.png',
-  './icons/mascot-qfish.png',
+  './icons/mascot-sketch.png',
   './data/banks.json',
   './data/cet4.json',
   './data/cet6.json',

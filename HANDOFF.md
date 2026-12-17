@@ -5,21 +5,22 @@
 ## 当前状态
 
 - 线上地址：<https://xiaobaiqiudai555.github.io/workbench/>
-- 最新 APK：`dist/workbench-1.5.0.apk`（`dist/workbench.apk` 是同版本别名）
-- APK 版本：1.5.0 / versionCode 7 / 应用名「肥鱼工作台」
-- PWA Service Worker：`workbench-v9`（外壳、词库、About 插图都预缓存）
+- 最新 APK：`dist/workbench-1.6.0.apk`（`dist/workbench.apk` 是同版本别名）
+- APK 版本：1.6.0 / versionCode 8 / 应用名「肥鱼工作台」
+- PWA Service Worker：`workbench-v10`（外壳、词库、About 插图都预缓存）
 - GitHub 仓库：<https://github.com/xiaobaiqiudai555/workbench>
-- 最近一次线上确认：1.5.0 的导航、图标、APK 链接均正常（Pages 已构建）
+- 最近一次线上确认：1.6.0 的几何导航图标、手绘 App 图标、APK 链接均正常（Pages 已构建）
 
 ## 当前界面状态
 
 - 页面：今日 / 单词 / 健身 / 周易 / 周矩阵 / 统计 / 设置，单页应用
 - 视觉：主卡、任务主卡、次卡、功能卡、危险卡、周易暖色卡；任务行/统计块有内嵌面板层次
-- 图标：侧边栏和底部导航全部使用**半睁眼 Q 版小肥鱼头**（`#qfish-head`），用 8px 小色点区分页面：
-  - 今日：琥珀色；单词：青绿；周矩阵：蓝；统计：橙；设置：灰蓝
-- App 图标 / PWA 图标 / favicon / 左上角品牌图标：同一只半睁眼小肥鱼（浅蓝圆角底）
-- 设置 → 关于：右下角有一张全身 Q 版小肥鱼插图（`icons/mascot-qfish.png`）
-- 旧版 APK 已移到 `dist/archive/`，旧图标设计稿已移到 `design/archive/`
+- 导航图标：侧边栏和底部导航统一为**简单几何图形**（中性色描边，`stroke="currentColor"`），每页保留 8px 小色点区分：
+  - 今日：圆 + 琥珀色；单词：圆角方形 + 青绿；周矩阵：三角 + 蓝；统计：菱形 + 橙；设置：六边形 + 灰蓝
+  - 统计页右上设置按钮也是几何图形（六边形 + 内点）
+- App 图标 / PWA 图标 / favicon / 左上角品牌图标：**手绘稿裁切清理后的墨线图案**（`design/sketch-source.png` → `icons/icon-*.png`，浅蓝渐变圆角底，深蓝黑墨线）
+- 设置 → 关于：右下角同一只墨线手绘图案（`icons/mascot-sketch.png`，透明底）
+- 旧版 APK 已移到 `dist/archive/`，旧版 Q 版小肥鱼图标设计稿与插图已移到 `design/archive/`
 
 ## 功能清单
 
@@ -36,28 +37,27 @@
 
 ```text
 index.html                  应用本体（HTML + CSS + JS）
-sw.js                       Service Worker（当前 workbench-v9）
+sw.js                       Service Worker（当前 workbench-v10）
 manifest.webmanifest        PWA 清单
-icons/                      当前 App 图标、maskable 图标、About 全身插图
+icons/                      当前 App 图标、maskable 图标、About 手绘墨线插图（mascot-sketch.png）
 data/                       词库与六十四卦 JSON
 hot.json                    热搜（Actions 更新）
 android/                    APK 源码（WebView 壳）+ debug.keystore（本地签名）
 scripts/
-  build_apk.ps1             APK 构建脚本（当前 1.5.0）
+  build_apk.ps1             APK 构建脚本（当前 1.6.0）
   push_github.ps1           用 GitHub Git Data API 推送当前 commit
   fetch_hot.py / build_*.py 数据脚本
   add_dex.py
 dist/
-  workbench.apk             最新版别名（当前 1.5.0）
-  workbench-1.5.0.apk       当前版本
-  archive/                  1.0.1–1.4.0 旧 APK
+  workbench.apk             最新版别名（当前 1.6.0）
+  workbench-1.6.0.apk       当前版本
+  archive/                  1.0.1–1.5.0 旧 APK
 design/
-  head-qfish.html           导航/App 图标用的半睁眼小肥鱼头源文件
-  app-icon-qfish3.html      当前 App 图标（浅蓝底）
-  app-icon-qfish3-maskable.html
-  mascot-qfish.html         关于页全身小肥鱼源文件
+  sketch-source.png         当前 App 图标/关于页用的手绘原图
+  build_sketch_icons.py     从手绘原图生成 icons/ 全部 PNG 的脚本（去掉纸纹/手写字/箭头）
+  sketch-icon-preview.png   图标预览
   screens/                  当前导航截图
-  archive/                  旧版图标与旧预览
+  archive/                  旧版 Q 版小肥鱼图标、插图与旧预览
 .github/workflows/hot.yml   每小时热搜
 HANDOFF.md                  本文件
 ```
@@ -72,7 +72,8 @@ python -m http.server 8766 --bind 127.0.0.1
 
 - 截图/自动化可以用 headless Chrome + CDP（之前测试脚本用 9223 端口，测试完清理）。
 - 改 `index.html` 后至少检查：今日任务增删勾选、单词页加载、设置页关于插图、浏览器 console 无报错。
-- 改动应用外壳/图标/数据后，记得把 `sw.js` 的 `CACHE` 版本加一（当前 `workbench-v9`），否则旧 PWA 可能继续用旧缓存。
+- 改动应用外壳/图标/数据后，记得把 `sw.js` 的 `CACHE` 版本加一（当前 `workbench-v10`），否则旧 PWA 可能继续用旧缓存。
+- 图标重生成：改 `design/sketch-source.png` 后运行 `python design/build_sketch_icons.py`（需 Pillow；本机可用 DSH 自带 python），再把 `icons/icon-192.png` 复制到 `android/res/mipmap-xxxhdpi/ic_launcher.png`。
 
 ## APK 构建
 
@@ -119,9 +120,9 @@ powershell -ExecutionPolicy Bypass -File scripts\push_github.ps1
 ## 当前已完成需求（无需重做）
 
 - 单页工作台、今日/周矩阵/统计/设置、词库、健身、周易、深色卡片层次改造
-- PWA 安装与离线、APK 打包 1.0.1→1.5.0
-- 图标逐步迭代为：奶油鱼 → 蓝色小鲸鱼 → Q 版小肥鱼 → 参考两张贴吧图重绘 → 当前半睁眼小肥鱼头像
-- 页面导航全部统一为半睁眼小肥鱼头 + 小色点；关于页全身插图
+- PWA 安装与离线、APK 打包 1.0.1→1.6.0
+- 图标逐步迭代为：奶油鱼 → 蓝色小鲸鱼 → Q 版小肥鱼 → 参考两张贴吧图重绘 → 半睁眼小肥鱼头像 → 当前手绘稿墨线图标（1.6.0）
+- 页面导航从半睁眼小肥鱼头改为简单几何图形 + 小色点；关于页改为手绘墨线插图
 - 单词页缓存/超时/清缓存重试修复
 - 卡片层次系统（主卡/任务主卡/次卡/功能卡）
 
