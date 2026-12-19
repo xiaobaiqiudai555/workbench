@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T06:34:27Z",
+ "updatedAt": "2026-12-19T13:26:22Z",
  "sources": {
   "baidu": "ok",
   "bbc": "ok"
@@ -7,80 +7,86 @@
  "baidu": [
   {
    "rank": 1,
-   "word": "千里沃野 向“新”而生",
-   "url": "https://m.baidu.com/s?word=%E5%8D%83%E9%87%8C%E6%B2%83%E9%87%8E+%E5%90%91%E2%80%9C%E6%96%B0%E2%80%9D%E8%80%8C%E7%94%9F&sa=fyb_news",
-   "hot": 7808938,
+   "word": "习近平再次同这些领导人握手交流",
+   "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%86%8D%E6%AC%A1%E5%90%8C%E8%BF%99%E4%BA%9B%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%8F%A1%E6%89%8B%E4%BA%A4%E6%B5%81&sa=fyb_news",
+   "hot": 7808660,
    "isTop": true
   },
   {
    "rank": 2,
-   "word": "江淮汽车交了200亿“学费”",
-   "url": "https://m.baidu.com/s?word=%E6%B1%9F%E6%B7%AE%E6%B1%BD%E8%BD%A6%E4%BA%A4%E4%BA%86200%E4%BA%BF%E2%80%9C%E5%AD%A6%E8%B4%B9%E2%80%9D&sa=fyb_news",
-   "hot": 7712277,
+   "word": "日本发生8级或以上大地震概率提高",
+   "url": "https://m.baidu.com/s?word=%E6%97%A5%E6%9C%AC%E5%8F%91%E7%94%9F8%E7%BA%A7%E6%88%96%E4%BB%A5%E4%B8%8A%E5%A4%A7%E5%9C%B0%E9%9C%87%E6%A6%82%E7%8E%87%E6%8F%90%E9%AB%98&sa=fyb_news",
+   "hot": 7712778,
    "isTop": false
   },
   {
    "rank": 3,
-   "word": "四部门约谈哈尔滨市政府主要负责人",
-   "url": "https://m.baidu.com/s?word=%E5%9B%9B%E9%83%A8%E9%97%A8%E7%BA%A6%E8%B0%88%E5%93%88%E5%B0%94%E6%BB%A8%E5%B8%82%E6%94%BF%E5%BA%9C%E4%B8%BB%E8%A6%81%E8%B4%9F%E8%B4%A3%E4%BA%BA&sa=fyb_news",
-   "hot": 7617627,
+   "word": "天气转折要出现了",
+   "url": "https://m.baidu.com/s?word=%E5%A4%A9%E6%B0%94%E8%BD%AC%E6%8A%98%E8%A6%81%E5%87%BA%E7%8E%B0%E4%BA%86&sa=fyb_news",
+   "hot": 7615999,
    "isTop": false
   },
   {
    "rank": 4,
-   "word": "端稳中国饭碗 我们有底气",
-   "url": "https://m.baidu.com/s?word=%E7%AB%AF%E7%A8%B3%E4%B8%AD%E5%9B%BD%E9%A5%AD%E7%A2%97+%E6%88%91%E4%BB%AC%E6%9C%89%E5%BA%95%E6%B0%94&sa=fyb_news",
-   "hot": 7521377,
+   "word": "为世界经济开辟更广阔的发展空间",
+   "url": "https://m.baidu.com/s?word=%E4%B8%BA%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E%E5%BC%80%E8%BE%9F%E6%9B%B4%E5%B9%BF%E9%98%94%E7%9A%84%E5%8F%91%E5%B1%95%E7%A9%BA%E9%97%B4&sa=fyb_news",
+   "hot": 7520135,
    "isTop": false
   },
   {
    "rank": 5,
-   "word": "一天三顿热饭把德国女友逼疯",
-   "url": "https://m.baidu.com/s?word=%E4%B8%80%E5%A4%A9%E4%B8%89%E9%A1%BF%E7%83%AD%E9%A5%AD%E6%8A%8A%E5%BE%B7%E5%9B%BD%E5%A5%B3%E5%8F%8B%E9%80%BC%E7%96%AF&sa=fyb_news",
-   "hot": 7428357,
+   "word": "杭州断桥上站满了追雪的人",
+   "url": "https://m.baidu.com/s?word=%E6%9D%AD%E5%B7%9E%E6%96%AD%E6%A1%A5%E4%B8%8A%E7%AB%99%E6%BB%A1%E4%BA%86%E8%BF%BD%E9%9B%AA%E7%9A%84%E4%BA%BA&sa=fyb_news",
+   "hot": 7426103,
    "isTop": false
   },
   {
    "rank": 6,
-   "word": "刘德华结婚日期公开",
-   "url": "https://m.baidu.com/s?word=%E5%88%98%E5%BE%B7%E5%8D%8E%E7%BB%93%E5%A9%9A%E6%97%A5%E6%9C%9F%E5%85%AC%E5%BC%80&sa=fyb_news",
-   "hot": 7329082,
+   "word": "东北姑娘在杭州被冷哭",
+   "url": "https://m.baidu.com/s?word=%E4%B8%9C%E5%8C%97%E5%A7%91%E5%A8%98%E5%9C%A8%E6%9D%AD%E5%B7%9E%E8%A2%AB%E5%86%B7%E5%93%AD&sa=fyb_news",
+   "hot": 7333303,
    "isTop": false
   },
   {
    "rank": 7,
-   "word": "特朗普：芯片是中国台湾制造的",
-   "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E8%8A%AF%E7%89%87%E6%98%AF%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E5%88%B6%E9%80%A0%E7%9A%84&sa=fyb_news",
-   "hot": 7235088,
+   "word": "男子醉酒落水 仰面漂在河上打起呼噜",
+   "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E9%86%89%E9%85%92%E8%90%BD%E6%B0%B4+%E4%BB%B0%E9%9D%A2%E6%BC%82%E5%9C%A8%E6%B2%B3%E4%B8%8A%E6%89%93%E8%B5%B7%E5%91%BC%E5%99%9C&sa=fyb_news",
+   "hot": 7236885,
    "isTop": false
   },
   {
    "rank": 8,
-   "word": "吉林：发生重大事故县委书记县长停职",
-   "url": "https://m.baidu.com/s?word=%E5%90%89%E6%9E%97%EF%BC%9A%E5%8F%91%E7%94%9F%E9%87%8D%E5%A4%A7%E4%BA%8B%E6%95%85%E5%8E%BF%E5%A7%94%E4%B9%A6%E8%AE%B0%E5%8E%BF%E9%95%BF%E5%81%9C%E8%81%8C&sa=fyb_news",
-   "hot": 7137626,
+   "word": "考研英语",
+   "url": "https://m.baidu.com/s?word=%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD&sa=fyb_news",
+   "hot": 7142157,
    "isTop": false
   },
   {
    "rank": 9,
-   "word": "人民日报评尊界事件",
-   "url": "https://m.baidu.com/s?word=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E5%B0%8A%E7%95%8C%E4%BA%8B%E4%BB%B6&sa=fyb_news",
-   "hot": 7040199,
+   "word": "导演魏东去世 享年58岁",
+   "url": "https://m.baidu.com/s?word=%E5%AF%BC%E6%BC%94%E9%AD%8F%E4%B8%9C%E5%8E%BB%E4%B8%96+%E4%BA%AB%E5%B9%B458%E5%B2%81&sa=fyb_news",
+   "hot": 7043906,
    "isTop": false
   },
   {
    "rank": 10,
-   "word": "28分钟 他拦下20多辆车救下近百人",
-   "url": "https://m.baidu.com/s?word=28%E5%88%86%E9%92%9F+%E4%BB%96%E6%8B%A6%E4%B8%8B20%E5%A4%9A%E8%BE%86%E8%BD%A6%E6%95%91%E4%B8%8B%E8%BF%91%E7%99%BE%E4%BA%BA&sa=fyb_news",
-   "hot": 6945327,
+   "word": "日本约80人代表团明起访华",
+   "url": "https://m.baidu.com/s?word=%E6%97%A5%E6%9C%AC%E7%BA%A680%E4%BA%BA%E4%BB%A3%E8%A1%A8%E5%9B%A2%E6%98%8E%E8%B5%B7%E8%AE%BF%E5%8D%8E&sa=fyb_news",
+   "hot": 6946915,
    "isTop": false
   }
  ],
  "intl": [
   {
-   "title": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
-   "url": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-18T14:11:09Z",
+   "title": "《沙丘3》中國首映禮取消，發行方就達賴喇嘛言論風波道歉",
+   "url": "https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-19T11:52:35Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "梁傑財紐約舉殯，數百人出席悼念",
+   "url": "https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-19T09:25:34Z",
    "source": "BBC 中文"
   },
   {
@@ -102,15 +108,21 @@
    "source": "BBC 中文"
   },
   {
+   "title": "取締上議院、權力下放與火車票價：英國十年計劃都有哪些內容",
+   "url": "https://www.bbc.com/zhongwen/articles/c862pp11g1dwo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-18T07:45:32Z",
+   "source": "BBC 中文"
+  },
+  {
    "title": "美國人口成長率創有紀錄以來最低 遷出移民首次超過遷入",
    "url": "https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad?at_medium=RSS&at_campaign=rss",
    "pubDate": "2026-12-18T13:06:20Z",
    "source": "BBC 中文"
   },
   {
-   "title": "取締上議院、權力下放與火車票價：英國十年計劃都有哪些內容",
-   "url": "https://www.bbc.com/zhongwen/articles/c862pp11g1dwo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-18T07:45:32Z",
+   "title": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
+   "url": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-18T14:11:09Z",
    "source": "BBC 中文"
   },
   {
@@ -123,18 +135,6 @@
    "title": "各國如何為公共廣播服務籌措經費？",
    "url": "https://www.bbc.com/zhongwen/articles/cq8e007z83d8o/trad?at_medium=RSS&at_campaign=rss",
    "pubDate": "2026-12-17T14:38:37Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "因涉華提問威脅殺掉記者 新西蘭市長將接受衝突解決培訓",
-   "url": "https://www.bbc.com/zhongwen/articles/cw4gnn562v56o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-17T15:53:26Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "黃仁勳國會承認與更多外籍人士有過性關係 包含一台灣女性",
-   "url": "https://www.bbc.com/zhongwen/articles/cw0744k81vmgo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-17T06:51:36Z",
    "source": "BBC 中文"
   }
  ]
