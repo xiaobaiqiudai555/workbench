@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T02:02:35Z",
+ "updatedAt": "2026-12-20T08:29:22Z",
  "sources": {
   "baidu": "ok",
   "bbc": "ok"
@@ -7,76 +7,94 @@
  "baidu": [
   {
    "rank": 1,
-   "word": "习近平再次同这些领导人握手交流",
-   "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%86%8D%E6%AC%A1%E5%90%8C%E8%BF%99%E4%BA%9B%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%8F%A1%E6%89%8B%E4%BA%A4%E6%B5%81&sa=fyb_news",
-   "hot": 7807982,
+   "word": "大国元首外交 跨山越海再谱新篇",
+   "url": "https://m.baidu.com/s?word=%E5%A4%A7%E5%9B%BD%E5%85%83%E9%A6%96%E5%A4%96%E4%BA%A4+%E8%B7%A8%E5%B1%B1%E8%B6%8A%E6%B5%B7%E5%86%8D%E8%B0%B1%E6%96%B0%E7%AF%87&sa=fyb_news",
+   "hot": 7808455,
    "isTop": true
   },
   {
    "rank": 2,
-   "word": "朋友圈只敢晒“二级快乐”",
-   "url": "https://m.baidu.com/s?word=%E6%9C%8B%E5%8F%8B%E5%9C%88%E5%8F%AA%E6%95%A2%E6%99%92%E2%80%9C%E4%BA%8C%E7%BA%A7%E5%BF%AB%E4%B9%90%E2%80%9D&sa=fyb_news",
-   "hot": 7714341,
+   "word": "立春除夕春节连一块 专家：不罕见",
+   "url": "https://m.baidu.com/s?word=%E7%AB%8B%E6%98%A5%E9%99%A4%E5%A4%95%E6%98%A5%E8%8A%82%E8%BF%9E%E4%B8%80%E5%9D%97+%E4%B8%93%E5%AE%B6%EF%BC%9A%E4%B8%8D%E7%BD%95%E8%A7%81&sa=fyb_news",
+   "hot": 7713712,
    "isTop": false
   },
   {
    "rank": 3,
-   "word": "章莹颖遇害10年男友至今未成家",
-   "url": "https://m.baidu.com/s?word=%E7%AB%A0%E8%8E%B9%E9%A2%96%E9%81%87%E5%AE%B310%E5%B9%B4%E7%94%B7%E5%8F%8B%E8%87%B3%E4%BB%8A%E6%9C%AA%E6%88%90%E5%AE%B6&sa=fyb_news",
-   "hot": 7617243,
+   "word": "“河南最爱发钱老板”回应避税质疑",
+   "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%B2%B3%E5%8D%97%E6%9C%80%E7%88%B1%E5%8F%91%E9%92%B1%E8%80%81%E6%9D%BF%E2%80%9D%E5%9B%9E%E5%BA%94%E9%81%BF%E7%A8%8E%E8%B4%A8%E7%96%91&sa=fyb_news",
+   "hot": 7616238,
    "isTop": false
   },
   {
    "rank": 4,
-   "word": "为世界经济开辟更广阔的发展空间",
-   "url": "https://m.baidu.com/s?word=%E4%B8%BA%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E%E5%BC%80%E8%BE%9F%E6%9B%B4%E5%B9%BF%E9%98%94%E7%9A%84%E5%8F%91%E5%B1%95%E7%A9%BA%E9%97%B4&sa=fyb_news",
-   "hot": 7520173,
+   "word": "全球农产品出口商青睐中国大市场",
+   "url": "https://m.baidu.com/s?word=%E5%85%A8%E7%90%83%E5%86%9C%E4%BA%A7%E5%93%81%E5%87%BA%E5%8F%A3%E5%95%86%E9%9D%92%E7%9D%90%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%B8%82%E5%9C%BA&sa=fyb_news",
+   "hot": 7520575,
    "isTop": false
   },
   {
    "rank": 5,
-   "word": "美的已经不是原来的美的了",
-   "url": "https://m.baidu.com/s?word=%E7%BE%8E%E7%9A%84%E5%B7%B2%E7%BB%8F%E4%B8%8D%E6%98%AF%E5%8E%9F%E6%9D%A5%E7%9A%84%E7%BE%8E%E7%9A%84%E4%BA%86&sa=fyb_news",
-   "hot": 7426903,
+   "word": "天越冷越好吃 这些南方水果正应季",
+   "url": "https://m.baidu.com/s?word=%E5%A4%A9%E8%B6%8A%E5%86%B7%E8%B6%8A%E5%A5%BD%E5%90%83+%E8%BF%99%E4%BA%9B%E5%8D%97%E6%96%B9%E6%B0%B4%E6%9E%9C%E6%AD%A3%E5%BA%94%E5%AD%A3&sa=fyb_news",
+   "hot": 7423994,
    "isTop": false
   },
   {
    "rank": 6,
-   "word": "“特朗普并非是口误”",
-   "url": "https://m.baidu.com/s?word=%E2%80%9C%E7%89%B9%E6%9C%97%E6%99%AE%E5%B9%B6%E9%9D%9E%E6%98%AF%E5%8F%A3%E8%AF%AF%E2%80%9D&sa=fyb_news",
-   "hot": 7332290,
+   "word": "女子坐绿皮车劝阻吸烟被列车长驳回",
+   "url": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%90%E5%9D%90%E7%BB%BF%E7%9A%AE%E8%BD%A6%E5%8A%9D%E9%98%BB%E5%90%B8%E7%83%9F%E8%A2%AB%E5%88%97%E8%BD%A6%E9%95%BF%E9%A9%B3%E5%9B%9E&sa=fyb_news",
+   "hot": 7329159,
    "isTop": false
   },
   {
    "rank": 7,
-   "word": "取这种微信名称将被封号",
-   "url": "https://m.baidu.com/s?word=%E5%8F%96%E8%BF%99%E7%A7%8D%E5%BE%AE%E4%BF%A1%E5%90%8D%E7%A7%B0%E5%B0%86%E8%A2%AB%E5%B0%81%E5%8F%B7&sa=fyb_news",
-   "hot": 7234360,
+   "word": "这种能“助眠”的水果 正在大量上市",
+   "url": "https://m.baidu.com/s?word=%E8%BF%99%E7%A7%8D%E8%83%BD%E2%80%9C%E5%8A%A9%E7%9C%A0%E2%80%9D%E7%9A%84%E6%B0%B4%E6%9E%9C+%E6%AD%A3%E5%9C%A8%E5%A4%A7%E9%87%8F%E4%B8%8A%E5%B8%82&sa=fyb_news",
+   "hot": 7231421,
    "isTop": false
   },
   {
    "rank": 8,
-   "word": "中央巡查组反馈情况 山西省省长表态",
-   "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E5%B7%A1%E6%9F%A5%E7%BB%84%E5%8F%8D%E9%A6%88%E6%83%85%E5%86%B5+%E5%B1%B1%E8%A5%BF%E7%9C%81%E7%9C%81%E9%95%BF%E8%A1%A8%E6%80%81&sa=fyb_news",
-   "hot": 7135592,
+   "word": "养老金明年将适当提高",
+   "url": "https://m.baidu.com/s?word=%E5%85%BB%E8%80%81%E9%87%91%E6%98%8E%E5%B9%B4%E5%B0%86%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98&sa=fyb_news",
+   "hot": 7142134,
    "isTop": false
   },
   {
    "rank": 9,
-   "word": "《兰香如故》一晚拿了8个奖",
-   "url": "https://m.baidu.com/s?word=%E3%80%8A%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%E3%80%8B%E4%B8%80%E6%99%9A%E6%8B%BF%E4%BA%868%E4%B8%AA%E5%A5%96&sa=fyb_news",
-   "hot": 7048711,
+   "word": "为什么有些食品不再标生产日期",
+   "url": "https://m.baidu.com/s?word=%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E4%BA%9B%E9%A3%9F%E5%93%81%E4%B8%8D%E5%86%8D%E6%A0%87%E7%94%9F%E4%BA%A7%E6%97%A5%E6%9C%9F&sa=fyb_news",
+   "hot": 7041286,
    "isTop": false
   },
   {
    "rank": 10,
-   "word": "10多只老虎组团上冰玩把冰踩塌了",
-   "url": "https://m.baidu.com/s?word=10%E5%A4%9A%E5%8F%AA%E8%80%81%E8%99%8E%E7%BB%84%E5%9B%A2%E4%B8%8A%E5%86%B0%E7%8E%A9%E6%8A%8A%E5%86%B0%E8%B8%A9%E5%A1%8C%E4%BA%86&sa=fyb_news",
-   "hot": 6948214,
+   "word": "《复联5》 信息过载",
+   "url": "https://m.baidu.com/s?word=%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B+%E4%BF%A1%E6%81%AF%E8%BF%87%E8%BD%BD&sa=fyb_news",
+   "hot": 6945268,
    "isTop": false
   }
  ],
  "intl": [
+  {
+   "title": "美國擴大出口管制清單  台灣實體罕見入列",
+   "url": "https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-20T08:14:52Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "以色列反政府示威演變成暴力衝突  數十人受傷",
+   "url": "https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-20T06:01:20Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "梁傑財紐約舉殯，數百人出席悼念",
+   "url": "https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-19T09:25:34Z",
+   "source": "BBC 中文"
+  },
   {
    "title": "亞馬遜對決沃爾瑪：一場送貨速度的競賽",
    "url": "https://www.bbc.com/zhongwen/articles/cr4gngd440vlo/trad?at_medium=RSS&at_campaign=rss",
@@ -84,9 +102,9 @@
    "source": "BBC 中文"
   },
   {
-   "title": "梁傑財紐約舉殯，數百人出席悼念",
-   "url": "https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-19T09:25:34Z",
+   "title": "電影《沙丘3》中國首映禮取消",
+   "url": "https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-20T04:22:20Z",
    "source": "BBC 中文"
   },
   {
@@ -117,24 +135,6 @@
    "title": "美國人口成長率創有紀錄以來最低 遷出移民首次超過遷入",
    "url": "https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad?at_medium=RSS&at_campaign=rss",
    "pubDate": "2026-12-18T13:06:20Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
-   "url": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-18T14:11:09Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "「身體在說不」：減肥針如何改變聖誕節",
-   "url": "https://www.bbc.com/zhongwen/articles/ckge339501dvo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-17T06:43:14Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "各國如何為公共廣播服務籌措經費？",
-   "url": "https://www.bbc.com/zhongwen/articles/cq8e007z83d8o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-17T14:38:37Z",
    "source": "BBC 中文"
   }
  ]
