@@ -2853,8 +2853,9 @@
     var installCard = el('section', 'card card-hero');
     installCard.append(el('h2', null, '安装 App'));
     var standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || !!navigator.standalone;
-    if (standalone) {
-      installCard.append(el('p', 'muted-p', '已作为独立 App 运行。'));
+    var inApk = !!window.AndroidApp;
+    if (standalone || inApk) {
+      installCard.append(el('p', 'muted-p', inApk ? '已作为独立 App 运行：页面、图标和词库都已内置，离线也能用。' : '已作为独立 App 运行。'));
     } else if (deferredPrompt) {
       installCard.append(el('p', 'muted-p', '安装到主屏幕后可以像 App 一样全屏打开，并支持离线使用。'));
       var instBtn = el('button', 'btn primary', '安装到主屏幕');
@@ -2874,13 +2875,17 @@
     } else {
       installCard.append(el('p', 'muted-p', '安卓 Chrome：浏览器菜单 →「安装应用」或「添加到主屏幕」。iPhone Safari：分享 →「添加到主屏幕」。安装后可全屏使用，并支持离线。'));
     }
-    var apk = el('a', 'link-btn', '下载安卓 APK 1.6.0');
-    apk.href = './dist/workbench-1.6.0.apk';
-    apk.setAttribute('download', 'workbench-1.6.0.apk');
-    apk.style.display = 'block';
-    apk.style.marginTop = '10px';
-    installCard.append(apk);
-    installCard.append(el('p', 'ai-note', 'APK 是联网版，数据存本机；PWA 安装版支持离线。'));
+    if (inApk) {
+      installCard.append(el('p', 'ai-note', '离线内置版：热搜为打包时的快照，AI 分析/解卦需联网；数据只存本机。'));
+    } else {
+      var apk = el('a', 'link-btn', '下载安卓 APK 1.7.0');
+      apk.href = './dist/workbench-1.7.0.apk';
+      apk.setAttribute('download', 'workbench-1.7.0.apk');
+      apk.style.display = 'block';
+      apk.style.marginTop = '10px';
+      installCard.append(apk);
+      installCard.append(el('p', 'ai-note', 'APK 已内置全部页面、图标和词库，离线可用（热搜为快照，AI 需联网）；数据存本机。'));
+    }
     root.append(installCard);
 
     var privacy = el('section', 'card card-soft');
@@ -3076,7 +3081,7 @@
       toast('已安装到主屏幕');
       if (view === 'settings') renderSettings();
     });
-    if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+    if ('serviceWorker' in navigator && !window.AndroidApp && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
       window.addEventListener('load', function () {
         navigator.serviceWorker.register('./sw.js').catch(function () { /* ignore */ });
       });

@@ -24,6 +24,20 @@ if (Test-Path $build) { Remove-Item $build -Recurse -Force }
 New-Item -ItemType Directory -Force $build, $dist | Out-Null
 New-Item -ItemType Directory -Force (Join-Path $build 'classes'), (Join-Path $build 'dex') | Out-Null
 
+Write-Host '== bundle web assets'
+# 把网页本体、图标、词库、热搜快照全部打进 APK 的 assets/www，App 离线可用
+$www = Join-Path $android 'assets\www'
+if (Test-Path $www) { Remove-Item $www -Recurse -Force }
+New-Item -ItemType Directory -Force $www | Out-Null
+foreach ($f in @('index.html', 'manifest.webmanifest', 'sw.js', 'hot.json')) {
+  Copy-Item (Join-Path $root $f) $www
+}
+foreach ($d in @('icons', 'data')) {
+  Copy-Item (Join-Path $root $d) $www -Recurse
+}
+$bundleSize = (Get-ChildItem $www -Recurse -File | Measure-Object Length -Sum).Sum
+Write-Host ("bundled {0:N0} bytes -> assets/www" -f $bundleSize)
+
 Write-Host '== compile resources'
 & (Join-Path $bt 'aapt2.exe') compile --dir (Join-Path $android 'res') -o (Join-Path $build 'res.zip')
 if ($LASTEXITCODE -ne 0) { throw 'aapt2 compile failed' }
@@ -33,7 +47,7 @@ Write-Host '== link resources'
   -I $androidJar --manifest (Join-Path $android 'AndroidManifest.xml') `
   -R (Join-Path $build 'res.zip') --java (Join-Path $build 'gen') `
   -A (Join-Path $android 'assets') --auto-add-overlay `
-  --min-sdk-version 24 --target-sdk-version 34 --version-code 8 --version-name '1.6.0'
+  --min-sdk-version 24 --target-sdk-version 34 --version-code 9 --version-name '1.7.0'
 if ($LASTEXITCODE -ne 0) { throw 'aapt2 link failed' }
 
 Write-Host '== compile java'

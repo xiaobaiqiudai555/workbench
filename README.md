@@ -81,8 +81,9 @@ python -m http.server 8766
 两种方式：
 
 1. **PWA（推荐，支持离线）**：手机浏览器打开线上地址 → 菜单 →「安装应用」或「添加到主屏幕」。安装后全屏运行，界面和数据与浏览器共用。
-2. **安卓 APK**：设置页「安装 App」里点「下载安卓 APK 1.6.0」，或直接下载 <https://xiaobaiqiudai555.github.io/workbench/dist/workbench-1.6.0.apk>。安装时需要在系统里允许「未知来源」。
-   - APK 是 WebView 壳，需要联网加载线上页面；
+2. **安卓 APK（离线内置版）**：设置页「安装 App」里点「下载安卓 APK 1.7.0」，或直接下载 <https://xiaobaiqiudai555.github.io/workbench/dist/workbench-1.7.0.apk>。安装时需要在系统里允许「未知来源」。
+   - 页面、图标、词库（约 4MB 数据）全部内置在 APK 里（约 1.9MB），**不联网也能用**；
+   - 热搜是打包时的快照；AI 训练分析 / AI 解卦仍需联网并填写 DeepSeek Key；
    - 数据存在 App 自己的 WebView 里，与浏览器/PWA 的数据相互独立，切换前先导出备份。
 
 APK 为 debug 签名，仅用于个人安装；构建脚本在 `scripts/build_apk.ps1`，需要 JDK 17 和 Android SDK 34（build-tools 34.0.0）。
@@ -91,7 +92,7 @@ APK 为 debug 签名，仅用于个人安装；构建脚本在 `scripts/build_ap
 
 - 单词页第一次打开需要联网加载约 4MB 词库；PWA 安装后会预缓存词库，之后离线也能用。
 - 加载失败时页面会显示具体原因，并提供「重新加载」「清除缓存并重试」按钮。
-- APK 是联网版；离线请用 PWA。
+- APK 1.7.0 起已内置词库和页面，离线也能正常背单词。
 - 如果 PWA 之前装过旧缓存，先联网打开一次，等状态变成「已安装/已缓存」，或点错误卡里的「清除缓存并重试」。
 
 ## 目录
@@ -101,8 +102,8 @@ index.html                 应用页面（界面 + 逻辑 + 样式）
 manifest.webmanifest       PWA 安装清单
 sw.js                      PWA 离线缓存
 icons/                     App 图标
-android/                   安卓 APK 源码（WebView 壳）
-dist/workbench-1.6.0.apk 可安装的安卓包（1.6.0）
+android/                   安卓 APK 源码（WebView 壳 + 本地资源拦截）
+dist/workbench-1.7.0.apk 可安装的安卓包（1.7.0，内置全部资源、离线可用）
 data/                      词库（banks.json + 四套词库 + 六十四卦）
 hot.json                   热搜数据（Actions 自动更新）
 scripts/fetch_hot.py       百度热搜 + BBC 抓取脚本（仅标准库）
