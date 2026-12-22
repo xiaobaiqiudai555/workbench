@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T03:59:44Z",
+ "updatedAt": "2026-12-22T11:52:35Z",
  "sources": {
   "baidu": "ok",
   "bbc": "ok"
@@ -7,72 +7,72 @@
  "baidu": [
   {
    "rank": 1,
-   "word": "踏雪送暖",
-   "url": "https://m.baidu.com/s?word=%E8%B8%8F%E9%9B%AA%E9%80%81%E6%9A%96&sa=fyb_news",
-   "hot": 7808836,
+   "word": "中共中央政治局常务委员会召开会议",
+   "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%94%BF%E6%B2%BB%E5%B1%80%E5%B8%B8%E5%8A%A1%E5%A7%94%E5%91%98%E4%BC%9A%E5%8F%AC%E5%BC%80%E4%BC%9A%E8%AE%AE&sa=fyb_news",
+   "hot": 7809314,
    "isTop": true
   },
   {
    "rank": 2,
-   "word": "市民捞鱼发现古钱币 成都：请主动上交",
-   "url": "https://m.baidu.com/s?word=%E5%B8%82%E6%B0%91%E6%8D%9E%E9%B1%BC%E5%8F%91%E7%8E%B0%E5%8F%A4%E9%92%B1%E5%B8%81+%E6%88%90%E9%83%BD%EF%BC%9A%E8%AF%B7%E4%B8%BB%E5%8A%A8%E4%B8%8A%E4%BA%A4&sa=fyb_news",
-   "hot": 7712631,
+   "word": "湖南烟花厂38死爆炸事故调查报告",
+   "url": "https://m.baidu.com/s?word=%E6%B9%96%E5%8D%97%E7%83%9F%E8%8A%B1%E5%8E%8238%E6%AD%BB%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85%E8%B0%83%E6%9F%A5%E6%8A%A5%E5%91%8A&sa=fyb_news",
+   "hot": 7712475,
    "isTop": false
   },
   {
    "rank": 3,
-   "word": "金正恩：朝鲜进入应对威胁的战备态势",
-   "url": "https://m.baidu.com/s?word=%E9%87%91%E6%AD%A3%E6%81%A9%EF%BC%9A%E6%9C%9D%E9%B2%9C%E8%BF%9B%E5%85%A5%E5%BA%94%E5%AF%B9%E5%A8%81%E8%83%81%E7%9A%84%E6%88%98%E5%A4%87%E6%80%81%E5%8A%BF&sa=fyb_news",
-   "hot": 7617224,
+   "word": "中央定调2027年楼市",
+   "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%832027%E5%B9%B4%E6%A5%BC%E5%B8%82&sa=fyb_news",
+   "hot": 7617498,
    "isTop": false
   },
   {
    "rank": 4,
-   "word": "冬至大如年 人间小团圆",
-   "url": "https://m.baidu.com/s?word=%E5%86%AC%E8%87%B3%E5%A4%A7%E5%A6%82%E5%B9%B4+%E4%BA%BA%E9%97%B4%E5%B0%8F%E5%9B%A2%E5%9C%86&sa=fyb_news",
-   "hot": 7521089,
+   "word": "中央农村工作会议释放多重信号",
+   "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E5%86%9C%E6%9D%91%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E9%87%8A%E6%94%BE%E5%A4%9A%E9%87%8D%E4%BF%A1%E5%8F%B7&sa=fyb_news",
+   "hot": 7520934,
    "isTop": false
   },
   {
    "rank": 5,
-   "word": "女童误饮液体去世 厂家：其父硬要的",
-   "url": "https://m.baidu.com/s?word=%E5%A5%B3%E7%AB%A5%E8%AF%AF%E9%A5%AE%E6%B6%B2%E4%BD%93%E5%8E%BB%E4%B8%96+%E5%8E%82%E5%AE%B6%EF%BC%9A%E5%85%B6%E7%88%B6%E7%A1%AC%E8%A6%81%E7%9A%84&sa=fyb_news",
-   "hot": 7425316,
+   "word": "试管婴儿被退婚 哪些隐私不该瞒伴侣",
+   "url": "https://m.baidu.com/s?word=%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E8%A2%AB%E9%80%80%E5%A9%9A+%E5%93%AA%E4%BA%9B%E9%9A%90%E7%A7%81%E4%B8%8D%E8%AF%A5%E7%9E%92%E4%BC%B4%E4%BE%A3&sa=fyb_news",
+   "hot": 7426380,
    "isTop": false
   },
   {
    "rank": 6,
-   "word": "冬至四不做五不吃",
-   "url": "https://m.baidu.com/s?word=%E5%86%AC%E8%87%B3%E5%9B%9B%E4%B8%8D%E5%81%9A%E4%BA%94%E4%B8%8D%E5%90%83&sa=fyb_news",
-   "hot": 7330130,
+   "word": "商务部：如美方一意孤行中方必反制",
+   "url": "https://m.baidu.com/s?word=%E5%95%86%E5%8A%A1%E9%83%A8%EF%BC%9A%E5%A6%82%E7%BE%8E%E6%96%B9%E4%B8%80%E6%84%8F%E5%AD%A4%E8%A1%8C%E4%B8%AD%E6%96%B9%E5%BF%85%E5%8F%8D%E5%88%B6&sa=fyb_news",
+   "hot": 7333015,
    "isTop": false
   },
   {
    "rank": 7,
-   "word": "需半生还债！员工替公司背贷5000万",
-   "url": "https://m.baidu.com/s?word=%E9%9C%80%E5%8D%8A%E7%94%9F%E8%BF%98%E5%80%BA%EF%BC%81%E5%91%98%E5%B7%A5%E6%9B%BF%E5%85%AC%E5%8F%B8%E8%83%8C%E8%B4%B75000%E4%B8%87&sa=fyb_news",
-   "hot": 7237589,
+   "word": "花5999元拍婚纱照 成片像素不如手机",
+   "url": "https://m.baidu.com/s?word=%E8%8A%B15999%E5%85%83%E6%8B%8D%E5%A9%9A%E7%BA%B1%E7%85%A7+%E6%88%90%E7%89%87%E5%83%8F%E7%B4%A0%E4%B8%8D%E5%A6%82%E6%89%8B%E6%9C%BA&sa=fyb_news",
+   "hot": 7238655,
    "isTop": false
   },
   {
    "rank": 8,
-   "word": "张雪峰女儿入座后仅她脚下有一片雪",
-   "url": "https://m.baidu.com/s?word=%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%A5%B3%E5%84%BF%E5%85%A5%E5%BA%A7%E5%90%8E%E4%BB%85%E5%A5%B9%E8%84%9A%E4%B8%8B%E6%9C%89%E4%B8%80%E7%89%87%E9%9B%AA&sa=fyb_news",
-   "hot": 7142331,
+   "word": "周雨被禁赛1年",
+   "url": "https://m.baidu.com/s?word=%E5%91%A8%E9%9B%A8%E8%A2%AB%E7%A6%81%E8%B5%9B1%E5%B9%B4&sa=fyb_news",
+   "hot": 7137594,
    "isTop": false
   },
   {
    "rank": 9,
-   "word": "100个名场面带你回顾2026",
-   "url": "https://m.baidu.com/s?word=100%E4%B8%AA%E5%90%8D%E5%9C%BA%E9%9D%A2%E5%B8%A6%E4%BD%A0%E5%9B%9E%E9%A1%BE2026&sa=fyb_news",
-   "hot": 7043936,
+   "word": "饺子店排队超20000桌 黄牛价200元",
+   "url": "https://m.baidu.com/s?word=%E9%A5%BA%E5%AD%90%E5%BA%97%E6%8E%92%E9%98%9F%E8%B6%8520000%E6%A1%8C+%E9%BB%84%E7%89%9B%E4%BB%B7200%E5%85%83&sa=fyb_news",
+   "hot": 7045036,
    "isTop": false
   },
   {
    "rank": 10,
-   "word": "遭耐克解约 杜兰特：震惊且难过",
-   "url": "https://m.baidu.com/s?word=%E9%81%AD%E8%80%90%E5%85%8B%E8%A7%A3%E7%BA%A6+%E6%9D%9C%E5%85%B0%E7%89%B9%EF%BC%9A%E9%9C%87%E6%83%8A%E4%B8%94%E9%9A%BE%E8%BF%87&sa=fyb_news",
-   "hot": 6950589,
+   "word": "京东宣布向追觅注资",
+   "url": "https://m.baidu.com/s?word=%E4%BA%AC%E4%B8%9C%E5%AE%A3%E5%B8%83%E5%90%91%E8%BF%BD%E8%A7%85%E6%B3%A8%E8%B5%84&sa=fyb_news",
+   "hot": 6952002,
    "isTop": false
   }
  ],
@@ -80,7 +80,37 @@
   {
    "title": "美國國會通過「史上最強」AI晶片出口管制法案  對中國意味著甚麼？",
    "url": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-22T02:27:47Z",
+   "pubDate": "2026-12-22T05:56:39Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "BBC數據分析：霍爾木茲海峽船舶襲擊密度再創新高",
+   "url": "https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-22T08:47:17Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "AI模型自行建立虛擬世界辦「婚禮」 OpenAI 叫停實驗",
+   "url": "https://www.bbc.com/zhongwen/articles/cqrll8nz8z17o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-22T04:23:25Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "日本男子虐殺55隻倉鼠拍攝「粉碎影片」被判監禁",
+   "url": "https://www.bbc.com/zhongwen/articles/ck1ll4vvdp8mo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-22T07:36:28Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "「我在派對上感到恐慌」：如何應對聖誕節社交焦慮",
+   "url": "https://www.bbc.com/zhongwen/articles/c51kk770k7wlo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-22T06:24:26Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "保留標籤、立即轉售：如何靠不想要的聖誕禮物賺錢",
+   "url": "https://www.bbc.com/zhongwen/articles/ck799wyr2r5qo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-22T00:25:04Z",
    "source": "BBC 中文"
   },
   {
@@ -90,21 +120,9 @@
    "source": "BBC 中文"
   },
   {
-   "title": "新疆報告三例MERS  一人死亡  我們都知道甚麼",
-   "url": "https://www.bbc.com/zhongwen/articles/c6gmm7lgzjlwo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-21T10:45:13Z",
-   "source": "BBC 中文"
-  },
-  {
    "title": "朝鮮領導人金正恩翻新住所意味了什麼？",
    "url": "https://www.bbc.com/zhongwen/articles/crz99w1e0qpgo/trad?at_medium=RSS&at_campaign=rss",
    "pubDate": "2026-12-21T10:19:01Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "保留標籤、立即轉售：如何靠不想要的聖誕禮物賺錢",
-   "url": "https://www.bbc.com/zhongwen/articles/ck799wyr2r5qo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-22T00:25:04Z",
    "source": "BBC 中文"
   },
   {
@@ -117,24 +135,6 @@
    "title": "我讓AI替我打電話，發現了什麼？",
    "url": "https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/trad?at_medium=RSS&at_campaign=rss",
    "pubDate": "2026-12-21T00:20:43Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "威廉王子一家發放拖曳聖誕樹應節照片",
-   "url": "https://www.bbc.com/zhongwen/articles/ck0jjp27wxlpo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-21T13:35:40Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "美國擴大出口管制清單  台灣實體罕見入列",
-   "url": "https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-20T08:14:52Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "日本批准大幅增加防衛開支　稱面臨「強烈危機感」",
-   "url": "https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-20T08:30:36Z",
    "source": "BBC 中文"
   }
  ]
