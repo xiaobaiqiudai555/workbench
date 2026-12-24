@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T10:44:30Z",
+ "updatedAt": "2026-12-24T17:51:00Z",
  "sources": {
   "baidu": "ok",
   "bbc": "ok"
@@ -7,92 +7,80 @@
  "baidu": [
   {
    "rank": 1,
-   "word": "中国经济无惧风浪挺立潮头",
-   "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%97%A0%E6%83%A7%E9%A3%8E%E6%B5%AA%E6%8C%BA%E7%AB%8B%E6%BD%AE%E5%A4%B4&sa=fyb_news",
-   "hot": 7808609,
+   "word": "赓续文明薪火 奋楫时代新程",
+   "url": "https://m.baidu.com/s?word=%E8%B5%93%E7%BB%AD%E6%96%87%E6%98%8E%E8%96%AA%E7%81%AB+%E5%A5%8B%E6%A5%AB%E6%97%B6%E4%BB%A3%E6%96%B0%E7%A8%8B&sa=fyb_news",
+   "hot": 7808099,
    "isTop": true
   },
   {
    "rank": 2,
-   "word": "外交部：对日方判决强烈不满",
-   "url": "https://m.baidu.com/s?word=%E5%A4%96%E4%BA%A4%E9%83%A8%EF%BC%9A%E5%AF%B9%E6%97%A5%E6%96%B9%E5%88%A4%E5%86%B3%E5%BC%BA%E7%83%88%E4%B8%8D%E6%BB%A1&sa=fyb_news",
-   "hot": 7712055,
+   "word": "国内机票价格大跳水",
+   "url": "https://m.baidu.com/s?word=%E5%9B%BD%E5%86%85%E6%9C%BA%E7%A5%A8%E4%BB%B7%E6%A0%BC%E5%A4%A7%E8%B7%B3%E6%B0%B4&sa=fyb_news",
+   "hot": 7711843,
    "isTop": false
   },
   {
    "rank": 3,
-   "word": "人民日报评“心疼打工人”",
-   "url": "https://m.baidu.com/s?word=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E2%80%9C%E5%BF%83%E7%96%BC%E6%89%93%E5%B7%A5%E4%BA%BA%E2%80%9D&sa=fyb_news",
-   "hot": 7617549,
+   "word": "中国小学生数量前10省份出炉",
+   "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E5%B0%8F%E5%AD%A6%E7%94%9F%E6%95%B0%E9%87%8F%E5%89%8D10%E7%9C%81%E4%BB%BD%E5%87%BA%E7%82%89&sa=fyb_news",
+   "hot": 7619426,
    "isTop": false
   },
   {
    "rank": 4,
-   "word": "中国经济向新而行的“园区”答卷",
-   "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%90%91%E6%96%B0%E8%80%8C%E8%A1%8C%E7%9A%84%E2%80%9C%E5%9B%AD%E5%8C%BA%E2%80%9D%E7%AD%94%E5%8D%B7&sa=fyb_news",
-   "hot": 7523592,
+   "word": "1.6万亿增量市场来了",
+   "url": "https://m.baidu.com/s?word=1.6%E4%B8%87%E4%BA%BF%E5%A2%9E%E9%87%8F%E5%B8%82%E5%9C%BA%E6%9D%A5%E4%BA%86&sa=fyb_news",
+   "hot": 7521154,
    "isTop": false
   },
   {
    "rank": 5,
-   "word": "鸟成云被查",
-   "url": "https://m.baidu.com/s?word=%E9%B8%9F%E6%88%90%E4%BA%91%E8%A2%AB%E6%9F%A5&sa=fyb_news",
-   "hot": 7427466,
+   "word": "一通电话救下全村27条人命",
+   "url": "https://m.baidu.com/s?word=%E4%B8%80%E9%80%9A%E7%94%B5%E8%AF%9D%E6%95%91%E4%B8%8B%E5%85%A8%E6%9D%9127%E6%9D%A1%E4%BA%BA%E5%91%BD&sa=fyb_news",
+   "hot": 7428927,
    "isTop": false
   },
   {
    "rank": 6,
-   "word": "上2个月课发现体育老师是冬奥冠军",
-   "url": "https://m.baidu.com/s?word=%E4%B8%8A2%E4%B8%AA%E6%9C%88%E8%AF%BE%E5%8F%91%E7%8E%B0%E4%BD%93%E8%82%B2%E8%80%81%E5%B8%88%E6%98%AF%E5%86%AC%E5%A5%A5%E5%86%A0%E5%86%9B&sa=fyb_news",
-   "hot": 7333540,
+   "word": "有些遗传病到50岁才会发作",
+   "url": "https://m.baidu.com/s?word=%E6%9C%89%E4%BA%9B%E9%81%97%E4%BC%A0%E7%97%85%E5%88%B050%E5%B2%81%E6%89%8D%E4%BC%9A%E5%8F%91%E4%BD%9C&sa=fyb_news",
+   "hot": 7333428,
    "isTop": false
   },
   {
    "rank": 7,
-   "word": "局地-40℃！寒潮影响最突出时段到来",
-   "url": "https://m.baidu.com/s?word=%E5%B1%80%E5%9C%B0-40%E2%84%83%EF%BC%81%E5%AF%92%E6%BD%AE%E5%BD%B1%E5%93%8D%E6%9C%80%E7%AA%81%E5%87%BA%E6%97%B6%E6%AE%B5%E5%88%B0%E6%9D%A5&sa=fyb_news",
-   "hot": 7238654,
+   "word": "女子查出肺结节没在意两年后确诊肺癌",
+   "url": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%90%E6%9F%A5%E5%87%BA%E8%82%BA%E7%BB%93%E8%8A%82%E6%B2%A1%E5%9C%A8%E6%84%8F%E4%B8%A4%E5%B9%B4%E5%90%8E%E7%A1%AE%E8%AF%8A%E8%82%BA%E7%99%8C&sa=fyb_news",
+   "hot": 7236052,
    "isTop": false
   },
   {
    "rank": 8,
-   "word": "“七连长”回应《士兵突击》火了20年",
-   "url": "https://m.baidu.com/s?word=%E2%80%9C%E4%B8%83%E8%BF%9E%E9%95%BF%E2%80%9D%E5%9B%9E%E5%BA%94%E3%80%8A%E5%A3%AB%E5%85%B5%E7%AA%81%E5%87%BB%E3%80%8B%E7%81%AB%E4%BA%8620%E5%B9%B4&sa=fyb_news",
-   "hot": 7138083,
+   "word": "研究生过剩了吗",
+   "url": "https://m.baidu.com/s?word=%E7%A0%94%E7%A9%B6%E7%94%9F%E8%BF%87%E5%89%A9%E4%BA%86%E5%90%97&sa=fyb_news",
+   "hot": 7138135,
    "isTop": false
   },
   {
    "rank": 9,
-   "word": "今晚油价下调",
-   "url": "https://m.baidu.com/s?word=%E4%BB%8A%E6%99%9A%E6%B2%B9%E4%BB%B7%E4%B8%8B%E8%B0%83&sa=fyb_news",
-   "hot": 7044850,
+   "word": "山姆199元控温羽绒马甲又卖爆了",
+   "url": "https://m.baidu.com/s?word=%E5%B1%B1%E5%A7%86199%E5%85%83%E6%8E%A7%E6%B8%A9%E7%BE%BD%E7%BB%92%E9%A9%AC%E7%94%B2%E5%8F%88%E5%8D%96%E7%88%86%E4%BA%86&sa=fyb_news",
+   "hot": 7047683,
    "isTop": false
   },
   {
    "rank": 10,
-   "word": "谭乔确诊抑郁症8年后近况",
-   "url": "https://m.baidu.com/s?word=%E8%B0%AD%E4%B9%94%E7%A1%AE%E8%AF%8A%E6%8A%91%E9%83%81%E7%97%878%E5%B9%B4%E5%90%8E%E8%BF%91%E5%86%B5&sa=fyb_news",
-   "hot": 6949727,
+   "word": "林高远发文：接受自己不再年轻",
+   "url": "https://m.baidu.com/s?word=%E6%9E%97%E9%AB%98%E8%BF%9C%E5%8F%91%E6%96%87%EF%BC%9A%E6%8E%A5%E5%8F%97%E8%87%AA%E5%B7%B1%E4%B8%8D%E5%86%8D%E5%B9%B4%E8%BD%BB&sa=fyb_news",
+   "hot": 6951304,
    "isTop": false
   }
  ],
  "intl": [
   {
-   "title": "中國官員「臥底」當外賣騎手：親身體驗能否揭開平台勞工困境？",
-   "url": "https://www.bbc.com/zhongwen/articles/cq5yy36x4gr0o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-24T00:19:18Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "美國「史上最強」AI晶片出口管制法案在東南亞的三個「不可能」",
-   "url": "https://www.bbc.com/zhongwen/articles/c6799npy208ro/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-24T00:19:24Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "美中同意貿易休戰期再延六個月",
-   "url": "https://www.bbc.com/zhongwen/articles/cq999rnd4j7eo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-24T03:45:14Z",
+   "title": "中國「想你」路牌遭官媒批評  網紅打卡能否真正帶動旅遊？",
+   "url": "https://www.bbc.com/zhongwen/articles/cm5yy5p1ry5eo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-24T11:11:04Z",
    "source": "BBC 中文"
   },
   {
@@ -102,9 +90,33 @@
    "source": "BBC 中文"
   },
   {
+   "title": "黎智英住院消息傳出後 英美台重提要求北京放人",
+   "url": "https://www.bbc.com/zhongwen/articles/cmrll8166ez2o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-24T12:38:57Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "美國「史上最強」AI晶片出口管制法案在東南亞的三個「不可能」",
+   "url": "https://www.bbc.com/zhongwen/articles/c6799npy208ro/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-24T00:19:24Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "中國官員「臥底」當外賣騎手：親身體驗能否揭開平台勞工困境？",
+   "url": "https://www.bbc.com/zhongwen/articles/cq5yy36x4gr0o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-24T00:19:18Z",
+   "source": "BBC 中文"
+  },
+  {
    "title": "炸雞、草莓蛋糕和約會：日本人怎麼過聖誕節？",
    "url": "https://www.bbc.com/zhongwen/articles/cmd66vjy7jz7o/trad?at_medium=RSS&at_campaign=rss",
    "pubDate": "2026-12-24T05:48:35Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "聖誕節放假期間，飲食和健身習慣會受多大影響？",
+   "url": "https://www.bbc.com/zhongwen/articles/cm4ggl73k3n7o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-23T00:21:36Z",
    "source": "BBC 中文"
   },
   {
@@ -114,27 +126,15 @@
    "source": "BBC 中文"
   },
   {
+   "title": "美中同意貿易休戰期再延六個月",
+   "url": "https://www.bbc.com/zhongwen/articles/cq999rnd4j7eo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-24T03:45:14Z",
+   "source": "BBC 中文"
+  },
+  {
    "title": "回顧2026年七大科學發現：從人類探索月球到微觀世界的新突破",
    "url": "https://www.bbc.com/zhongwen/articles/cw333v6x5nygo/trad?at_medium=RSS&at_campaign=rss",
    "pubDate": "2026-12-24T00:20:14Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "黎智英住院消息傳出後 英國要求中國放人",
-   "url": "https://www.bbc.com/zhongwen/articles/cmrll8166ez2o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-23T04:53:27Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "新疆 MERS 三病例的未解疑團",
-   "url": "https://www.bbc.com/zhongwen/articles/cme33wpz2v4no/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-23T05:37:04Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "克林特·伊斯特伍德：從「無名客」到美國影壇巨擘",
-   "url": "https://www.bbc.com/zhongwen/articles/cmwyyelg0rgzo/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-23T09:01:14Z",
    "source": "BBC 中文"
   }
  ]
