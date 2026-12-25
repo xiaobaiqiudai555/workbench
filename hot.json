@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T03:15:08Z",
+ "updatedAt": "2026-12-25T10:53:20Z",
  "sources": {
   "baidu": "ok",
   "bbc": "ok"
@@ -7,80 +7,122 @@
  "baidu": [
   {
    "rank": 1,
-   "word": "大食物观 让中国餐桌更丰盛",
-   "url": "https://m.baidu.com/s?word=%E5%A4%A7%E9%A3%9F%E7%89%A9%E8%A7%82+%E8%AE%A9%E4%B8%AD%E5%9B%BD%E9%A4%90%E6%A1%8C%E6%9B%B4%E4%B8%B0%E7%9B%9B&sa=fyb_news",
-   "hot": 7809292,
+   "word": "近观2026 自立自强",
+   "url": "https://m.baidu.com/s?word=%E8%BF%91%E8%A7%822026+%E8%87%AA%E7%AB%8B%E8%87%AA%E5%BC%BA&sa=fyb_news",
+   "hot": 7808101,
    "isTop": true
   },
   {
    "rank": 2,
-   "word": "郭二娃被处极刑 纸面服刑难逃清算",
-   "url": "https://m.baidu.com/s?word=%E9%83%AD%E4%BA%8C%E5%A8%83%E8%A2%AB%E5%A4%84%E6%9E%81%E5%88%91+%E7%BA%B8%E9%9D%A2%E6%9C%8D%E5%88%91%E9%9A%BE%E9%80%83%E6%B8%85%E7%AE%97&sa=fyb_news",
-   "hot": 7713808,
+   "word": "外交部：若美芯片法案生效 中方必反制",
+   "url": "https://m.baidu.com/s?word=%E5%A4%96%E4%BA%A4%E9%83%A8%EF%BC%9A%E8%8B%A5%E7%BE%8E%E8%8A%AF%E7%89%87%E6%B3%95%E6%A1%88%E7%94%9F%E6%95%88+%E4%B8%AD%E6%96%B9%E5%BF%85%E5%8F%8D%E5%88%B6&sa=fyb_news",
+   "hot": 7714173,
    "isTop": false
   },
   {
    "rank": 3,
-   "word": "医保缴费最低年限 男30年女25年",
-   "url": "https://m.baidu.com/s?word=%E5%8C%BB%E4%BF%9D%E7%BC%B4%E8%B4%B9%E6%9C%80%E4%BD%8E%E5%B9%B4%E9%99%90+%E7%94%B730%E5%B9%B4%E5%A5%B325%E5%B9%B4&sa=fyb_news",
-   "hot": 7619220,
+   "word": "央视起底“社保挂靠代缴”",
+   "url": "https://m.baidu.com/s?word=%E5%A4%AE%E8%A7%86%E8%B5%B7%E5%BA%95%E2%80%9C%E7%A4%BE%E4%BF%9D%E6%8C%82%E9%9D%A0%E4%BB%A3%E7%BC%B4%E2%80%9D&sa=fyb_news",
+   "hot": 7617670,
    "isTop": false
   },
   {
    "rank": 4,
-   "word": "城市更新近4.8万个项目落地",
-   "url": "https://m.baidu.com/s?word=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%BF%914.8%E4%B8%87%E4%B8%AA%E9%A1%B9%E7%9B%AE%E8%90%BD%E5%9C%B0&sa=fyb_news",
-   "hot": 7522364,
+   "word": "一系列重大工程项目迎关键节点",
+   "url": "https://m.baidu.com/s?word=%E4%B8%80%E7%B3%BB%E5%88%97%E9%87%8D%E5%A4%A7%E5%B7%A5%E7%A8%8B%E9%A1%B9%E7%9B%AE%E8%BF%8E%E5%85%B3%E9%94%AE%E8%8A%82%E7%82%B9&sa=fyb_news",
+   "hot": 7519724,
    "isTop": false
   },
   {
    "rank": 5,
-   "word": "女子坐飞机看见空乘长相后泪崩",
-   "url": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%90%E5%9D%90%E9%A3%9E%E6%9C%BA%E7%9C%8B%E8%A7%81%E7%A9%BA%E4%B9%98%E9%95%BF%E7%9B%B8%E5%90%8E%E6%B3%AA%E5%B4%A9&sa=fyb_news",
-   "hot": 7425487,
+   "word": "机器人在俄罗斯铲雪铲到一半跑了",
+   "url": "https://m.baidu.com/s?word=%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%9C%A8%E4%BF%84%E7%BD%97%E6%96%AF%E9%93%B2%E9%9B%AA%E9%93%B2%E5%88%B0%E4%B8%80%E5%8D%8A%E8%B7%91%E4%BA%86&sa=fyb_news",
+   "hot": 7423995,
    "isTop": false
   },
   {
    "rank": 6,
-   "word": "台上孙悟空专心演出 台下空无一人",
-   "url": "https://m.baidu.com/s?word=%E5%8F%B0%E4%B8%8A%E5%AD%99%E6%82%9F%E7%A9%BA%E4%B8%93%E5%BF%83%E6%BC%94%E5%87%BA+%E5%8F%B0%E4%B8%8B%E7%A9%BA%E6%97%A0%E4%B8%80%E4%BA%BA&sa=fyb_news",
-   "hot": 7332518,
+   "word": "骗了700万人的视频 作者被抓了",
+   "url": "https://m.baidu.com/s?word=%E9%AA%97%E4%BA%86700%E4%B8%87%E4%BA%BA%E7%9A%84%E8%A7%86%E9%A2%91+%E4%BD%9C%E8%80%85%E8%A2%AB%E6%8A%93%E4%BA%86&sa=fyb_news",
+   "hot": 7332020,
    "isTop": false
   },
   {
    "rank": 7,
-   "word": "蒙古国11个省遭遇“白灾”",
-   "url": "https://m.baidu.com/s?word=%E8%92%99%E5%8F%A4%E5%9B%BD11%E4%B8%AA%E7%9C%81%E9%81%AD%E9%81%87%E2%80%9C%E7%99%BD%E7%81%BE%E2%80%9D&sa=fyb_news",
-   "hot": 7236225,
+   "word": "学校强制办饭卡 每月收750元餐费",
+   "url": "https://m.baidu.com/s?word=%E5%AD%A6%E6%A0%A1%E5%BC%BA%E5%88%B6%E5%8A%9E%E9%A5%AD%E5%8D%A1+%E6%AF%8F%E6%9C%88%E6%94%B6750%E5%85%83%E9%A4%90%E8%B4%B9&sa=fyb_news",
+   "hot": 7233835,
    "isTop": false
   },
   {
    "rank": 8,
-   "word": "山东一个村一半人姓主父",
-   "url": "https://m.baidu.com/s?word=%E5%B1%B1%E4%B8%9C%E4%B8%80%E4%B8%AA%E6%9D%91%E4%B8%80%E5%8D%8A%E4%BA%BA%E5%A7%93%E4%B8%BB%E7%88%B6&sa=fyb_news",
-   "hot": 7137817,
+   "word": "老人买880万保险无力续保 张雪调侃",
+   "url": "https://m.baidu.com/s?word=%E8%80%81%E4%BA%BA%E4%B9%B0880%E4%B8%87%E4%BF%9D%E9%99%A9%E6%97%A0%E5%8A%9B%E7%BB%AD%E4%BF%9D+%E5%BC%A0%E9%9B%AA%E8%B0%83%E4%BE%83&sa=fyb_news",
+   "hot": 7135835,
    "isTop": false
   },
   {
    "rank": 9,
-   "word": "村支书被情人举报出轨生三胞胎",
-   "url": "https://m.baidu.com/s?word=%E6%9D%91%E6%94%AF%E4%B9%A6%E8%A2%AB%E6%83%85%E4%BA%BA%E4%B8%BE%E6%8A%A5%E5%87%BA%E8%BD%A8%E7%94%9F%E4%B8%89%E8%83%9E%E8%83%8E&sa=fyb_news",
-   "hot": 7048984,
+   "word": "剧版《哈利波特》首播热议",
+   "url": "https://m.baidu.com/s?word=%E5%89%A7%E7%89%88%E3%80%8A%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E3%80%8B%E9%A6%96%E6%92%AD%E7%83%AD%E8%AE%AE&sa=fyb_news",
+   "hot": 7047483,
    "isTop": false
   },
   {
    "rank": 10,
-   "word": "灵活就业人员 住房公积金",
-   "url": "https://m.baidu.com/s?word=%E7%81%B5%E6%B4%BB%E5%B0%B1%E4%B8%9A%E4%BA%BA%E5%91%98+%E4%BD%8F%E6%88%BF%E5%85%AC%E7%A7%AF%E9%87%91&sa=fyb_news",
-   "hot": 6946323,
+   "word": "六部新剧密集定档 央视开年大剧压阵",
+   "url": "https://m.baidu.com/s?word=%E5%85%AD%E9%83%A8%E6%96%B0%E5%89%A7%E5%AF%86%E9%9B%86%E5%AE%9A%E6%A1%A3+%E5%A4%AE%E8%A7%86%E5%BC%80%E5%B9%B4%E5%A4%A7%E5%89%A7%E5%8E%8B%E9%98%B5&sa=fyb_news",
+   "hot": 6952432,
    "isTop": false
   }
  ],
  "intl": [
   {
+   "title": "中國遊客微信談「海參崴是中國領土」遭俄羅斯罰款：一座城市的歷史與現實",
+   "url": "https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-25T10:08:52Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "平安夜變長津湖勝利日？中國加碼收緊聖誕節慶活動",
+   "url": "https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-25T07:43:37Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "中國追查富豪離岸信託：錢轉到海外，還安全嗎？",
+   "url": "https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-25T07:16:18Z",
+   "source": "BBC 中文"
+  },
+  {
    "title": "上海取締無牌網約車：整治行動下誰得益？誰承擔變革成本？",
    "url": "https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad?at_medium=RSS&at_campaign=rss",
    "pubDate": "2026-12-25T02:51:25Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "既非白金漢宮也非溫莎堡 英王聖誕文告為何移師海格羅夫莊園？",
+   "url": "https://www.bbc.com/zhongwen/articles/cx7vv32vpv0yo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-25T08:26:49Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕",
+   "url": "https://www.bbc.com/zhongwen/articles/cw1mml1m0yedo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-25T06:07:35Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "荷蘭法院宣布禁售Meta智慧眼鏡",
+   "url": "https://www.bbc.com/zhongwen/articles/c64ggpg427nro/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-25T09:56:28Z",
+   "source": "BBC 中文"
+  },
+  {
+   "title": "國際太空站「棘手」連接器中斷了平安夜的太空漫步",
+   "url": "https://www.bbc.com/zhongwen/articles/cr933qekv77wo/trad?at_medium=RSS&at_campaign=rss",
+   "pubDate": "2026-12-25T04:22:15Z",
    "source": "BBC 中文"
   },
   {
@@ -93,48 +135,6 @@
    "title": "格魯吉亞頒令禁止代孕 一對中國夫婦設法帶胚胎逃難",
    "url": "https://www.bbc.com/zhongwen/articles/cqwyy9pexn9wo/trad?at_medium=RSS&at_campaign=rss",
    "pubDate": "2026-12-25T00:27:51Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "佳節當前 美國太空總署分享「聖誕樹」星團影像",
-   "url": "https://www.bbc.com/zhongwen/articles/c62ee7ppk04ko/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-25T00:22:44Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "新加坡快速公路爆追截 警察擊斃巴士司機",
-   "url": "https://www.bbc.com/zhongwen/articles/cmwyyx38r314o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-24T06:00:28Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "中國官員「臥底」當外賣騎手：親身體驗能否揭開平台勞工困境？",
-   "url": "https://www.bbc.com/zhongwen/articles/cq5yy36x4gr0o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-24T00:19:18Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "美國「史上最強」AI晶片出口管制法案在東南亞的三個「不可能」",
-   "url": "https://www.bbc.com/zhongwen/articles/c6799npy208ro/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-24T00:19:24Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "黎智英住院消息傳出後 英美台重提要求北京放人",
-   "url": "https://www.bbc.com/zhongwen/articles/cmrll8166ez2o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-24T12:38:57Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "炸雞、草莓蛋糕和約會：日本人怎麼過聖誕節？",
-   "url": "https://www.bbc.com/zhongwen/articles/cmd66vjy7jz7o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-24T05:48:35Z",
-   "source": "BBC 中文"
-  },
-  {
-   "title": "聖誕節放假期間，飲食和健身習慣會受多大影響？",
-   "url": "https://www.bbc.com/zhongwen/articles/cm4ggl73k3n7o/trad?at_medium=RSS&at_campaign=rss",
-   "pubDate": "2026-12-23T00:21:36Z",
    "source": "BBC 中文"
   }
  ]
