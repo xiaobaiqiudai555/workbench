@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T10:24:31Z",
+ "updatedAt": "2026-12-26T16:54:52Z",
  "sources": {
   "baidu": "ok",
   "bbc": "ok"
@@ -7,72 +7,72 @@
  "baidu": [
   {
    "rank": 1,
-   "word": "步履不停 民生为要",
-   "url": "https://m.baidu.com/s?word=%E6%AD%A5%E5%B1%A5%E4%B8%8D%E5%81%9C+%E6%B0%91%E7%94%9F%E4%B8%BA%E8%A6%81&sa=fyb_news",
-   "hot": 7809633,
+   "word": "三兴三旺 这就是人民群众的美好愿望",
+   "url": "https://m.baidu.com/s?word=%E4%B8%89%E5%85%B4%E4%B8%89%E6%97%BA+%E8%BF%99%E5%B0%B1%E6%98%AF%E4%BA%BA%E6%B0%91%E7%BE%A4%E4%BC%97%E7%9A%84%E7%BE%8E%E5%A5%BD%E6%84%BF%E6%9C%9B&sa=fyb_news",
+   "hot": 7808664,
    "isTop": true
   },
   {
    "rank": 2,
-   "word": "四川泸州市发生4.5级地震",
-   "url": "https://m.baidu.com/s?word=%E5%9B%9B%E5%B7%9D%E6%B3%B8%E5%B7%9E%E5%B8%82%E5%8F%91%E7%94%9F4.5%E7%BA%A7%E5%9C%B0%E9%9C%87&sa=fyb_news",
-   "hot": 7713270,
+   "word": "2027年日历和2021年一模一样",
+   "url": "https://m.baidu.com/s?word=2027%E5%B9%B4%E6%97%A5%E5%8E%86%E5%92%8C2021%E5%B9%B4%E4%B8%80%E6%A8%A1%E4%B8%80%E6%A0%B7&sa=fyb_news",
+   "hot": 7712758,
    "isTop": false
   },
   {
    "rank": 3,
-   "word": "这部老剧 凭什么火了20年",
-   "url": "https://m.baidu.com/s?word=%E8%BF%99%E9%83%A8%E8%80%81%E5%89%A7+%E5%87%AD%E4%BB%80%E4%B9%88%E7%81%AB%E4%BA%8620%E5%B9%B4&sa=fyb_news",
-   "hot": 7619089,
+   "word": "多家中国公司出手抵制Anthropic",
+   "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%AE%B6%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%8F%B8%E5%87%BA%E6%89%8B%E6%8A%B5%E5%88%B6Anthropic&sa=fyb_news",
+   "hot": 7616993,
    "isTop": false
   },
   {
    "rank": 4,
-   "word": "年终购物车有啥新变化",
-   "url": "https://m.baidu.com/s?word=%E5%B9%B4%E7%BB%88%E8%B4%AD%E7%89%A9%E8%BD%A6%E6%9C%89%E5%95%A5%E6%96%B0%E5%8F%98%E5%8C%96&sa=fyb_news",
-   "hot": 7524487,
+   "word": "30项硬举措！护航民营经济再出招",
+   "url": "https://m.baidu.com/s?word=30%E9%A1%B9%E7%A1%AC%E4%B8%BE%E6%8E%AA%EF%BC%81%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E%E5%86%8D%E5%87%BA%E6%8B%9B&sa=fyb_news",
+   "hot": 7522685,
    "isTop": false
   },
   {
    "rank": 5,
-   "word": "妈妈被孩子当众说丑崩溃流泪",
-   "url": "https://m.baidu.com/s?word=%E5%A6%88%E5%A6%88%E8%A2%AB%E5%AD%A9%E5%AD%90%E5%BD%93%E4%BC%97%E8%AF%B4%E4%B8%91%E5%B4%A9%E6%BA%83%E6%B5%81%E6%B3%AA&sa=fyb_news",
-   "hot": 7427670,
+   "word": "18层楼14个楼层有鞋柜",
+   "url": "https://m.baidu.com/s?word=18%E5%B1%82%E6%A5%BC14%E4%B8%AA%E6%A5%BC%E5%B1%82%E6%9C%89%E9%9E%8B%E6%9F%9C&sa=fyb_news",
+   "hot": 7427998,
    "isTop": false
   },
   {
    "rank": 6,
-   "word": "重庆震感",
-   "url": "https://m.baidu.com/s?word=%E9%87%8D%E5%BA%86%E9%9C%87%E6%84%9F&sa=fyb_news",
-   "hot": 7328390,
+   "word": "39.9元一斤的卤牛肉竟是纯猪肉",
+   "url": "https://m.baidu.com/s?word=39.9%E5%85%83%E4%B8%80%E6%96%A4%E7%9A%84%E5%8D%A4%E7%89%9B%E8%82%89%E7%AB%9F%E6%98%AF%E7%BA%AF%E7%8C%AA%E8%82%89&sa=fyb_news",
+   "hot": 7332155,
    "isTop": false
   },
   {
    "rank": 7,
-   "word": "两名财经大V被查",
-   "url": "https://m.baidu.com/s?word=%E4%B8%A4%E5%90%8D%E8%B4%A2%E7%BB%8F%E5%A4%A7V%E8%A2%AB%E6%9F%A5&sa=fyb_news",
-   "hot": 7234037,
+   "word": "林更新虞书欣澄清恋情传闻",
+   "url": "https://m.baidu.com/s?word=%E6%9E%97%E6%9B%B4%E6%96%B0%E8%99%9E%E4%B9%A6%E6%AC%A3%E6%BE%84%E6%B8%85%E6%81%8B%E6%83%85%E4%BC%A0%E9%97%BB&sa=fyb_news",
+   "hot": 7238987,
    "isTop": false
   },
   {
    "rank": 8,
-   "word": "李雪琴和刘浩存同框被说一样瘦",
-   "url": "https://m.baidu.com/s?word=%E6%9D%8E%E9%9B%AA%E7%90%B4%E5%92%8C%E5%88%98%E6%B5%A9%E5%AD%98%E5%90%8C%E6%A1%86%E8%A2%AB%E8%AF%B4%E4%B8%80%E6%A0%B7%E7%98%A6&sa=fyb_news",
-   "hot": 7137239,
+   "word": "大批美军机飞抵古巴附近的佛州",
+   "url": "https://m.baidu.com/s?word=%E5%A4%A7%E6%89%B9%E7%BE%8E%E5%86%9B%E6%9C%BA%E9%A3%9E%E6%8A%B5%E5%8F%A4%E5%B7%B4%E9%99%84%E8%BF%91%E7%9A%84%E4%BD%9B%E5%B7%9E&sa=fyb_news",
+   "hot": 7138055,
    "isTop": false
   },
   {
    "rank": 9,
-   "word": "4架无人机抬棺 官方最新回应",
-   "url": "https://m.baidu.com/s?word=4%E6%9E%B6%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%8A%AC%E6%A3%BA+%E5%AE%98%E6%96%B9%E6%9C%80%E6%96%B0%E5%9B%9E%E5%BA%94&sa=fyb_news",
-   "hot": 7040618,
+   "word": "万人没考中排队等中公教育退款",
+   "url": "https://m.baidu.com/s?word=%E4%B8%87%E4%BA%BA%E6%B2%A1%E8%80%83%E4%B8%AD%E6%8E%92%E9%98%9F%E7%AD%89%E4%B8%AD%E5%85%AC%E6%95%99%E8%82%B2%E9%80%80%E6%AC%BE&sa=fyb_news",
+   "hot": 7047293,
    "isTop": false
   },
   {
    "rank": 10,
-   "word": "网友发3个塑料凳绑一起当公交站座椅",
-   "url": "https://m.baidu.com/s?word=%E7%BD%91%E5%8F%8B%E5%8F%913%E4%B8%AA%E5%A1%91%E6%96%99%E5%87%B3%E7%BB%91%E4%B8%80%E8%B5%B7%E5%BD%93%E5%85%AC%E4%BA%A4%E7%AB%99%E5%BA%A7%E6%A4%85&sa=fyb_news",
-   "hot": 6948000,
+   "word": "又一座大型金矿被发现",
+   "url": "https://m.baidu.com/s?word=%E5%8F%88%E4%B8%80%E5%BA%A7%E5%A4%A7%E5%9E%8B%E9%87%91%E7%9F%BF%E8%A2%AB%E5%8F%91%E7%8E%B0&sa=fyb_news",
+   "hot": 6945362,
    "isTop": false
   }
  ],
